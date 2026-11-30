@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:07:32+08:00",
+ "generated": "2026-11-30T11:35:28+08:00",
  "property_days": 90,
  "events": [
   {
@@ -61,7 +61,7 @@
     "Senior decision-makers in the room (+2)",
     "Invitation-only: exclusive access to decision-makers (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 55 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 66 re-ratings (-1)"
    ],
    "features": [
     "access:Invitation only",
@@ -131,7 +131,7 @@
     "Buyers in a Securitas sector: Education & Government (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 63 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -203,7 +203,7 @@
     "Exhibitors / organiser are potential partners (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.3 level on average across 59 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
    ],
    "features": [
     "access:Trade & public",
@@ -271,7 +271,7 @@
     "Buyers in a Securitas sector: Education & Government (+2)",
     "Invitation-only: exclusive access to decision-makers (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 55 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 59 re-ratings (-1)"
    ],
    "features": [
     "access:Invitation only",
@@ -338,7 +338,7 @@
     "Buyers in a Securitas sector: Retail & Consumer (+3)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 71 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -406,7 +406,7 @@
     "Buyers in a Securitas sector: Hospitality, Food & Tourism (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -474,7 +474,7 @@
     "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -542,7 +542,7 @@
     "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -598,7 +598,7 @@
     }
    ],
    "verification": "Official listing",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -606,7 +606,8 @@
    ],
    "reasons": [
     "Buyers in a Securitas sector: Education & Government (+2)",
-    "Large trade exhibition: many exhibitors to prospect (+1)"
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -677,7 +678,7 @@
     "Senior decision-makers in the room (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -732,7 +733,7 @@
    "sources": [
     {
      "name": "HKCEC event calendar",
-     "url": "https://www.hkcec.com/en/event-calendar"
+     "url": "https://www.artexhhk.org/"
     }
    ],
    "verification": "Official listing",
@@ -746,7 +747,7 @@
     "Buyers in a Securitas sector: Retail & Consumer (+3)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 71 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -758,7 +759,7 @@
     "venue:major"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d126fd5668c7",
@@ -816,7 +817,7 @@
     "Several target sectors present (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 71 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -884,7 +885,7 @@
     "Buyers in a Securitas sector: Retail & Consumer (+3)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 71 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -952,7 +953,7 @@
     "Buyers in a Securitas sector: Hospitality, Food & Tourism (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -1018,7 +1019,7 @@
    "reasons": [
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 47 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 50 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -1082,7 +1083,7 @@
    "reasons": [
     "Buyers in a Securitas sector: Retail & Consumer (+3)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 59 re-ratings (-1)"
+    "Team feedback on similar items: -0.3 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -1137,14 +1138,15 @@
     }
    ],
    "verification": "Official listing",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
     5
    ],
    "reasons": [
-    "Buyers in a Securitas sector: Finance & Professional Services (+3)"
+    "Buyers in a Securitas sector: Finance & Professional Services (+3)",
+    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -1212,7 +1214,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 60 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -1278,7 +1280,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -1344,7 +1346,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -1412,7 +1414,7 @@
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 63 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -1482,7 +1484,7 @@
     "Senior decision-makers in the room (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 53 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
    ],
    "features": [
     "access:By registration",
@@ -1541,8 +1543,8 @@
     }
    ],
    "verification": "Official listing",
-   "score": 7,
-   "level": "HIGH",
+   "score": 6,
+   "level": "MEDIUM",
    "thresholds": [
     7,
     5
@@ -1550,7 +1552,8 @@
    "reasons": [
     "Buyers in a Securitas sector: Luxury & HNW Goods (+5)",
     "Exhibitors / organiser are potential partners (+1)",
-    "Large trade exhibition: many exhibitors to prospect (+1)"
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.3 level on average across 59 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -1621,7 +1624,7 @@
     "Several target sectors present (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 63 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -1687,7 +1690,7 @@
    "reasons": [
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 47 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 50 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -1757,7 +1760,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 60 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -1825,7 +1828,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -1895,7 +1898,7 @@
     "Several target sectors present (+1)",
     "Exhibitors / organiser are potential partners (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 60 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -1965,7 +1968,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2032,7 +2035,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2099,7 +2102,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
+    "Team feedback on similar items: -0.5 level on average across 68 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2165,7 +2168,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2231,7 +2234,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2297,7 +2300,7 @@
     "Trade-only: B2B buyers, not consumers (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "HKTDC flagship fair (+1)",
-    "Team feedback on similar items: -0.3 level on average across 58 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
     "access:Trade only",
@@ -2363,7 +2366,7 @@
     "Buyers in a Securitas sector: Healthcare & Life Sciences (+2)",
     "Senior decision-makers in the room (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 53 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 59 re-ratings (-1)"
    ],
    "features": [
     "access:By registration",
@@ -2431,7 +2434,7 @@
     "Buyers in a Securitas sector: Education & Government (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 63 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -2504,7 +2507,7 @@
     "Exhibitors / organiser are potential partners (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.3 level on average across 59 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
    ],
    "features": [
     "access:Trade & public",
@@ -2574,7 +2577,7 @@
     "Buyers in a Securitas sector: Hospitality, Food & Tourism (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 57 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
    ],
    "features": [
     "access:Trade & public",
@@ -2640,7 +2643,7 @@
     "Buyers in a Securitas sector: AI & Technology (+1)",
     "Invitation-only: exclusive access to decision-makers (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 53 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 57 re-ratings (-1)"
    ],
    "features": [
     "access:Invitation only",
@@ -2707,7 +2710,7 @@
     "Buyers in a Securitas sector: Education & Government (+2)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
     "Public event at a major venue: event-security lead for the organiser (+2)",
-    "Team feedback on similar items: -0.4 level on average across 63 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Public",
@@ -2766,8 +2769,8 @@
     }
    ],
    "verification": "Official listing",
-   "score": 7,
-   "level": "HIGH",
+   "score": 6,
+   "level": "MEDIUM",
    "thresholds": [
     7,
     5
@@ -2776,7 +2779,8 @@
     "Buyers in a Securitas sector: Facility Management & Real Estate (+4)",
     "Several target sectors present (+1)",
     "Exhibitors / organiser are potential partners (+1)",
-    "Large trade exhibition: many exhibitors to prospect (+1)"
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.3 level on average across 67 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -2844,7 +2848,7 @@
     "Buyers in a Securitas sector: Data Centre (+5)",
     "Exhibitors / organiser are potential partners (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.3 level on average across 60 re-ratings (-1)"
+    "Team feedback on similar items: -0.4 level on average across 65 re-ratings (-1)"
    ],
    "features": [
     "access:Not stated in listing",
@@ -2861,13 +2865,13 @@
  ],
  "property": [
   {
-   "id": "a3f7d0b11d17",
+   "id": "da1903b226d4",
    "kind": "property",
-   "headline": "Beijing-based multilateral lender AIIB to open office in Hong Kong",
-   "date": "2026-11-26",
-   "first_reported": "2026-11-26",
+   "headline": "MFO Farro Capital opens Hong Kong office as AUM hits $4bn",
+   "date": "2026-11-27",
+   "first_reported": "2026-11-27",
    "month": "2026-11",
-   "company": "Beijing-based multilateral lender AIIB",
+   "company": "MFO Farro Capital",
    "types": [
     "New office"
    ],
@@ -2888,7 +2892,7 @@
    "who": "Landlords' asset & property managers, building management offices, FM companies",
    "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
    "actions": [
-    "Find Beijing-based multilateral lender AIIB's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Find MFO Farro Capital's workplace / facilities / office-admin lead in Hong Kong (links below).",
     "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
     "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
     "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
@@ -2897,19 +2901,19 @@
    "links": [
     {
      "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Beijing-based%20multilateral%20lender%20AIIB%20Hong%20Kong%20facilities"
+     "url": "https://www.linkedin.com/search/results/people/?keywords=MFO%20Farro%20Capital%20Hong%20Kong%20facilities"
     },
     {
      "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Beijing-based%20multilateral%20lender%20AIIB%20Hong%20Kong%20office%20address"
+     "url": "https://www.google.com/search?q=MFO%20Farro%20Capital%20Hong%20Kong%20office%20address"
     }
    ],
    "sources": [
     {
-     "name": "Asia Asset Management",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95bU5HMDVvcnkxSTBvSmhDMlhNVUJMZk1iYnlJRm13N0NTaUZVNUJkazNpQ1E1aWdYMnJraFJ3ODhLX1pmN19ITXRqVVVJOUM1MENrTWNrV1RtbFVIa1pFUkVzeVB3bVY2YVVhMFVrblM4Rjh3aXhZ?oc=5",
-     "title": "Beijing-based multilateral lender AIIB to open office in Hong Kong",
-     "date": "2026-11-26"
+     "name": "Citywire",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVdNdmJfemJFNG5pVGFkYS1NSkpNUGN0a3k3Y3BRcHNQN1NCWHpvQ2lPc0hES1VlaXdMelhOMlJEOGQ3em56TzNoZE1USU5UUk1mN3FQSG9nazRIQzlrd1R4bF9scFdlUnlMbHd3TkxxSnhWeUo2MXZjQmk1MWdRdGQyUXRGSTNKc25hR05LcVVQZndrT2N2dWp5UlM?oc=5",
+     "title": "MFO Farro Capital opens Hong Kong office as AUM hits $4bn",
+     "date": "2026-11-27"
     }
    ],
    "verification": "Single outlet: open source to confirm",
@@ -2921,7 +2925,7 @@
    ],
    "reasons": [
     "New office opening (+1)",
-    "Team feedback on similar items: +0.5 level on average across 5 re-ratings (+1)"
+    "Team feedback on similar items: +0.2 level on average across 6 re-ratings (+1)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -2930,7 +2934,7 @@
     "move:New office",
     "sector:Facility Management & Real Estate"
    ],
-   "first_seen": "2026-11-29T11:07:32+08:00",
+   "first_seen": "2026-11-30T11:35:28+08:00",
    "is_new": true
   },
   {
@@ -2988,8 +2992,8 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 8,
-   "level": "HIGH",
+   "score": 6,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
@@ -2997,8 +3001,7 @@
    "reasons": [
     "Move-in: new premises need security systems (+2)",
     "Grade A building: IGC (+2)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -3072,7 +3075,7 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 14,
+   "score": 12,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -3084,8 +3087,7 @@
     "Grade A building: IGC (+2)",
     "Large space (75,000 sq ft) (+3)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -3155,7 +3157,7 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 6,
+   "score": 5,
    "level": "MEDIUM",
    "thresholds": [
     8,
@@ -3163,8 +3165,7 @@
    ],
    "reasons": [
     "New headquarters fit-out (+3)",
-    "Move-in: new premises need security systems (+2)",
-    "Team feedback on similar items: +0.3 level on average across 5 re-ratings (+1)"
+    "Move-in: new premises need security systems (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -3231,16 +3232,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -3306,16 +3306,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -3325,6 +3324,80 @@
     "sector:Infrastructure & Construction"
    ],
    "first_seen": "2026-11-22T10:24:46+08:00",
+   "is_new": false
+  },
+  {
+   "id": "86b05a73087f",
+   "kind": "property",
+   "headline": "Ping An Insurance to move into Hong Kong tower atop West Kowloon rail hub",
+   "date": "2026-11-17",
+   "first_reported": "2026-11-17",
+   "month": "2026-11",
+   "company": "Ping An Insurance",
+   "types": [
+    "Relocation"
+   ],
+   "type": "Relocation",
+   "building": "",
+   "landlords": [],
+   "area": "Tsim Sha Tsui / West Kowloon",
+   "grade": "Prime office district",
+   "sectors": [
+    "Finance & Professional Services"
+   ],
+   "sector": "Finance & Professional Services",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
+   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "actions": [
+    "Find Ping An Insurance's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at Tsim Sha Tsui / West Kowloon for the fit-out timeline and contractor.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Ping%20An%20Insurance%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Ping%20An%20Insurance%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUpJV1hIYU9lTVQxbUJ3cnlBSmM4MTdxaE4zTkdYa1B3eWxfQ2d2bVdHbWJXTnF3NzFTRmtuSVYyWGlfcmllUHVjWE1nY05NRzJwM0QwNVdVZVJHN19Ic1VNU3prbW9Eb0Fnc0RQSkpUMDNNREFsUTZvck1WWHF1eWRWY0R3aUJsV0lXRk1jc2NSRC1xajhpeTFpZU5vZ2tyZUhNV21VYUxuLU1kSHVEVlRZOUdhMWx4OV81TGtFQUJjd09SeHZF?oc=5",
+     "title": "Ping An Insurance to move into Hong Kong tower atop West Kowloon rail hub",
+     "date": "2026-11-17"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "Move-in: new premises need security systems (+2)",
+    "Prime office district: Tsim Sha Tsui / West Kowloon (+1)",
+    "High-security tenant (finance / legal / luxury / data) (+2)"
+   ],
+   "features": [
+    "area:Tsim Sha Tsui / West Kowloon",
+    "grade:Prime office district",
+    "kind:property",
+    "move:Relocation",
+    "sector:Finance & Professional Services"
+   ],
+   "first_seen": "2026-11-17T12:39:34+08:00",
    "is_new": false
   },
   {
@@ -3393,8 +3466,8 @@
     }
    ],
    "verification": "Corroborated by 3 outlets",
-   "score": 6,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     8,
     5
@@ -3402,8 +3475,7 @@
    "reasons": [
     "New office opening (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 3 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 3 outlets (+1)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -3413,81 +3485,6 @@
     "sector:Luxury & HNW Goods"
    ],
    "first_seen": "2026-11-06T07:08:37+08:00",
-   "is_new": false
-  },
-  {
-   "id": "86b05a73087f",
-   "kind": "property",
-   "headline": "Ping An Insurance to move into Hong Kong tower atop West Kowloon rail hub",
-   "date": "2026-11-17",
-   "first_reported": "2026-11-17",
-   "month": "2026-11",
-   "company": "Ping An Insurance",
-   "types": [
-    "Relocation"
-   ],
-   "type": "Relocation",
-   "building": "",
-   "landlords": [],
-   "area": "Tsim Sha Tsui / West Kowloon",
-   "grade": "Prime office district",
-   "sectors": [
-    "Finance & Professional Services"
-   ],
-   "sector": "Finance & Professional Services",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "en",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
-   "actions": [
-    "Find Ping An Insurance's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at Tsim Sha Tsui / West Kowloon for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Ping%20An%20Insurance%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Ping%20An%20Insurance%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUpJV1hIYU9lTVQxbUJ3cnlBSmM4MTdxaE4zTkdYa1B3eWxfQ2d2bVdHbWJXTnF3NzFTRmtuSVYyWGlfcmllUHVjWE1nY05NRzJwM0QwNVdVZVJHN19Ic1VNU3prbW9Eb0Fnc0RQSkpUMDNNREFsUTZvck1WWHF1eWRWY0R3aUJsV0lXRk1jc2NSRC1xajhpeTFpZU5vZ2tyZUhNV21VYUxuLU1kSHVEVlRZOUdhMWx4OV81TGtFQUJjd09SeHZF?oc=5",
-     "title": "Ping An Insurance to move into Hong Kong tower atop West Kowloon rail hub",
-     "date": "2026-11-17"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 7,
-   "level": "MEDIUM",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "Move-in: new premises need security systems (+2)",
-    "Prime office district: Tsim Sha Tsui / West Kowloon (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
-   ],
-   "features": [
-    "area:Tsim Sha Tsui / West Kowloon",
-    "grade:Prime office district",
-    "kind:property",
-    "move:Relocation",
-    "sector:Finance & Professional Services"
-   ],
-   "first_seen": "2026-11-17T12:39:34+08:00",
    "is_new": false
   },
   {
@@ -3552,7 +3549,7 @@
    "reasons": [
     "Move-in: new premises need security systems (+2)",
     "Grade A building: IGC (+2)",
-    "Team feedback on similar items: +0.5 level on average across 5 re-ratings (+1)"
+    "Team feedback on similar items: +0.2 level on average across 8 re-ratings (+1)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -3620,8 +3617,8 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 8,
-   "level": "HIGH",
+   "score": 6,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
@@ -3629,8 +3626,7 @@
    "reasons": [
     "Expansion: extra floors to secure (+2)",
     "Grade A office (per report) (+2)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -3698,7 +3694,7 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 7,
+   "score": 5,
    "level": "MEDIUM",
    "thresholds": [
     8,
@@ -3707,8 +3703,7 @@
    "reasons": [
     "Move-in: new premises need security systems (+2)",
     "Prime office district: Tsim Sha Tsui / West Kowloon (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -3774,7 +3769,7 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 7,
+   "score": 5,
    "level": "MEDIUM",
    "thresholds": [
     8,
@@ -3782,8 +3777,7 @@
    ],
    "reasons": [
     "New headquarters fit-out (+3)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Kwai Tsing / Tsuen Wan",
@@ -3799,26 +3793,25 @@
   {
    "id": "6787ffaf76ab",
    "kind": "property",
-   "headline": "UBS Moves into Its New Headquarters at Hong Kong's West Kowloon Cultural District, with the First Phase of the 500,000-Square-Foot UBS Center Now Operational",
+   "headline": "The first phase of UBS Hong Kong's new headquarters, \"UBS Center\" in West Kowloon, has been inaugurated, featuring the largest trading floor in Asia-Pacific.",
    "date": "2026-11-06",
    "first_reported": "2026-11-06",
    "month": "2026-11",
    "company": "UBS",
    "types": [
-    "New HQ",
-    "Relocation"
+    "New HQ"
    ],
    "type": "New HQ",
-   "building": "IGC",
+   "building": "",
    "landlords": [],
    "area": "Tsim Sha Tsui / West Kowloon",
-   "grade": "Grade A building (named)",
+   "grade": "Prime office district",
    "sectors": [
     "Finance & Professional Services"
    ],
    "sector": "Finance & Professional Services",
-   "size": 500000,
-   "size_txt": "50萬呎",
+   "size": null,
+   "size_txt": "",
    "floors": null,
    "floors_txt": "",
    "lang": "zh",
@@ -3826,7 +3819,7 @@
    "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
    "actions": [
     "Find UBS's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at IGC for the fit-out timeline and contractor.",
+    "Call the building management office at Tsim Sha Tsui / West Kowloon for the fit-out timeline and contractor.",
     "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
     "Update Status here after each contact so the team can see progress."
@@ -3843,36 +3836,32 @@
    ],
    "sources": [
     {
-     "name": "明報財經網",
-     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPbWZoSTR0OFJvYko0Rko0UkctMjVMeDljdm1Ia2RlV0xDbl9TRnVBbUR5cUF1cTlVLWVLVHAtTkdpMlNaQ2pDRXZ3Q3YwZllXYl9hYnlDREhiWDVlUXV6STdCdzI5V2tTbHgyZzJDaTI5XzRDWm9wSHFzUmRlaFVyRVkyTlktWHpwUTNtUWVzZWdTUjd5c3d6TklQaU9oMm8zNWxOMVRfdklHUkMxMnZ3eDJfSmkyMUpTSzRhejAtS25LZThabllnSkJlcldRZ0NxTGtrazRhMmpUckl2ZlBsbE1PQUFnemlYbm5ZX2l2bXpCQ1JvS2F5T2tnZmpsSTFPODF0MHhLSnQ3UC1MOWd6UmFIX2JGMDB0MEltaDROVVlHcWt2VGtSVl9QSUh2R0ltT2Q5VVVSQU9nUnQ4NGROZmcwU1FDOExac243SWNNVkRMUUdFRVczY18xX3B0M2c2NzNHYVNyaXBHZ1cyZ3hIUm9iX0VzMjFIZS02Rm10SjlXM0dZMzNpNlZB?oc=5",
-     "title": "UBS Moves into Its New Headquarters at Hong Kong's West Kowloon Cultural District, with the First Phase of the 500,000-Square-Foot UBS Center Now Operational",
+     "name": "香港01",
+     "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOTGJUNTJFVC0yRmVIYmNnSGpXV1lta0hhaDlSbmNZMW83VlVQTWFXUXRscW9DT3h2bW9uZmxiUEtJcDd5UV9DQXAxSllqaFJvYkFIaFpJVUlDSUEzV1docG4xdHZkR1cwakFTUE5mMTlHZEtFSEloMng0VS1PQzBWNTNNSXVaY3M3TWNaRy0ybFhqb1J5ZURNMXNXSjQ5a3NOdG1nLXBWT2VESURBV29SX1BXTVFHSVRoMUlVT2QwSFY5bThzWmw5S1dQcmc2d2QyTlZmWWxXSzdpS3gzUU5PRWxIZGRZSjVKWl9Pakk0R1RoRm1oNGhLZjgzMFZFQk45OFF1SmlnS2dVNXdLTk9XMUhlWTV0bmJtNkREYV9JZW01RUtRYzM0UjVoRkQ1ajNYR1EtVUVhckQzZDh1bDE5WkI1VldOS1E4YnFLNHJhalNNcndaemJYWGd4ZGVBNUF4VWV6cENNR2dsTG5FVm02ZDlydVMzSVo0SkNROURLdWtuN2NjOTVoNE5CcW9sSmp5eXk5bm92eVo2bmlxam9FS3pFMDh5ME16czhNUTRtZTJ1b1VRTDg2aExBVE9pQQ?oc=5",
+     "title": "The first phase of UBS Hong Kong's new headquarters, \"UBS Center\" in West Kowloon, has been inaugurated, featuring the largest trading floor in Asia-Pacific.",
      "date": "2026-11-06"
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 14,
-   "level": "HIGH",
+   "score": 6,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New headquarters fit-out (+3)",
-    "Move-in: new premises need security systems (+2)",
-    "Grade A building: IGC (+2)",
-    "Large space (500,000 sq ft) (+3)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Prime office district: Tsim Sha Tsui / West Kowloon (+1)",
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
-    "grade:Grade A building (named)",
+    "grade:Prime office district",
     "kind:property",
     "move:New HQ",
-    "move:Relocation",
     "sector:Finance & Professional Services"
    ],
-   "headline_zh": "瑞銀進駐西九環球匯新總部 50萬呎瑞銀中心首階段啟用",
+   "headline_zh": "瑞銀香港新總部西九「瑞銀中心」首階段啟用 設亞太最大交易大堂",
    "first_seen": "2026-11-07T07:03:44+08:00",
    "is_new": false
   },
@@ -3890,7 +3879,9 @@
    ],
    "type": "Lease / pre-lease",
    "building": "IGC",
-   "landlords": [],
+   "landlords": [
+    "Sun Hung Kai Properties"
+   ],
    "area": "Tsim Sha Tsui / West Kowloon",
    "grade": "Grade A building (named)",
    "sectors": [
@@ -3906,7 +3897,7 @@
    "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
    "actions": [
     "Find Huawei's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at IGC for the fit-out timeline and contractor.",
+    "Call Sun Hung Kai Properties leasing / building management at IGC for the fit-out timeline, contractor and consultant.",
     "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
     "Update Status here after each contact so the team can see progress."
@@ -3930,13 +3921,19 @@
     },
     {
      "name": "Yahoo 財經",
+     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNT284elIwM19vemdGYUt0eGM1REJURkp6WXFmcWdEX1RpWF9iRGZfQ0xLNHp2THJ3Tk4xYjlLLWwtU1JxYjNCX25UOS1DMlBObVBsM1dfTFZBOTZXdnhXbDdISlNMMXI1aUpjb0pLbFFwMDdtdy1jMEZqR2RrYzBzVFVKUnJGRTN5YmZmdVdaeks4eGNoWU1oRzhkTnpqbkMxdTJTWU9xLWg4WXZkWVo3elBydHpVLVdlakFSay1sNjZNZnZFRmJoS1E0SGw0UVRROV9McWx5YWNrSXRic01LbXkzOWlaNm9mMEdQYzV0OHZqTE4wRWpXandUcEFFLUJuWDhYWGhSS0ppWjFUU1J2djVOeUdCdVUyWG5nbTA4aFg5b1FiYkxLYmcxY1BmLTRXWW5HNE5yWFQ1YUdGVHVlV052OHFiU2wwNzRTVnFUbUxDZUZiNFp5QlUydkdZeGk2Wmo1ZEQ1RnFabTkyZHUtXzJOMXBTM21QWXV5QlpmNV9wZTBDeHR0LXpyUl9iZkt4a2NlNGZR?oc=5",
+     "title": "West Kowloon Landmark | New World Development's IGC reportedly leased two floors totaling 70,000 square feet to Huawei, with an estimated monthly rent of HK$2.8 million.",
+     "date": "2026-11-04"
+    },
+    {
+     "name": "Yahoo 財經",
      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNbF8yNjVkQ2s5SVk1S1N3aGx0eG9hZ3JJVU1McV84TnpkdThYMHFUUzNWS3YxQ0tvY2MtZXZPU2luT2doY3JqTWM4Yk5jNUxLLTBjaFFsNVhHa3lHVHQ1T1pOMnNYSXlWdzlEeU92N2luZm91TVFDd0tBRF8xQmQ1bS1rTkt3eVUyTl91LWk1TFhBeXZFdER1QS1rellJdDFXUzF4YWZnY0ZQNE9LU0RtNWpIdGpuSkMtSEtQUk1iOFBnNm9sSllaMjY2aHdoTUFHTTE3dTB6WjR5Wnd1c3BqM051THE5OHVjaU9LcXY2dF90UG1PVUZiU2JhQ0FPb1ZMVkY4TkZSTENXdnZJVXRIWWQ5TlA3cWtiVm96SGtqRmNMbWduLUI4bGdMX2tha1lTZERsaC1GRTRUQjRFMC1IMXdJdnc4bkVVSWQzcUhMdG1RUGtVcDJEWk9oYWxNVlVoT1dyeVRLWVExYzZ2dEgtTWx3QjkwemVadFY3dW1mUm43VHFZdlRlQjRGYk5SS01fd2FXT3hMeWlSXzdJampZRjJJXzM5LXU1SzFUUzZmal94MU5PYUtB?oc=5",
      "title": "Abandoning the over 100,000-square-foot headquarters in Tsim Sha Tsui! Huawei is reportedly moving to the West Kowloon IGC. What geographical advantages are these Chinese giants targeting?",
      "date": "2026-11-05"
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 15,
+   "score": 13,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -3949,8 +3946,7 @@
     "Large space (100,000 sq ft) (+3)",
     "2 floors (+1)",
     "Tech / healthcare tenant: access control & IP protection (+1)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -4017,16 +4013,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -4091,16 +4086,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -4165,16 +4159,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -4246,8 +4239,8 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
@@ -4255,8 +4248,7 @@
    "reasons": [
     "New office opening (+1)",
     "Prime office district: Central / Sheung Wan (+1)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Central / Sheung Wan",
@@ -4266,83 +4258,6 @@
     "sector:Infrastructure & Construction"
    ],
    "first_seen": "2026-10-23T06:54:26+08:00",
-   "is_new": false
-  },
-  {
-   "id": "126b9b93bcee",
-   "kind": "property",
-   "headline": "GF Securities moves into IGC, occupying nearly 80,000 square feet with a monthly rent of 4 million.",
-   "date": "2026-10-27",
-   "first_reported": "2026-10-27",
-   "month": "2026-10",
-   "company": "GF Securities",
-   "types": [
-    "Relocation"
-   ],
-   "type": "Relocation",
-   "building": "IGC",
-   "landlords": [],
-   "area": "Tsim Sha Tsui / West Kowloon",
-   "grade": "Grade A building (named)",
-   "sectors": [
-    "Finance & Professional Services"
-   ],
-   "sector": "Finance & Professional Services",
-   "size": 80000,
-   "size_txt": "8萬呎",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "zh",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
-   "actions": [
-    "Find GF Securities's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at IGC for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=GF%20Securities%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=GF%20Securities%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "大公文匯網",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lOWpNdlE4Z0JzcUVna1NxcWxnOTI1Z05oNWswOUd2enBZeHZPZWpObkplNEw5NTJFWlQ0aVJOZXZxX0RDM21TV1IyUi1QX0YtQW1CYm5HV3ZKZXFSNEtTa3c5V2JLQmxHS2c5UlYybTdNa3Jf?oc=5",
-     "title": "GF Securities moves into IGC, occupying nearly 80,000 square feet with a monthly rent of 4 million.",
-     "date": "2026-10-27"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 11,
-   "level": "HIGH",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "Move-in: new premises need security systems (+2)",
-    "Grade A building: IGC (+2)",
-    "Large space (80,000 sq ft) (+3)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
-   ],
-   "features": [
-    "area:Tsim Sha Tsui / West Kowloon",
-    "grade:Grade A building (named)",
-    "kind:property",
-    "move:Relocation",
-    "sector:Finance & Professional Services"
-   ],
-   "headline_zh": "廣發証券遷入IGC 近8萬呎月租400萬",
-   "first_seen": "2026-10-28T06:56:25+08:00",
    "is_new": false
   },
   {
@@ -4406,7 +4321,7 @@
    ],
    "reasons": [
     "New office opening (+1)",
-    "Team feedback on similar items: +0.5 level on average across 5 re-ratings (+1)"
+    "Team feedback on similar items: +0.2 level on average across 6 re-ratings (+1)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -4416,85 +4331,6 @@
     "sector:Facility Management & Real Estate"
    ],
    "first_seen": "2026-10-25T06:48:40+08:00",
-   "is_new": false
-  },
-  {
-   "id": "cb9bad70300b",
-   "kind": "property",
-   "headline": "ZA Bank pre-leases 45,000 square feet for its new headquarters",
-   "date": "2026-10-14",
-   "first_reported": "2026-10-14",
-   "month": "2026-10",
-   "company": "ZA Bank",
-   "types": [
-    "New HQ",
-    "Lease / pre-lease"
-   ],
-   "type": "New HQ",
-   "building": "",
-   "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
-   "sectors": [
-    "Finance & Professional Services"
-   ],
-   "sector": "Finance & Professional Services",
-   "size": 45000,
-   "size_txt": "4.5萬呎",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "zh",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
-   "actions": [
-    "Find ZA Bank's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=ZA%20Bank%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=ZA%20Bank%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "香港經濟日報HKET",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVGpWWXM2VGtlbDBCZThjR3g2QmtfYUV1T2ZaRER3T1NId1NrN2xvLXdibjVLdWFXM2ZPbzdEc2UtclF2ZlRqNGJTd19WUFlmVnA1aGVXcmpmMFpKak5DNS13dWNvT0NxMUpZdWIxc0h3S05SOUk0WnNva24zTWlDbjM4UHNXcFR3LUJkbi1wTEFQNzRBTkE0MFdxeEhwT2dpZFlLcVZxdHg3X0VnSllORlNpMW5mLV92YVNZZFJGSW5jTzUzSjcyZkJkbXZtX3c2LWx5LXE4MEVoeFpFUTRRSHIxQjJzUG9Jc1pDUldHLUlBUmk5?oc=5",
-     "title": "ZA Bank pre-leases 45,000 square feet for its new headquarters",
-     "date": "2026-10-14"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 11,
-   "level": "HIGH",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New headquarters fit-out (+3)",
-    "Move-in: new premises need security systems (+2)",
-    "Mid-size space (45,000 sq ft) (+2)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
-    "kind:property",
-    "move:Lease / pre-lease",
-    "move:New HQ",
-    "sector:Finance & Professional Services"
-   ],
-   "headline_zh": "眾安銀行預租4.5萬呎 將作新總部",
-   "first_seen": "2026-10-14T06:51:54+08:00",
    "is_new": false
   },
   {
@@ -4550,7 +4386,7 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 4,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     8,
@@ -4558,8 +4394,7 @@
    ],
    "reasons": [
     "New office opening (+1)",
-    "Tech / healthcare tenant: access control & IP protection (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Tech / healthcare tenant: access control & IP protection (+1)"
    ],
    "features": [
     "area:Southern (Wong Chuk Hang / Aberdeen / Cyberport)",
@@ -4617,7 +4452,7 @@
    ],
    "sources": [
     {
-     "name": "AM730",
+     "name": "am730",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VzJtQzFIMmRLYTFLTkNMTXVscGwtYUdqYlNkYVQ2Y3lsQWM4YmttYjk2cFR0bmpsTDNfQ3g4d19oZ3NJTnhvXzQzSWxQV2QzU0E?oc=5",
      "title": "Hong Kong's version of Sam's Club? Warehouse-style supermarket Omart opens at MegaBox on November 22, occupying 20,000 square feet",
      "date": "2026-10-13"
@@ -4634,7 +4469,7 @@
     "Move-in: new premises need security systems (+2)",
     "Prime office district: Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak) (+1)",
     "Mid-size space (20,000 sq ft) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 5 re-ratings (+1)"
+    "Team feedback on similar items: +0.2 level on average across 8 re-ratings (+1)"
    ],
    "features": [
     "area:Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
@@ -4701,8 +4536,8 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 9,
-   "level": "HIGH",
+   "score": 7,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
@@ -4711,8 +4546,7 @@
     "Move-in: new premises need security systems (+2)",
     "Expansion: extra floors to secure (+2)",
     "Prime office district: Central / Sheung Wan (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Central / Sheung Wan",
@@ -4779,7 +4613,7 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 7,
+   "score": 6,
    "level": "MEDIUM",
    "thresholds": [
     8,
@@ -4788,8 +4622,7 @@
    "reasons": [
     "Move-in: new premises need security systems (+2)",
     "Grade A building: Bank of America Tower (+2)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.3 level on average across 5 re-ratings (+1)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Admiralty",
@@ -4863,7 +4696,7 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 10,
+   "score": 8,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -4874,8 +4707,7 @@
     "Expansion: extra floors to secure (+2)",
     "Prime office district: Causeway Bay (+1)",
     "Tech / healthcare tenant: access control & IP protection (+1)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Causeway Bay",
@@ -4942,16 +4774,15 @@
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 3,
+   "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "High-security tenant (finance / legal / luxury / data) (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -4961,6 +4792,80 @@
     "sector:Finance & Professional Services"
    ],
    "first_seen": "2026-10-31T06:58:41+08:00",
+   "is_new": false
+  },
+  {
+   "id": "f8650eef0456",
+   "kind": "property",
+   "headline": "【HSBC】HSBC's UK traders will move to a new headquarters early next year, with lower floor-to-floor heights and ceiling heights compared to other banks.",
+   "date": "2026-10-01",
+   "first_reported": "2026-10-01",
+   "month": "2026-10",
+   "company": "HSBC",
+   "types": [
+    "New HQ"
+   ],
+   "type": "New HQ",
+   "building": "",
+   "landlords": [],
+   "area": "Hong Kong (district not stated)",
+   "grade": "Not stated",
+   "sectors": [
+    "Finance & Professional Services"
+   ],
+   "sector": "Finance & Professional Services",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "zh",
+   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
+   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "actions": [
+    "Find HSBC's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=HSBC%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=HSBC%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "香港經濟日報HKET",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPLVlRU1RNUUdQZmYydXVBWFpfamk1c3k1dkd3NXJFT0ZRNy1QVzh4ektLUURfZ1p0MF9iVE9LeFJWVHgwVkM1eGx2SDRXbWU5LXBoZXoyb3lQdGZBSnJ0d2hxdHNvN3JLb191NTE1dVBkTXhWaTQwUWFMV1Y2LTYyQ1FvaVVvZzhkQ2FraTJabFp6ZTdtTXBTbVZnUHFBNlU0MHlIYzJYLUtfMWpxUXV6NTMzNkp5WXZqdUtZUUU0VDJUSUpKMUpRdGlDNnlHNWhpSTQ2bVozRVZXSWtNeld0VUxwc05BaW5MLUs4d24zVm1WZzEwbVBYampkbGx0M3VjUlpaVEJlbEROd0UyNkk3QUhLZDNwZkdVcjRmdVJxQmlDZmZzX3ZJdmo5cm9pV1JtODVPcjRfd2Z0c25qd0hTaTdmME5qTEpHU19ENXI2cmRjcUhORkxfNllMeXBueExnc0NiR0Zyek1xWVNLd2JPT0NTVDBCVTJzWlpkOVFtMVJfUl9FUkFSQ3ByM1FGSmo5M1JvZzVjeFFNZ2dTX2lQaTFrV1JRcGdXQS11Z2hiS2lHdw?oc=5",
+     "title": "【HSBC】HSBC's UK traders will move to a new headquarters early next year, with lower floor-to-floor heights and ceiling heights compared to other banks.",
+     "date": "2026-10-01"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "New headquarters fit-out (+3)",
+    "High-security tenant (finance / legal / luxury / data) (+2)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "grade:Not stated",
+    "kind:property",
+    "move:New HQ",
+    "sector:Finance & Professional Services"
+   ],
+   "headline_zh": "【HSBC】滙豐英國交易員明年初遷新總部 樓層間距、樓底較同行為低",
+   "first_seen": "2026-10-19T06:46:46+08:00",
    "is_new": false
   },
   {
@@ -5022,7 +4927,7 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 12,
+   "score": 10,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -5033,8 +4938,7 @@
     "Grade A building: IGC (+2)",
     "Large space (70,000 sq ft) (+3)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
@@ -5113,7 +5017,7 @@
     }
    ],
    "verification": "Corroborated by 3 outlets",
-   "score": 12,
+   "score": 10,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -5124,8 +5028,7 @@
     "Move-in: new premises need security systems (+2)",
     "Grade A building: Pacific Place (+2)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 3 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 3 outlets (+1)"
    ],
    "features": [
     "area:Admiralty",
@@ -5144,7 +5047,7 @@
    "kind": "property",
    "headline": "US Quant Trading Giant SIG Leases Three Floors at Cheung Kong Center II, Bringing Occupancy to Near Full",
    "date": "2026-09-18",
-   "first_reported": "2026-09-16",
+   "first_reported": "2026-09-02",
    "month": "2026-09",
    "company": "Susquehanna (SIG)",
    "types": [
@@ -5189,6 +5092,12 @@
    ],
    "sources": [
     {
+     "name": "星島頭條",
+     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQVUtkYWg5OXU3YmdqYWY4VVNhV3ZVWTlMcVZtVFVjODV0T2pRem5Majc5NWdBcFZHWDZraW40TlpRdmZucEtvQlp0cElseXNsNmVmUkFwUm5mQkRLbHB1WktObG1kZDM2SmhYSHBTVVpUakpMLUlrbkgxaVlBVlJIcS12RWpzdmpoN1dHUmFBRkIxdEp0dUppcDM3N2tsZUo3VXBqSVg3M0JubFJ1Q04yY2hITHF4Y1c2Ql9naWtUMjU4SkcxcXQwX1VFRzduZGlFMUktQjRkcGlrNDk1NjRaWTVfaEtEaFNkLVVzalRsaHExOW04SXBhT1RPRWllTXAxc0NuWGY1Y1lFOGVrNjdvUmdCa1NfaU5BZXBBakQtVUJiaU5ZX3FZZmlyVDI3OUd6WGQxbXVyYXdMMWFkTVRpZ0dyWFQ3aTE5WjlyYmF1MjNNX01SLXhiQXl1bXdGZXZsaW83UHRhbHR2YWJTcUhBRFhzZVpudy1PbWpkb3RiUEtQTTFGVTJrRmdFcUt3SGpZRTc0YnpJQlZGYUpobWppbQ?oc=5",
+     "title": "U.S. Quantitative Trading Giant SIG Plans to Expand Its Hong Kong Office, Possibly Leasing 3 Floors in Cheung Kong Center Phase II",
+     "date": "2026-09-02"
+    },
+    {
      "name": "BigGo Finance",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iQXRmR2ZmN096VkNDaUFVNlBHYlJfZi1ZeDA0TDBVNnoyUnJ4YTUwRGM1ZWV4M3cwMlJsNnRuUld6eWxHcWRtTmdDR0FXaXhPOTdROUxud2xoWHprSFM5Z21yREFrOU5xaFhoZjdjZW5FUmZIU3c?oc=5",
      "title": "US Quant Trading Giant SIG Leases Three Floors at Cheung Kong Center II, Bringing Occupancy to Near Full",
@@ -5198,6 +5107,18 @@
      "name": "The Standard (HK)",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcy1PTFZCYmFEYWZBbHVEVUNPc2NsTmlDYWdNbXhsZE1rQ3NrVUI5RjNZRTgwbmV5a3dtaTlZTUdWalRpVVE5dE1JY3F0Z25zX1JScFdCVC1TWnNJYVdJQWtrTUp6YnIxeEdZQThpZnF3enhjb0VCdnZFQ3BJRWQwdXE2NFdYX18yV0haS2tIbzdWNFFUVmc4VFNoQnJTSEJxS2dHZllEOFFEbXRlMEF5dmozVklwVnprLTF4YzVfTmpER3M?oc=5",
      "title": "Hong Kong's CK Asset says Susquehanna leases floors in its office tower",
+     "date": "2026-09-17"
+    },
+    {
+     "name": "Yahoo 財經",
+     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQRHl2Z0Rxdm94dXZHSi1XcVdJcE1WdF84QTljYTdnaENEMm95cE9JcG1EVkhJWVNNRUIwaW14eUZRUmJOc2Jva0JMUWJFV2U2UFZPZU44cGpwTXU4YV9LblBUOGl6d2lYM1QtQ3hNLTF4Y3BhWmdHWXVaMUx5bUdMUHlQbndfWHNEb1hPcXFIYXFNUk55cGRLOXpCbWpCLWxHMERvSDUxQy1pUjc0SmJYOEdqNU1DNFF1dDJKb0tlZVRuUXFwMUdraHc5dzFGbUgtaWxGSnhYS3VaaXg2aWxJUTJvOWJkQkJYSExvN0RjWWxISG5GakZjVm00YURXWHQtRGlRMlQteF93Z1Y0T2xWNDI5bGZXTnBFY3Y1ajdDVUstV0FmVW5lNWJRcl8wei1fLVQxdWphb2YwVDY3QVRyN0RXaUk1NDRjTGM5akFBeHhPVEJCR2JhaGlXbm5keldWQ2t4ZXQza1JrNUpzYkE?oc=5",
+     "title": "Almost all of Cheung Kong Center Phase II has been leased out. A major quantitative firm has leased 3 floors, covering 52,000 square feet.",
+     "date": "2026-09-17"
+    },
+    {
+     "name": "星島頭條",
+     "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPN2F3SVBVOWRuT0pLYUpwTHduWFZzcmdaVWM2S2xjdHNmY1hLVjIweGRnRWFtVlhoaVFYQVZIeEdrZW1GSlVhV1JaV3Q2VGk1ZzdGZXZOYTV2Zkx1cF9HSUpnY2twLVcyYmhyNk5rSV9od2VFWUNNenhzQTVCNldvWUhVYWV1S3hlLVRMLTV1RmNYY2MzTFZFUnpoMzByZmRVZ2ktOGpFZmZVR2lPa2dxbUwtT08zLW1IWkwxdGdjMGJnenhpOC1pM0RGZ005ZGdVTEZiNzEydVdxX3Uza1pWZ3ozVlN1d3A3dkxzYzBic002SzQtUUdWV05MSFlSWi1PN0JpYXk2SC01OXNCTFVIZXFHYjJlMXJ4V3lvNGNVenhlbFpxcG9hZUNCR09YamdQWTJBOGdUVnBld1Q3NDk4M3BfNzVoaGpBd0ExX0tyRmY0N3hoX3JZMjQtYmlJZzN4LXZiUE9uOUlwYVZZQzR1Q2FzckV0WEZiV2NWTmRETDg4b19CdFhKQlJhTVliRDJRanRaMjhfbThNNk5uR3V3d01CYThoblBEbmd1bGJtZ2RaVEtvZGxZX1Fwa3otcUtMaHJ3Ug?oc=5",
+     "title": "Changjiang Center Phase II is almost fully leased. Cheung Kong has confirmed that SIG, a major U.S. quantitative trading firm, has leased 3 floors of office space.",
      "date": "2026-09-17"
     },
     {
@@ -5219,8 +5140,8 @@
      "date": "2026-09-18"
     }
    ],
-   "verification": "Corroborated by 4 outlets",
-   "score": 15,
+   "verification": "Corroborated by 6 outlets",
+   "score": 13,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -5233,8 +5154,7 @@
     "Large space (52,000 sq ft) (+3)",
     "3 floors (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 4 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 6 outlets (+1)"
    ],
    "features": [
     "area:Central / Sheung Wan",
@@ -5307,8 +5227,8 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 9,
-   "level": "HIGH",
+   "score": 7,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
@@ -5318,8 +5238,7 @@
     "Expansion: extra floors to secure (+2)",
     "17,000 sq ft (+1)",
     "Tech / healthcare tenant: access control & IP protection (+1)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Mong Kok / Yau Ma Tei",
@@ -5394,7 +5313,7 @@
    ],
    "reasons": [
     "New office opening (+1)",
-    "Team feedback on similar items: +0.5 level on average across 5 re-ratings (+1)"
+    "Team feedback on similar items: +0.2 level on average across 6 re-ratings (+1)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
@@ -5469,20 +5388,20 @@
      "date": "2026-09-09"
     },
     {
-     "name": "on.cc東網",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1RsMUlDRnhlV0pmRDhhTlZwb05vbzFqbzJlTzFEaUJ5NmNqVF9yWEJGRDFVYjZHRDNmRjAzdmFBdUJjNURzNmxxVzE5ejJBYzh3ZUhmM2VQa2JLNjNpWjhBTWFqNFdNUjJIYjlMd0JiNUsxcTNxeTdBN3AzcHJ6c05EVnZMeDhlblhzN0ExQQ?oc=5",
-     "title": "ZA Bank Leases Lee Gardens Eight as New Headquarters, Expected to Open Next Year",
-     "date": "2026-09-09"
-    },
-    {
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNRklKZjJZNF9HOUF3S2FhOXhfY1huRkYtTi16eWd6M3dtb2RsSnpja1RYS0xjVk9ONFdFc3ZLaGFmMTM0VUQycFZhWTNfekJLbmtkQU90M1FwRkZSN3NoTV8yLTBxTmN6cURCRVQ5Ulh2MjlFa0l0UkZYTzBqS19HSzlxZUZwR0ZvUkJXaVpEVzBmRnljNmNzWGxhWExjWG1JZDlGVFluaFhsVXdacDBjWldSUHAyVnhFNmZlaTM4MElOY2VxbmctTHgtVXN1NmVLN1VrT2RwRGs4X0hTMVg2YXhMVEhBcGFZRWs1LW56eGZ5SGZ6S2ZxdW4tWVNabDE1SmpyaHBIZXptSFQxOHoxVUxocVRBYUlGaDlFMzZlX0l5Nzc4V2VNRXpKMmFzMGZuLVVyTzJ5ellTZEdkSG9USDI5SllkakxjLTYxWkg4M1p0SnRPd184WDNGNDU0NWN3aXJlZ2VTT09ndzNLQ2xMNjBsYjVQMzFXb0FYcGxlTTI5SDZRMmxDbldQRkdfRkhrc2NKVjBXQmpGQ0JYN2JBcVBn?oc=5",
      "title": "ZA Bank's New Headquarters to Be Located in Lee Gardens Phase 8, Leasing Four Floors as a Major Tenant, with Plans to Expand Its Workforce Next Year",
      "date": "2026-09-09"
     },
     {
+     "name": "on.cc東網",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1RsMUlDRnhlV0pmRDhhTlZwb05vbzFqbzJlTzFEaUJ5NmNqVF9yWEJGRDFVYjZHRDNmRjAzdmFBdUJjNURzNmxxVzE5ejJBYzh3ZUhmM2VQa2JLNjNpWjhBTWFqNFdNUjJIYjlMd0JiNUsxcTNxeTdBN3AzcHJ6c05EVnZMeDhlblhzN0ExQQ?oc=5",
+     "title": "ZA Bank Leases Lee Gardens Eight as New Headquarters, Expected to Open Next Year",
+     "date": "2026-09-09"
+    },
+    {
      "name": "信報網站",
-     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQUG5sS1pYSUlOQXhWWjFFSGpucnp4NWhFT2lSbVhoQ1ZTSHZyZzE1b2NiTFJIaGxyYjlXZHhRNUpnU1pPbGJZdExoejhyZ2hsdGNURk5ocGtheWRWdDlBSUVVZF93WXFnV3dfekw5NHFoeTRBZDRJdS1tdlJBTVNsd01xbGJMWHgtT2V6M3RMdnBsX1IwZ19Ja1RmUUVVMEo4TkpwRmdVUmxZWVBpTU5pT2JOM2RFdGJNbmdMODFsTFp5bFBWVzRFVmtYZUpCR0JLRzRrdzZ4NTdWZXNFalRPT3lDTWwyZG9XMHgyUnpueGMtdzNtamt2eE1ySzdzS3lTNVJYNkx4UGw4Qk5FUDhoSnVQQk5oaWZ3ODdldXVTazc5UHZQMjRHLW9tcWZ6TE0?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOU2I4XzZDRFdMNHpNamVWdlpKSHVpVzlZOVVPcnJ4LVF5LWRNWWtrQ2pVZWdiQzZJWXdqLW9oUHR2a0pxdEZlakZOd1AtcGVJVmFtMElxeDBQY1VMYUFhbXVIQnlLdDZkVW53dlJwVmU2R25BYS1jaFNxWlUxXzcyVng2MjFFTXFWOThmNi1ZLWY2UXhzSE01NFJJYWFPU3pERWFkUzhraDV1QS1WWFJtUlZCM3JmR28wOFpnQklOT3htSG1PeHhVa3BaVl9zUTk0UHNnbmktMXdPVGRMMldCel9GaG1wTXotMFZ4S25YZUljTHJ3UzBQVncwSDhOV2FFc1BxMmw4REtEajN4SnNEbzRybjNxb05XNDRhYlI3Z0JKRURG?oc=5",
      "title": "ZA Bank leases 45,000 square feet of floor space in Lee Gardens Phase 8 for its headquarters",
      "date": "2026-09-09"
     },
@@ -5493,15 +5412,15 @@
      "date": "2026-09-09"
     },
     {
-     "name": "香港經濟日報HKET",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnl0S1U1WFJ2VkVqX0l5ak5EZmphT3hqaGNzVlNfaEFtWnJydDNJelYtb0piOWxFUXBOSDJiRXZxXzllbHZKRGJRQzdNbmdValdGaURXY3ktNjI4T25rMDNyRk1DcFpZc2xtOElvTlJma29pVTRMSDJvRkFoVlBIbnJ2NjNIazE1akE?oc=5",
-     "title": "【Digital Banking】ZA Bank Headquarters to Relocate to Lee Gardens Phase 8 in 2027 CEO: Feeling like watching my son graduate from elementary school",
-     "date": "2026-09-09"
-    },
-    {
      "name": "星島頭條",
      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNQTZ1QnlUZEFtVGJKRzQyNXlySUwxU0FxZUxkSHpwNlVTTlBROGJaS2V1MVBxLW1EU2RUTEJ4blhYdThzNmEyMFZpMDcxUEpLMUxNM0xBeVl0YWI5U2M1VXpIbTNic2x3a054clBXS1d4QlNwQmtBTTM4X012aXBsOWc2UjAyaDR3cE9nVEdDMmNPWGlSejlxZjlmcGs2RWFCSFlYVlFKbWJ3ZkdhV3RaMnVYMl95T0NnUW1rQ3FyX3lLMW0wanJoQnFmUzVTOFpKYWhiV21STE1lZ0ZKVm82dm9GNTc3eG51WjVlSmVWZl9rcUQwVzU2eC1wN3JTeDRxVWNRYkxDVHJXMnV4RnFVcnhBQjMyb3R4SkRkUm9wcGNvRFc4cjEwbkdMWTlOUmRsWE94amM5TjdRUU5LSi1XNWVqOFB1anVvZHZ0M3p4dXZMWXN1bUlmOERoakFLRGE5OU1mbmsyUHJWZmhEc2JoTDNEWS1rUQ?oc=5",
      "title": "Hysan reports strong pre-leasing at Lee Gardens Phase 8, with ZA Bank leasing four office floors for its headquarters.",
+     "date": "2026-09-09"
+    },
+    {
+     "name": "香港經濟日報HKET",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnl0S1U1WFJ2VkVqX0l5ak5EZmphT3hqaGNzVlNfaEFtWnJydDNJelYtb0piOWxFUXBOSDJiRXZxXzllbHZKRGJRQzdNbmdValdGaURXY3ktNjI4T25rMDNyRk1DcFpZc2xtOElvTlJma29pVTRMSDJvRkFoVlBIbnJ2NjNIazE1akE?oc=5",
+     "title": "【Digital Banking】ZA Bank Headquarters to Relocate to Lee Gardens Phase 8 in 2027 CEO: Feeling like watching my son graduate from elementary school",
      "date": "2026-09-09"
     },
     {
@@ -5515,16 +5434,10 @@
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZ0p3S0toY3JTSmFzY0tiaDU4Q0tmbWxvU2tIQ0t2NU9tN0NwUHlfbHBTSVdVVXp0U0JGdGEzYUQzcnR5M1hkanhsdTFWSGx3MG0tWUpTNjNJXzJkVnE4ZERfUDVLcldiNG9SWFdPVkJ4RVE5dmx3TUF5TVZ2aFh1cHB4Q1RXVTMyTGl4Y0dRYTZyUkVRbzUtTlJZbWJTVHNUeVVtSEZIczlQRzF4eGJXemVZZV9OMnZMb2YxT0ZyZGZZVmE1cGV6OENiZko2U3dVak5DTThfSHg1WXY1R3cyU3ZwZEJHOVIxdUpOM0RCaVRiS2tkUFFOalpWNWw?oc=5",
      "title": "ZA Bank Leases Four Floors of Lee Gardens Phase 8 for Its Headquarters",
      "date": "2026-09-10"
-    },
-    {
-     "name": "明報新聞網",
-     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNSTlHNEZBNWNtM0tIeFR2eFJoLTc2eWp0ZmFrYkRIVld1MzVMYTM3Z25OcVNkd3Z5T0hMVnBSZmhpUkJSNXE5em9SUWlyeVRWNWIwbXZnMEx6c2lmTXpDLTJIWXhZazJvX1B3dWhteTg0NjZzcHgza0hYbHY4c3BDQjJhX01ZX1dGQ0RQY01XTmE4UFVwRnFMZHg0RlhOWmJKbE1penotNUE1TUtEcF9oWDJBQS1FckhXUlEzZkxMcnBlQmFTVFBmNFE4NGxqeEFpeXVTTXk2UFlRVllHazRORVdJMGdnb0I1elhLTkdOQkFpblkwVlZ4YjNBWXozam5pa1lJOGpibFI0M1FucTlXVndNaTI3R2p1ZVMxMGRZRlRIaGFrQUl3bm5SUTBrZ2xORDFUb2JXeE0xTmxFeXpGbDB2YzZGSE9HbWxOQUUwYWRNb1BuMlkxLUdHZks2eGdEMVhGNVFfa19TZU1ZT0NlX1NqLVJRdVRm?oc=5",
-     "title": "ZhongAn rents approximately 45,000 square feet in Phase 8 of Lippo Centre, a 50% increase compared to its Cyberport headquarters.",
-     "date": "2026-09-10"
     }
    ],
-   "verification": "Corroborated by 10 outlets",
-   "score": 15,
+   "verification": "Corroborated by 9 outlets",
+   "score": 13,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -5537,8 +5450,7 @@
     "Mid-size space (45,000 sq ft) (+2)",
     "4 floors (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 10 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 9 outlets (+1)"
    ],
    "features": [
     "area:Causeway Bay",
@@ -5611,8 +5523,8 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 8,
-   "level": "HIGH",
+   "score": 7,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
@@ -5621,8 +5533,7 @@
     "Move-in: new premises need security systems (+2)",
     "Grade A office (per report) (+2)",
     "6 floors (+2)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.3 level on average across 5 re-ratings (+1)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Sha Tin / Tai Po (incl. Science Park)",
@@ -5682,7 +5593,7 @@
    ],
    "sources": [
     {
-     "name": "Bloomberg.com",
+     "name": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkRnQ1NvVjdmTndwN196ZVVDdVp0bmtHamxRS1FQQnF6eHczQk1CczZNQW9ZZ3BxNURtWWh2c2M5TC1SZy02UktZMVJzVHpPTlIxeVpQLXNnMU9Kb0U1dHpjcDdEY1JWcDgtdkxDQnhHRVZvOEtDOUdYY0l2Qm05TFRJM01taUxwSWRyRzdpWjFfSkJDTlBsbmZDMXluSjRyTEZtRlpxSk9ZbmJkcnNqZUh3?oc=5",
      "title": "Jump Trading Expands Office Space in Hong Kong’s IFC Building",
      "date": "2026-09-04"
@@ -5695,7 +5606,7 @@
     }
    ],
    "verification": "Corroborated by 2 outlets",
-   "score": 10,
+   "score": 8,
    "level": "HIGH",
    "thresholds": [
     8,
@@ -5706,8 +5617,7 @@
     "Grade A building: IFC (+2)",
     "11,000 sq ft (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 2 outlets (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+2)"
+    "Reported by 2 outlets (+1)"
    ],
    "features": [
     "area:Central / Sheung Wan",
@@ -5803,6 +5713,92 @@
    "is_new": false
   },
   {
+   "id": "eb1152f0b43d",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "Kowloon / N.T.",
+   "deal": "Sale",
+   "usage": "Office / commercial",
+   "district": "",
+   "building": "",
+   "building_zh": "",
+   "floor": "",
+   "unit": "",
+   "area_sqft": null,
+   "area_txt": "",
+   "price": 7000000.0,
+   "price_txt": "HK$7.0M",
+   "psf": "",
+   "record_source": "HKEX filing",
+   "party": "Hung Fat Ho Food Limited",
+   "party_source": "buyer, per HKEX filing",
+   "premises": "Flat D, 7/F. with balcony and utility platform, The Spectacle, 8 Cho Yuen Street, Kowloon, Hong Kong",
+   "line": "Hung Fat Ho Food Limited - Flat D, 7/F. with balcony and utility platform, The Spectacle, 8 Cho Yuen Street, Kowloon, Hong Kong",
+   "area": "Hong Kong (district not stated)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Buyer named in the filing: Hung Fat Ho Food Limited (subsidiary of / listed company Asia Grocery). Find their admin / facilities lead (links below).",
+    "Read the filing for the completion or lease start date, then time your approach before move-in / handover.",
+    "Contact the building management office for the fit-out timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Hung%20Fat%20Ho%20Food%20Limited%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Hung%20Fat%20Ho%20Food%20Limited%20Hong%20Kong%20office%20address"
+    },
+    {
+     "label": "Open the HKEX filing",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1130/2026113000011.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "name": "HKEX filing (Asia Grocery)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1130/2026113000011.pdf",
+     "title": "DISCLOSEABLE TRANSACTION\nACQUISITION OF A PROPERTY",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Official filing (HKEXnews)",
+   "score": 6,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Purchase HK$7.0M (+1)",
+    "Buyer / tenant named in an official HKEX filing (+3)",
+    "Office / commercial premises (+1)",
+    "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "deal:Sale",
+    "kind:transaction",
+    "party:named",
+    "record:HKEX filing",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office / commercial"
+   ],
+   "first_seen": "2026-11-30T11:35:28+08:00",
+   "is_new": true
+  },
+  {
    "id": "34df199d960c",
    "kind": "transaction",
    "date": "2026-11-27",
@@ -5881,7 +5877,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "75a34cf32df5",
@@ -6044,7 +6040,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "12fb01fc8cb6",
@@ -7020,7 +7016,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b02156c4e12f",
@@ -9322,7 +9318,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f9adf9dec999",
@@ -9572,7 +9568,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca2fa3175c45",
@@ -11123,7 +11119,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8583fd7bfdb6",
@@ -13994,247 +13990,6 @@
    "is_new": false
   },
   {
-   "id": "eba194620006",
-   "kind": "transaction",
-   "date": "2026-09-30",
-   "month": "2026-09",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Industrial",
-   "district": "Kwai Chung",
-   "building": "Hutchison Logistics Centre",
-   "building_zh": "和黃物流中心",
-   "floor": "03/F",
-   "unit": "14",
-   "area_sqft": 33002,
-   "area_txt": "33,002 ft² approx",
-   "price": 432326.0,
-   "price_txt": "HK$432,326/month",
-   "psf": "@13.1",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "03/F Unit 14, Hutchison Logistics Centre",
-   "line": "Tenant not named - 03/F Unit 14, Hutchison Logistics Centre (Leased for HK$432,326/month)",
-   "area": "Kwai Tsing / Tsuen Wan",
-   "sectors": [
-    "Logistics & Supply Chain"
-   ],
-   "sector": "Logistics & Supply Chain",
-   "who": "",
-   "pitch": "Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol",
-   "actions": [
-    "Get the tenant's name from a Land Registry search (IRIS Online, small fee) on Hutchison Logistics Centre 03/F 14.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Hutchison Logistics Centre's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/industrial/new-territories-kwai-chung-hutchison-logistics-centre/detail/3260400810/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/industrial/new-territories-kwai-chung-hutchison-logistics-centre/detail/3260400810/",
-     "title": "",
-     "date": "2026-09-30"
-    }
-   ],
-   "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Very large lease (33,002 sq ft) (+4)",
-    "Land Registry record: exact unit known (+1)"
-   ],
-   "features": [
-    "area:Kwai Tsing / Tsuen Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:Kowloon / N.T.",
-    "sector:Logistics & Supply Chain",
-    "size:xl",
-    "usage:Industrial"
-   ],
-   "first_seen": "2026-11-18T11:45:32+08:00",
-   "is_new": false
-  },
-  {
-   "id": "d7e8d9b96e85",
-   "kind": "transaction",
-   "date": "2026-09-30",
-   "month": "2026-09",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Industrial",
-   "district": "Kwai Chung",
-   "building": "Hutchison Logistics Centre",
-   "building_zh": "和黃物流中心",
-   "floor": "03/F",
-   "unit": "07",
-   "area_sqft": 32907,
-   "area_txt": "32,907 ft² approx",
-   "price": 431082.0,
-   "price_txt": "HK$431,082/month",
-   "psf": "@13.1",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "03/F Unit 07, Hutchison Logistics Centre",
-   "line": "Tenant not named - 03/F Unit 07, Hutchison Logistics Centre (Leased for HK$431,082/month)",
-   "area": "Kwai Tsing / Tsuen Wan",
-   "sectors": [
-    "Logistics & Supply Chain"
-   ],
-   "sector": "Logistics & Supply Chain",
-   "who": "",
-   "pitch": "Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol",
-   "actions": [
-    "Get the tenant's name from a Land Registry search (IRIS Online, small fee) on Hutchison Logistics Centre 03/F 07.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Hutchison Logistics Centre's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/industrial/new-territories-kwai-chung-hutchison-logistics-centre/detail/3260400810/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/industrial/new-territories-kwai-chung-hutchison-logistics-centre/detail/3260400810/",
-     "title": "",
-     "date": "2026-09-30"
-    }
-   ],
-   "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Very large lease (32,907 sq ft) (+4)",
-    "Land Registry record: exact unit known (+1)"
-   ],
-   "features": [
-    "area:Kwai Tsing / Tsuen Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:Kowloon / N.T.",
-    "sector:Logistics & Supply Chain",
-    "size:xl",
-    "usage:Industrial"
-   ],
-   "first_seen": "2026-11-18T11:45:32+08:00",
-   "is_new": false
-  },
-  {
-   "id": "bd4099d6702e",
-   "kind": "transaction",
-   "date": "2026-09-30",
-   "month": "2026-09",
-   "group": "Kowloon / N.T.",
-   "deal": "Sale",
-   "usage": "Commercial / industrial",
-   "district": "",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "HK$140 million",
-   "psf": "",
-   "record_source": "News",
-   "party": "HKUST",
-   "party_source": "per news report",
-   "premises": "See headline",
-   "line": "HKUST - HKUST purchases Sai Kung industrial building for HK$140 million",
-   "area": "Tseung Kwan O / Sai Kung",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
-   "actions": [
-    "Buyer named in news: HKUST. Find their facilities / admin lead (links below).",
-    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
-    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=HKUST%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=HKUST%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "SAI KUNG BUZZ",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVRpdUlBclViLWdTLXU4RkpnelYtYXdpdk5GUmw4YW8zeXdSLUUwc0FvY3RIU0JxaXAwTnJlV2FjMjVmUm53NUdCaEVhTUZ0WVB5TjBQZHBBYUpvdGZNNzNUemFPV25kQkZrbE02X014VXVwcFF3RGhsdk5LODhIbEhZeWRNWWoybkZvZ3lXVDhHTmJuS091Qjhn?oc=5",
-     "title": "HKUST purchases Sai Kung industrial building for HK$140 million",
-     "date": "2026-09-30"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Deal reported in news (+2)",
-    "Buyer / tenant named in a news report (+2)",
-    "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Tseung Kwan O / Sai Kung",
-    "deal:Sale",
-    "kind:transaction",
-    "party:named",
-    "record:News",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Commercial / industrial"
-   ],
-   "line_zh": "HKUST - HKUST purchases Sai Kung industrial building for HK$140 million",
-   "first_seen": "2026-10-26T06:47:09+08:00",
-   "is_new": false
-  },
-  {
    "id": "1b1d729b0e75",
    "kind": "transaction",
    "date": "2026-09-28",
@@ -14549,7 +14304,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -14557,7 +14312,8 @@
    ],
    "reasons": [
     "Purchase HK$24.0M (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -14571,7 +14327,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d86aa2ecb80",
@@ -14734,7 +14490,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-29T11:07:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1e27faa14715",
@@ -15687,8 +15443,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -15696,7 +15452,8 @@
    "reasons": [
     "Lease 2,794 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: China Resources Building (+2)"
+    "Grade A / landmark building: China Resources Building (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -16011,7 +15768,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -16019,7 +15776,8 @@
    ],
    "reasons": [
     "Lease 4,039 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -16173,8 +15931,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -16182,7 +15940,8 @@
    "reasons": [
     "Lease 2,978 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Great Eagle Centre (+2)"
+    "Grade A / landmark building: Great Eagle Centre (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -16336,8 +16095,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -16346,7 +16105,8 @@
     "Purchase HK$29.5M (+2)",
     "Office premises: fit-out and access control (+1)",
     "Whole floor(s) or several floors (+1)",
-    "Land Registry record: exact unit known (+1)"
+    "Land Registry record: exact unit known (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -16664,7 +16424,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -16672,7 +16432,8 @@
    ],
    "reasons": [
     "Lease 8,364 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -17313,8 +17074,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -17322,7 +17083,8 @@
    "reasons": [
     "Lease 6,842 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Sun Hung Kai Centre (+2)"
+    "Grade A / landmark building: Sun Hung Kai Centre (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -17394,7 +17156,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 6,
+   "score": 5,
    "level": "MEDIUM",
    "thresholds": [
     7,
@@ -17403,7 +17165,8 @@
    "reasons": [
     "Large lease (11,704 sq ft) (+3)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Central Plaza (+2)"
+    "Grade A / landmark building: Central Plaza (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -17475,8 +17238,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -17484,7 +17247,8 @@
    "reasons": [
     "Lease 3,142 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Central Plaza (+2)"
+    "Grade A / landmark building: Central Plaza (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -17556,8 +17320,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -17565,7 +17329,8 @@
    "reasons": [
     "Lease 2,812 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Central Plaza (+2)"
+    "Grade A / landmark building: Central Plaza (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -18382,8 +18147,8 @@
     }
    ],
    "verification": "Official filing (HKEXnews)",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -18391,7 +18156,8 @@
    "reasons": [
     "Purchase HK$12.0M (+1)",
     "Buyer / tenant named in an official HKEX filing (+3)",
-    "Office / commercial premises (+1)"
+    "Office / commercial premises (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -18544,8 +18310,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -18554,7 +18320,8 @@
     "Lease 6,895 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
     "Whole floor(s) or several floors (+1)",
-    "Land Registry record: exact unit known (+1)"
+    "Land Registry record: exact unit known (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -18820,88 +18587,6 @@
    "is_new": false
   },
   {
-   "id": "866bd3b953fa",
-   "kind": "transaction",
-   "date": "2026-10-22",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Sale",
-   "usage": "Commercial / industrial",
-   "district": "",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "Not stated",
-   "psf": "",
-   "record_source": "News",
-   "party": "Aaron Kwok",
-   "party_source": "per news report",
-   "premises": "See headline",
-   "line": "Aaron Kwok - Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
-   "area": "Island East (North Point / Quarry Bay / Taikoo)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
-   "actions": [
-    "Buyer named in news: Aaron Kwok. Find their facilities / admin lead (links below).",
-    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
-    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Yahoo 財經",
-     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNTzBVdFZNckZaR1FwLWpKZnF4UGo0XzRPeTVzbkVqTWtjdHN6Z0VlbjVBZmxyZGxPZVZ2aXRkdXY0WEtnQUNBZXpHNWJBOUMyQlBEdk9QWHEycDFnQUtDV3I4R2dnaElCd1hSeVB2UTB6QUV6QVNwa2p1TUd1ZVE5WHl2cm0tY1NzZmJseE84Y0NfSHNLNU1pYUJJUEdrSVdVNUhhQ1k4dDVyUWJITGwtQlFTbVJHOEdTaml4ZGlBbzhSdFIzZzNTQmYyS3hwLXRMVHdjcldsTFFKNWdicDVReHkyeVBYejUxLWdaRkpCMVJzZG5mSHJ0MnpweEdKS3ZfbUxyS3hiQUw2UXFVWVkyZFBFOGRDbEpUYklCWV83c0xGZlJ3V1NuU3o0SWNqYmR0S0N5ekFfekRNUVVwc1pNU0xxNHpwR2pfM0lKTVhDSHF0RWNjYjF0MHhCZzlHaHRiU1Fvb1o1ZjNTcWJmWGNYOUR4Y1NSN0c2ekQ5bm5wZDduNXQ1RTVKYTRaYUJjVnhZTmRlOFdKS3NMYXdkVUxyQVNpbXJ3MldIODdLS242ZmEteU1rUmVhSmh3?oc=5",
-     "title": "Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
-     "date": "2026-10-22"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Deal reported in news (+2)",
-    "Buyer / tenant named in a news report (+2)",
-    "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Island East (North Point / Quarry Bay / Taikoo)",
-    "deal:Sale",
-    "kind:transaction",
-    "party:named",
-    "record:News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Commercial / industrial"
-   ],
-   "party_zh": "郭富城",
-   "line_zh": "郭富城 - 明星入市｜郭富城628萬購柴灣工廈 比較隔籬張智霖3年前買入單位平4成",
-   "first_seen": "2026-10-31T06:58:41+08:00",
-   "is_new": false
-  },
-  {
    "id": "fc6fb419bf3d",
    "kind": "transaction",
    "date": "2026-10-21",
@@ -19124,7 +18809,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -19132,7 +18817,8 @@
    ],
    "reasons": [
     "Lease 6,584 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -19204,8 +18890,8 @@
     }
    ],
    "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
+   "score": 4,
+   "level": "LOW",
    "thresholds": [
     7,
     5
@@ -19213,7 +18899,8 @@
    "reasons": [
     "Lease 3,137 sq ft (+2)",
     "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: China Resources Building (+2)"
+    "Grade A / landmark building: China Resources Building (+2)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -19531,7 +19218,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -19539,7 +19226,8 @@
    ],
    "reasons": [
     "Lease 5,080 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -19608,9 +19296,15 @@
      "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-wing-on-house/detail/1240400720/",
      "title": "",
      "date": "2026-10-14"
+    },
+    {
+     "name": "香港經濟日報HKET",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFRRa05FSExCbVZLTGJkR2xXekRRSDQtYjlXQUZ1aEljVzQ2enMxaGQ1TXlVOVBqMlM3cFAyYUlEa2RmY2VBZV8wa2ZxcWNzNmg4OVZORHRrSmlqdGkwWXBDTkhDeVFpR0x0LWJQYlNOaUw3dTJ4Q0RnWjZoUFdDT2E1WHlNdHJ4MV9qSGZqOVd5QzVfLUh1TjZkZXN3Z3JGVVpmRlN5QzI0dW5wRlRPWFk0ZWhWMTFTdnByWHRHbVNydzg0MW1mQ1hab2FUTUF2dUhPOUhBX2hXbGFpek9yOGFRX3hoT0duWXpYZktMWQ?oc=5",
+     "title": "The entire floor of the Wing On Group Building was sold for HK$118 million, with a price per square foot of HK$8,853, marking a 17-year low. End-users took the opportunity to increase their holdings of floor space.",
+     "date": "2026-10-27"
     }
    ],
-   "verification": "Register record",
+   "verification": "Register record + news report",
    "score": 8,
    "level": "HIGH",
    "thresholds": [
@@ -19858,7 +19552,7 @@
     }
    ],
    "verification": "Register record",
-   "score": 3,
+   "score": 2,
    "level": "LOW",
    "thresholds": [
     7,
@@ -19866,7 +19560,8 @@
    ],
    "reasons": [
     "Lease 8,683 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)"
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -21358,7 +21053,7 @@
    "reasons": [
     "Purchase HK$12.5M (+1)",
     "Buyer / tenant named in an official HKEX filing (+3)",
-    "Team feedback on similar items: -0.5 level on average across 16 re-ratings (-1)"
+    "Team feedback on similar items: -0.6 level on average across 17 re-ratings (-1)"
    ],
    "features": [
     "area:Wan Chai",
@@ -21462,32 +21157,32 @@
   }
  ],
  "learning": {
-  "overrides": 18,
+  "overrides": 20,
   "features": [
    {
     "feature": "lead:Prospect networking",
-    "n": 14,
-    "avg": -0.43
+    "n": 15,
+    "avg": -0.53
+   },
+   {
+    "feature": "venue:major",
+    "n": 15,
+    "avg": -0.53
+   },
+   {
+    "feature": "kind:event",
+    "n": 16,
+    "avg": -0.44
+   },
+   {
+    "feature": "area:Wan Chai",
+    "n": 11,
+    "avg": -0.64
    },
    {
     "feature": "sector:Retail & Consumer",
     "n": 6,
     "avg": -1.0
-   },
-   {
-    "feature": "venue:major",
-    "n": 14,
-    "avg": -0.43
-   },
-   {
-    "feature": "kind:event",
-    "n": 15,
-    "avg": -0.33
-   },
-   {
-    "feature": "area:Wan Chai",
-    "n": 10,
-    "avg": -0.5
    },
    {
     "feature": "access:Public",
@@ -21505,14 +21200,24 @@
     "avg": -0.6
    },
    {
-    "feature": "kind:property",
-    "n": 3,
-    "avg": 1.0
+    "feature": "lead:Partner & market intel",
+    "n": 2,
+    "avg": -1.5
+   },
+   {
+    "feature": "sector:Security & Safety",
+    "n": 2,
+    "avg": -1.5
    },
    {
     "feature": "sector:Facility Management & Real Estate",
     "n": 2,
     "avg": 1.0
+   },
+   {
+    "feature": "lead:Exhibitor & organiser partnership",
+    "n": 3,
+    "avg": -0.67
    },
    {
     "feature": "access:Not stated in listing",
@@ -21525,14 +21230,9 @@
     "avg": 0.2
    },
    {
-    "feature": "sector:Education & Government",
+    "feature": "sector:Finance & Professional Services",
     "n": 2,
-    "avg": 0.0
-   },
-   {
-    "feature": "lead:Exhibitor & organiser partnership",
-    "n": 2,
-    "avg": 0.0
+    "avg": -0.5
    }
   ],
   "status": "ok"
@@ -21542,7 +21242,7 @@
    "group": "Events",
    "name": "AmCham HK events",
    "ok": true,
-   "count": 0
+   "count": 5
   },
   {
    "group": "Events",
@@ -21554,7 +21254,7 @@
    "group": "Events",
    "name": "BritCham HK events",
    "ok": true,
-   "count": 0
+   "count": 52
   },
   {
    "group": "Events",
@@ -21597,7 +21297,7 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" \"Grade A\" office tenant",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "group": "Property",
@@ -21615,13 +21315,13 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" leases floors tower",
    "ok": true,
-   "count": 43
+   "count": 28
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office \"moves to\" Central OR \"Island East\" OR \"Kowloon East\" OR \"West Kowloon\" OR Admiralty OR \"Quarry Bay\"",
    "ok": true,
-   "count": 34
+   "count": 46
   },
   {
    "group": "Property",
@@ -21633,25 +21333,25 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office lease \"sq ft\"",
    "ok": true,
-   "count": 11
+   "count": 50
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office relocation",
    "ok": true,
-   "count": 31
+   "count": 78
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" relocates headquarters tower",
    "ok": true,
-   "count": 15
+   "count": 7
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Nippon Express\" \"Hong Kong\" office OR warehouse OR relocate OR opens",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "group": "Property",
@@ -21663,7 +21363,7 @@
    "group": "Property",
    "name": "News search (EN): \"opens Hong Kong office\"",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "group": "Property",
@@ -21675,7 +21375,7 @@
    "group": "Property",
    "name": "News search (EN): asianinvestor.net",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "group": "Property",
@@ -21687,43 +21387,43 @@
    "group": "Property",
    "name": "News search (EN): businesswire.com",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "group": "Property",
    "name": "News search (EN): campaignasia.com",
    "ok": true,
-   "count": 45
+   "count": 66
   },
   {
    "group": "Property",
    "name": "News search (EN): datacenterdynamics.com",
    "ok": true,
-   "count": 62
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (EN): edgeprop.sg",
    "ok": true,
-   "count": 64
+   "count": 63
   },
   {
    "group": "Property",
    "name": "News search (EN): finews.asia",
    "ok": true,
-   "count": 100
+   "count": 12
   },
   {
    "group": "Property",
    "name": "News search (EN): globenewswire.com",
    "ok": true,
-   "count": 100
+   "count": 59
   },
   {
    "group": "Property",
    "name": "News search (EN): hongkongbusiness.hk",
    "ok": true,
-   "count": 10
+   "count": 100
   },
   {
    "group": "Property",
@@ -21735,7 +21435,7 @@
    "group": "Property",
    "name": "News search (EN): insideretail.asia",
    "ok": true,
-   "count": 32
+   "count": 100
   },
   {
    "group": "Property",
@@ -21747,13 +21447,13 @@
    "group": "Property",
    "name": "News search (EN): mingtiandi.com",
    "ok": true,
-   "count": 89
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (EN): news.gov.hk",
    "ok": true,
-   "count": 64
+   "count": 100
   },
   {
    "group": "Property",
@@ -21771,7 +21471,7 @@
    "group": "Property",
    "name": "News search (EN): realestateasia.com",
    "ok": true,
-   "count": 12
+   "count": 100
   },
   {
    "group": "Property",
@@ -21783,7 +21483,7 @@
    "group": "Property",
    "name": "News search (EN): rthk.hk",
    "ok": true,
-   "count": 66
+   "count": 100
   },
   {
    "group": "Property",
@@ -21795,13 +21495,13 @@
    "group": "Property",
    "name": "News search (EN): therealdeal.com",
    "ok": true,
-   "count": 59
+   "count": 92
   },
   {
    "group": "Property",
    "name": "News search (EN): thestandard.com.hk",
    "ok": true,
-   "count": 45
+   "count": 39
   },
   {
    "group": "Property",
@@ -21813,7 +21513,7 @@
    "group": "Property",
    "name": "News search (EN): w.media",
    "ok": true,
-   "count": 9
+   "count": 6
   },
   {
    "group": "Property",
@@ -21825,7 +21525,7 @@
    "group": "Property",
    "name": "News search (中文): am730.com.hk",
    "ok": true,
-   "count": 100
+   "count": 47
   },
   {
    "group": "Property",
@@ -21837,7 +21537,7 @@
    "group": "Property",
    "name": "News search (中文): dotdotnews.com",
    "ok": true,
-   "count": 31
+   "count": 38
   },
   {
    "group": "Property",
@@ -21855,25 +21555,25 @@
    "group": "Property",
    "name": "News search (中文): hkcd.com",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "group": "Property",
    "name": "News search (中文): hkej.com",
    "ok": true,
-   "count": 56
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (中文): hket.com",
    "ok": true,
-   "count": 61
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (中文): i-cable.com",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "group": "Property",
@@ -21885,7 +21585,7 @@
    "group": "Property",
    "name": "News search (中文): now.com",
    "ok": true,
-   "count": 88
+   "count": 35
   },
   {
    "group": "Property",
@@ -21897,7 +21597,7 @@
    "group": "Property",
    "name": "News search (中文): orangenews.hk",
    "ok": true,
-   "count": 64
+   "count": 63
   },
   {
    "group": "Property",
@@ -21933,49 +21633,49 @@
    "group": "Property",
    "name": "News search (中文): 商廈 樓層 成交 億",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "group": "Property",
    "name": "News search (中文): 寫字樓 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 33
+   "count": 74
   },
   {
    "group": "Property",
    "name": "News search (中文): 工廈 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 72
+   "count": 70
   },
   {
    "group": "Property",
    "name": "News search (中文): 承租 寫字樓 樓面 總部",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "group": "Property",
    "name": "News search (中文): 租客為 寫字樓 OR 商廈",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "group": "Property",
    "name": "News search (中文): 租用 甲廈 平方呎",
    "ok": true,
-   "count": 37
+   "count": 39
   },
   {
    "group": "Property",
    "name": "News search (中文): 萬購 全層 自用",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "group": "Property",
    "name": "News search (中文): 註冊處資料顯示 買家 有限公司",
    "ok": true,
-   "count": 28
+   "count": 25
   },
   {
    "group": "Property",
@@ -21987,19 +21687,19 @@
    "group": "Property",
    "name": "News search (中文): 進駐 甲廈 樓面",
    "ok": true,
-   "count": 8
+   "count": 41
   },
   {
    "group": "Property",
    "name": "News search (中文): 預租 甲廈 總部",
    "ok": true,
-   "count": 20
+   "count": 10
   },
   {
    "group": "Property",
    "name": "News search (中文): 香港 寫字樓 搬遷",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "group": "Property",
@@ -22017,13 +21717,13 @@
    "group": "Transactions",
    "name": "Centaline Commercial transaction register",
    "ok": true,
-   "count": 2221
+   "count": 2187
   },
   {
    "group": "Transactions",
    "name": "HKEXnews filings (named buyers / tenants)",
    "ok": true,
-   "count": 20
+   "count": 21
   }
  ],
  "sectors": [

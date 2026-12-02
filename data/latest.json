@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:00:32+08:00",
+ "generated": "2026-12-03T01:40:25+08:00",
  "property_days": 90,
  "events": [
   {
@@ -1703,7 +1703,7 @@
     "venue:major"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9b1f5c906c16",
@@ -1768,7 +1768,7 @@
     "venue:major"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "49a6714d3d4f",
@@ -2508,7 +2508,7 @@
     "venue:major"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fea79ec883a2",
@@ -2690,9 +2690,13 @@
     {
      "name": "HKCEC event calendar",
      "url": "http://www.affordableartfair.com/fairs/hong-kong"
+    },
+    {
+     "name": "Official event website (date read from page)",
+     "url": "https://affordableartfair.com/fairs/hong-kong/"
     }
    ],
-   "verification": "Official listing",
+   "verification": "Official listing · 2 sources",
    "score": 8,
    "level": "HIGH",
    "thresholds": [
@@ -3062,6 +3066,82 @@
  ],
  "property": [
   {
+   "id": "398762987683",
+   "kind": "property",
+   "headline": "Kentuckiana Moving Opens Elizabethtown Office Serving Central Kentucky, Hardin County and Fort Knox",
+   "date": "2026-12-02",
+   "first_reported": "2026-12-02",
+   "month": "2026-12",
+   "company": "Kentuckiana Moving",
+   "types": [
+    "Relocation",
+    "New office"
+   ],
+   "type": "Relocation",
+   "building": "",
+   "landlords": [],
+   "area": "Central / Sheung Wan",
+   "grade": "Prime office district",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Landlords' asset & property managers, building management offices, FM companies",
+   "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
+   "actions": [
+    "Find Kentuckiana Moving's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at Central / Sheung Wan for the fit-out timeline and contractor.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Kentuckiana%20Moving%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Kentuckiana%20Moving%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EIN Presswire",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0FYNThKZlVJZkVQeC12OVFBa2xSTmhZU0xSMDhlYXJxSEJwbVlYVUpZY1FqVC1Vb0Fla3NTOS10SkVNYWNpTnFibnFqTTd6ZkhPOWxTU1lDcjAxMWdkb3RWd0o3bXlobnUxaU9Ba01YUmVHYnJXRGc4Vlo0bXh2dEhLdlBnM1JweG5jQUNQT215aFV4Z0FfemRxbjhheHdwRzREamtRenQ4NTUwYVdoNnBmN2lqUW0tdUR0MHg3bW0tMEtlMDRLa0pvc29KSDN4Mk45QVMwTmVRMlpvNVE?oc=5",
+     "title": "Kentuckiana Moving Opens Elizabethtown Office Serving Central Kentucky, Hardin County and Fort Knox",
+     "date": "2026-12-02"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "Move-in: new premises need security systems (+2)",
+    "Prime office district: Central / Sheung Wan (+1)",
+    "Team feedback on similar items: +0.2 level on average across 12 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Central / Sheung Wan",
+    "grade:Prime office district",
+    "kind:property",
+    "move:New office",
+    "move:Relocation",
+    "sector:Facility Management & Real Estate"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
    "id": "7ce90f7281f6",
    "kind": "property",
    "headline": "TVB's Qianhai Headquarters Opens, New Dramas Begin Filming, Gradually Moving to Shenzhen and Guangzhou for Location Shoots",
@@ -3136,80 +3216,83 @@
    "company_zh": "開拍新劇陸續",
    "headline_zh": "TVB前海總部開幕 開拍新劇陸續進駐深廣取景",
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "da1903b226d4",
+   "id": "a629ec878b71",
    "kind": "property",
-   "headline": "MFO Farro Capital opens Hong Kong office as AUM hits $4bn",
-   "date": "2026-11-27",
-   "first_reported": "2026-11-27",
+   "headline": "Under the leadership of Shing-Tung Yau, the Asian Mathematical Alliance establishes its headquarters in Hong Kong, with plans to be based at The Chinese University of Hong Kong and to integrate with Shenzhen's scientific research and development in the Lok Ma Chau Loop Hong Kong Park - Hong Kong",
+   "date": "2026-11-26",
+   "first_reported": "2026-11-26",
    "month": "2026-11",
-   "company": "MFO Farro Capital",
+   "company": "CUHK",
    "types": [
-    "New office"
+    "New HQ",
+    "Relocation"
    ],
-   "type": "New office",
+   "type": "New HQ",
    "building": "",
    "landlords": [],
    "area": "Hong Kong (district not stated)",
    "grade": "Not stated",
    "sectors": [
-    "Facility Management & Real Estate"
+    "Education & Government"
    ],
-   "sector": "Facility Management & Real Estate",
+   "sector": "Education & Government",
    "size": null,
    "size_txt": "",
    "floors": null,
    "floors_txt": "",
-   "lang": "en",
-   "who": "Landlords' asset & property managers, building management offices, FM companies",
-   "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
+   "lang": "zh",
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
    "actions": [
-    "Find MFO Farro Capital's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Find CUHK's workplace / facilities / office-admin lead in Hong Kong (links below).",
     "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
-    "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
     "Update Status here after each contact so the team can see progress."
    ],
    "links": [
     {
      "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=MFO%20Farro%20Capital%20Hong%20Kong%20facilities"
+     "url": "https://www.linkedin.com/search/results/people/?keywords=CUHK%20Hong%20Kong%20facilities"
     },
     {
      "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=MFO%20Farro%20Capital%20Hong%20Kong%20office%20address"
+     "url": "https://www.google.com/search?q=CUHK%20Hong%20Kong%20office%20address"
     }
    ],
    "sources": [
     {
-     "name": "Citywire",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVdNdmJfemJFNG5pVGFkYS1NSkpNUGN0a3k3Y3BRcHNQN1NCWHpvQ2lPc0hES1VlaXdMelhOMlJEOGQ3em56TzNoZE1USU5UUk1mN3FQSG9nazRIQzlrd1R4bF9scFdlUnlMbHd3TkxxSnhWeUo2MXZjQmk1MWdRdGQyUXRGSTNKc25hR05LcVVQZndrT2N2dWp5UlM?oc=5",
-     "title": "MFO Farro Capital opens Hong Kong office as AUM hits $4bn",
-     "date": "2026-11-27"
+     "name": "香港文匯報",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WTnBLLXJSVWtkUTJDbXhiQnNBNUI2cUphT0pQU3ZHSkdCa3lPOGUtQnRtdzZwRkpOWGh6UGNjN1hCVjdWLVJzNklweTQtRHlJSTA5bWM2aG5vX3NJa3NBSmxWcW5xLXNXeEZ4NnFiVWx2a21HaTZZ?oc=5",
+     "title": "Under the leadership of Shing-Tung Yau, the Asian Mathematical Alliance establishes its headquarters in Hong Kong, with plans to be based at The Chinese University of Hong Kong and to integrate with Shenzhen's scientific research and development in the Lok Ma Chau Loop Hong Kong Park - Hong Kong",
+     "date": "2026-11-26"
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 2,
-   "level": "LOW",
+   "score": 5,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
-    "New office opening (+1)",
-    "Team feedback on similar items: +0.2 level on average across 9 re-ratings (+1)"
+    "New headquarters fit-out (+3)",
+    "Move-in: new premises need security systems (+2)"
    ],
    "features": [
     "area:Hong Kong (district not stated)",
     "grade:Not stated",
     "kind:property",
-    "move:New office",
-    "sector:Facility Management & Real Estate"
+    "move:New HQ",
+    "move:Relocation",
+    "sector:Education & Government"
    ],
-   "first_seen": "2026-11-30T11:35:28+08:00",
-   "is_new": false
+   "headline_zh": "丘成桐牽頭亞洲數學聯盟在港成立總部擬設於中大爭取進駐河套香港園區結合深圳科研發展- 香港",
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
   },
   {
    "id": "80b7cf75c0e2",
@@ -3293,8 +3376,8 @@
    "id": "1181d36c878b",
    "kind": "property",
    "headline": "E.SUN Bank moves into West Kowloon IGC, occupying 75,000 square feet of floor space at a rental rate of approximately $45 per square foot.",
-   "date": "2026-11-24",
-   "first_reported": "2026-11-24",
+   "date": "2026-11-23",
+   "first_reported": "2026-11-23",
    "month": "2026-11",
    "company": "E.SUN Commercial Bank",
    "types": [
@@ -3339,7 +3422,7 @@
      "name": "Yahoo 財經",
      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZi1uZWt0Zzh0ajQ1b0E4VVo4bnp5R1NRZlBrSEpLWmhqVURwZ1l5U1h0LVB6WjltY1llWVZMcTJ6SVFJUHA1aGg5VDNDMFR6WUFzb0ZCTlRmWFJGdlZLakExSzl0em5fOTBNX0NLSW1Id1JBemV3aXZMYnZTZ0p1Z0JIRXAxN09RN1dRai1FakNOd1dydUFEa1BsTUpLU21sNHdaQTZncEd4VVNZQUVDWEF5bzRBTE4ySW5yam12NTdpZ1ROQ0ZpYjNrVHBIVENfS3lMNmdmaG8wT3V6SlMxUnJMbWlKM3hPSlZDQ0JWOUhOdFRTdTJ0WFdFVlFjanhFMGZUb0lYQjdONGhpRzNkYW9DM1dXYzBDcmJocElEbUdteEdDaEttUmtTS215d0dnT25tZzhXNA?oc=5",
      "title": "E.SUN Bank moves into West Kowloon IGC, occupying 75,000 square feet of floor space at a rental rate of approximately $45 per square foot.",
-     "date": "2026-11-24"
+     "date": "2026-11-23"
     }
    ],
    "verification": "Single outlet: open source to confirm",
@@ -3367,155 +3450,6 @@
    "company_zh": "玉山銀行",
    "headline_zh": "玉山銀行進駐西九IGC 涉7.5萬呎樓面 呎租約45元",
    "first_seen": "2026-11-24T14:11:49+08:00",
-   "is_new": false
-  },
-  {
-   "id": "5ee6f30d6f93",
-   "kind": "property",
-   "headline": "Under the leadership of Shing-Tung Yau, the Asian Mathematical Alliance establishes its headquarters in Hong Kong, with plans to be based at The Chinese University of Hong Kong and to integrate with Shenzhen's scientific research and development in the Lok Ma Chau Loop Hong Kong Park - Hong Kong",
-   "date": "2026-11-24",
-   "first_reported": "2026-11-24",
-   "month": "2026-11",
-   "company": "CUHK",
-   "types": [
-    "New HQ",
-    "Relocation"
-   ],
-   "type": "New HQ",
-   "building": "",
-   "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
-   "sectors": [
-    "Education & Government"
-   ],
-   "sector": "Education & Government",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "zh",
-   "who": "Campus estates & security offices, school administrators, public-facility managers",
-   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
-   "actions": [
-    "Find CUHK's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=CUHK%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=CUHK%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "香港文匯報",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VElxZVZwWTZCTXkwcmV2eWhqeWxzSFo4VF8zcktjZWo1dC1rTmJnVnFxdU9RUmdoNlVNa00yRll3N0ZPc2lrM1o4NzNGNFRqb3Vrek1rM0pSOEFfU1c2d0pLbnR6WE1CQ0VIRFNvUmNpSzQyTXdv?oc=5",
-     "title": "Under the leadership of Shing-Tung Yau, the Asian Mathematical Alliance establishes its headquarters in Hong Kong, with plans to be based at The Chinese University of Hong Kong and to integrate with Shenzhen's scientific research and development in the Lok Ma Chau Loop Hong Kong Park - Hong Kong",
-     "date": "2026-11-24"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New headquarters fit-out (+3)",
-    "Move-in: new premises need security systems (+2)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
-    "kind:property",
-    "move:New HQ",
-    "move:Relocation",
-    "sector:Education & Government"
-   ],
-   "headline_zh": "丘成桐牽頭亞洲數學聯盟在港成立總部擬設於中大爭取進駐河套香港園區結合深圳科研發展- 香港",
-   "first_seen": "2026-11-25T12:57:12+08:00",
-   "is_new": false
-  },
-  {
-   "id": "382191c2bbc5",
-   "kind": "property",
-   "headline": "Hong Kong pledges extra US$20m to AIIB special fund as bank sets up city office",
-   "date": "2026-11-21",
-   "first_reported": "2026-11-21",
-   "month": "2026-11",
-   "company": "bank",
-   "types": [
-    "New office"
-   ],
-   "type": "New office",
-   "building": "",
-   "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
-   "sectors": [
-    "Finance & Professional Services"
-   ],
-   "sector": "Finance & Professional Services",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "en",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
-   "actions": [
-    "Find bank's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=bank%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=bank%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWNVMFZQMEwxdWN3c0ZTcEkwSnRjWmFMT0FSNnNnWllXVmpLSEFuZXFsTVdvRWNUV2JkN0FuNm5HZzY1VF94amNSWnhiS2NkT0l0eEVVUmVYVXJjRmZJOVhWTnp1Y3paV1p2TU1kQmQzLWhEdDRFZWlfM1FYNV9HWFlzZFRkMVFsZVFMZjE2Y3JxLTdLc1pOUE9ucS1wYXpoandoYmdEczB0OTdTVndhckhuT1dEZW01UmNZYmFVYUZCSjFIZVlfaEcwREVDMExYMy1NZ0ZR0gHWAUFVX3lxTE5Gb3RXdmdfNnBnU25kT1B5eUFPQnl5dDhUdjFNLXNCcWVsVDZJOFJudEZBa2dWbkpxZmx6d1BxN09lMlhTNnlETHR0RnhQbGxHcVEyVHhTWmNTQmMtZk5TdmxOZUNIVzdKczg3aW1VaGRaWGc3alJtcUdOWTBVWnRmYTFyM3dTdGxiYWI4NWZBTHVNLUJzY2hhRnExRTFZUm0zZ2xMWThSNXFZU1diemRKX3M4bUxoMnRaVDZiay1OMS1nVElRbXA4UG9CNmF5TzRsQjRvakE?oc=5",
-     "title": "Hong Kong pledges extra US$20m to AIIB special fund as bank sets up city office",
-     "date": "2026-11-21"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 3,
-   "level": "LOW",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
-    "kind:property",
-    "move:New office",
-    "sector:Finance & Professional Services"
-   ],
-   "first_seen": "2026-11-22T10:24:46+08:00",
    "is_new": false
   },
   {
@@ -3593,6 +3527,93 @@
    "is_new": false
   },
   {
+   "id": "dddf20c58b93",
+   "kind": "property",
+   "headline": "US asset manager Federated Hermes opens office in Hong Kong",
+   "date": "2026-11-17",
+   "first_reported": "2026-11-05",
+   "month": "2026-11",
+   "company": "Hermès",
+   "types": [
+    "New office"
+   ],
+   "type": "New office",
+   "building": "",
+   "landlords": [],
+   "area": "Hong Kong (district not stated)",
+   "grade": "Not stated",
+   "sectors": [
+    "Luxury & HNW Goods",
+    "Finance & Professional Services"
+   ],
+   "sector": "Luxury & HNW Goods",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks",
+   "pitch": "Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices",
+   "actions": [
+    "Find Hermès's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
+    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
+    "Pitch: Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Herm%C3%A8s%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Herm%C3%A8s%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEgzSXJIaEk5d0VRVnVFS0JhWDlxcWdFbzdub0hoc19UeWREUE1QRFh2eU0xTzc4QnVkVGIwV2V5WmJwaHlROU4yN01rUXJfQlRiTFk4VTRyVU1ObEUzSFM3dG9iQzBiVHJGQUcxU2lhT193dzNLdGl5cVdlbXVTXzliampHMUozRXV3LU1jeUJ3dmJyM29UbmRRSUN6SEl4SUlVUWFXSU12ZjF1UmVzZGU5OUFfV1BKU0plc2t2ZGVwR3laSHJVRTRxZEVzaXotUm1UejV30gHWAUFVX3lxTE1kRlVBUzNubUk4bnJmNzZXTk4wVmJnM213MmRjT2syTm1wNXZNNHJFSVloYnRCcW5OLU1aWlV6SzdBMDNWVkRYLTBJaHItajVDTU1ORDJiOE1paVpwcnN6YjJReXd5eE9kSWJoZ3lReXdPZUZhekJDMGpMSDRTUE5SNTVWdHkzQ0gyWmFMaEwwVHVubXM0RGVLRy1TMXlVcmxjdG41ZHMxNUZZZzBMMG8yUEwwQ0xWNGx4U00xTHBDakswNFBIQ3NJdk96R2VpUUg1Qy1MVmc?oc=5",
+     "title": "US asset manager Federated Hermes opens office in Hong Kong",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeC14bE1YaTZnRy1UTmY5MUw4RDAwZEdBQkVvTzJUc2llSXVUOVI2OVI3RlY2NExmVThKWDNhaWhIRkRCOFUzQ0xCRnRGUlZpcDNNT2k4OEkwUl8zQ3lJNV81NWFNYkl2dXM5V0hOYlRjU3IxOFA2YjdsdWZKZjNlNFBLTGhvcTFtMjhfWjg1eWJyQlpRa3Uw?oc=5",
+     "title": "Federated Hermes opens Hong Kong office - Pittsburgh Business Times",
+     "date": "2026-11-12"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzNGZDN2OUpEZHd4cndrOUcwQ1NHN0IxUG83M0ROMzFWSW50Tkt4WEttQ2R0VDRSaThaanhWYTg2X0wtakpEeWZUYms2dmUyWndpVVZHUlRFUUdnVmUxa05qcHhtWUpHR1QtUFJJcVRwal9TZEJkRmxBckdnSlNlTU9SZmVhWTA1cEZfcldwa01nZEo1c0ZaaFRSMG8wQQ?oc=5",
+     "title": "Federated Hermes opens Hong Kong office",
+     "date": "2026-11-17"
+    }
+   ],
+   "verification": "Corroborated by 3 outlets",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "New office opening (+1)",
+    "High-security tenant (finance / legal / luxury / data) (+2)",
+    "Reported by 3 outlets (+1)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "grade:Not stated",
+    "kind:property",
+    "move:New office",
+    "sector:Luxury & HNW Goods"
+   ],
+   "first_seen": "2026-11-06T07:08:37+08:00",
+   "is_new": false
+  },
+  {
    "id": "86b05a73087f",
    "kind": "property",
    "headline": "Ping An Insurance to move into Hong Kong tower atop West Kowloon rail hub",
@@ -3664,93 +3685,6 @@
     "sector:Finance & Professional Services"
    ],
    "first_seen": "2026-11-17T12:39:34+08:00",
-   "is_new": false
-  },
-  {
-   "id": "dddf20c58b93",
-   "kind": "property",
-   "headline": "US asset manager Federated Hermes opens office in Hong Kong",
-   "date": "2026-11-17",
-   "first_reported": "2026-11-05",
-   "month": "2026-11",
-   "company": "Hermès",
-   "types": [
-    "New office"
-   ],
-   "type": "New office",
-   "building": "",
-   "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
-   "sectors": [
-    "Luxury & HNW Goods",
-    "Finance & Professional Services"
-   ],
-   "sector": "Luxury & HNW Goods",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "en",
-   "who": "Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks",
-   "pitch": "Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices",
-   "actions": [
-    "Find Hermès's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
-    "Pitch: Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Herm%C3%A8s%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Herm%C3%A8s%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEgzSXJIaEk5d0VRVnVFS0JhWDlxcWdFbzdub0hoc19UeWREUE1QRFh2eU0xTzc4QnVkVGIwV2V5WmJwaHlROU4yN01rUXJfQlRiTFk4VTRyVU1ObEUzSFM3dG9iQzBiVHJGQUcxU2lhT193dzNLdGl5cVdlbXVTXzliampHMUozRXV3LU1jeUJ3dmJyM29UbmRRSUN6SEl4SUlVUWFXSU12ZjF1UmVzZGU5OUFfV1BKU0plc2t2ZGVwR3laSHJVRTRxZEVzaXotUm1UejV30gHWAUFVX3lxTE1kRlVBUzNubUk4bnJmNzZXTk4wVmJnM213MmRjT2syTm1wNXZNNHJFSVloYnRCcW5OLU1aWlV6SzdBMDNWVkRYLTBJaHItajVDTU1ORDJiOE1paVpwcnN6YjJReXd5eE9kSWJoZ3lReXdPZUZhekJDMGpMSDRTUE5SNTVWdHkzQ0gyWmFMaEwwVHVubXM0RGVLRy1TMXlVcmxjdG41ZHMxNUZZZzBMMG8yUEwwQ0xWNGx4U00xTHBDakswNFBIQ3NJdk96R2VpUUg1Qy1MVmc?oc=5",
-     "title": "US asset manager Federated Hermes opens office in Hong Kong",
-     "date": "2026-11-05"
-    },
-    {
-     "name": "The Business Journals",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeC14bE1YaTZnRy1UTmY5MUw4RDAwZEdBQkVvTzJUc2llSXVUOVI2OVI3RlY2NExmVThKWDNhaWhIRkRCOFUzQ0xCRnRGUlZpcDNNT2k4OEkwUl8zQ3lJNV81NWFNYkl2dXM5V0hOYlRjU3IxOFA2YjdsdWZKZjNlNFBLTGhvcTFtMjhfWjg1eWJyQlpRa3Uw?oc=5",
-     "title": "Pittsburgh-based Federated Hermes opens Hong Kong office - Pittsburgh Business Times",
-     "date": "2026-11-12"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzNGZDN2OUpEZHd4cndrOUcwQ1NHN0IxUG83M0ROMzFWSW50Tkt4WEttQ2R0VDRSaThaanhWYTg2X0wtakpEeWZUYms2dmUyWndpVVZHUlRFUUdnVmUxa05qcHhtWUpHR1QtUFJJcVRwal9TZEJkRmxBckdnSlNlTU9SZmVhWTA1cEZfcldwa01nZEo1c0ZaaFRSMG8wQQ?oc=5",
-     "title": "Federated Hermes opens Hong Kong office",
-     "date": "2026-11-17"
-    }
-   ],
-   "verification": "Corroborated by 3 outlets",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 3 outlets (+1)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
-    "kind:property",
-    "move:New office",
-    "sector:Luxury & HNW Goods"
-   ],
-   "first_seen": "2026-11-06T07:08:37+08:00",
    "is_new": false
   },
   {
@@ -4071,9 +4005,7 @@
    ],
    "type": "Lease / pre-lease",
    "building": "IGC",
-   "landlords": [
-    "Sun Hung Kai Properties"
-   ],
+   "landlords": [],
    "area": "Tsim Sha Tsui / West Kowloon",
    "grade": "Grade A building (named)",
    "sectors": [
@@ -4089,7 +4021,7 @@
    "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
    "actions": [
     "Find Huawei's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call Sun Hung Kai Properties leasing / building management at IGC for the fit-out timeline, contractor and consultant.",
+    "Call the building management office at IGC for the fit-out timeline and contractor.",
     "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
     "Update Status here after each contact so the team can see progress."
@@ -4109,12 +4041,6 @@
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQT1ctNmpxX3pPZGhQTFEyT2MzNjFrcXR0WEdkUU05WW1VRlNXUGtuSkQycGh3QVE2VVhSckR2b3ZOQTJrX2JiLWVCOEE1LThlWTd0MzNqcTgzWnZSQ1lFM2IyN09MVGkwNjBHZ3JGaEdnUkhkREdjRlVFdEV2c1A2UjBPQ0pudDg3VUQ0ZFJ5Ulg2MFlnVDdtaGtQR3hmTEJ6ZDZoWUxYeVduUUlXWktwUTRTekpqTmVBejczQ1NHV0JHamR2ZlZudWMyQVozdEJuR3RrTXFtQnZ4TGV4U1BjdkNQNWx2REN1TGFlUHNOUU1mMU5TOWVGdDdzMUpTY0VTODJsWV9JZzFqRXNKUGNZZE1yNTllUWYzTHFSREV1VzBLTDN0Um5ZcUhreWlIajZ1Y24xeXJFd05lczJOWVE2cWp6d0dad3FTaGpRNlNvYnkxeDFEdWlRV1h5X0RuM2I2STl4WEdlQXdvc05OUzZMakhYelZOTmwxQnVEbUw2SEtUWlBlUTkxZ3JLZVZuc0YxTVQ2VVJ6dw?oc=5",
      "title": "Tech giant Huawei reportedly negotiating to lease two floors at the West Kowloon IGC! Covering approximately 70,000 square feet of floor space, with a rent of around HK$40 per square foot.",
-     "date": "2026-11-04"
-    },
-    {
-     "name": "Yahoo 財經",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNT284elIwM19vemdGYUt0eGM1REJURkp6WXFmcWdEX1RpWF9iRGZfQ0xLNHp2THJ3Tk4xYjlLLWwtU1JxYjNCX25UOS1DMlBObVBsM1dfTFZBOTZXdnhXbDdISlNMMXI1aUpjb0pLbFFwMDdtdy1jMEZqR2RrYzBzVFVKUnJGRTN5YmZmdVdaeks4eGNoWU1oRzhkTnpqbkMxdTJTWU9xLWg4WXZkWVo3elBydHpVLVdlakFSay1sNjZNZnZFRmJoS1E0SGw0UVRROV9McWx5YWNrSXRic01LbXkzOWlaNm9mMEdQYzV0OHZqTE4wRWpXandUcEFFLUJuWDhYWGhSS0ppWjFUU1J2djVOeUdCdVUyWG5nbTA4aFg5b1FiYkxLYmcxY1BmLTRXWW5HNE5yWFQ1YUdGVHVlV052OHFiU2wwNzRTVnFUbUxDZUZiNFp5QlUydkdZeGk2Wmo1ZEQ1RnFabTkyZHUtXzJOMXBTM21QWXV5QlpmNV9wZTBDeHR0LXpyUl9iZkt4a2NlNGZR?oc=5",
-     "title": "West Kowloon Landmark | New World Development's IGC reportedly leased two floors totaling 70,000 square feet to Huawei, with an estimated monthly rent of HK$2.8 million.",
      "date": "2026-11-04"
     },
     {
@@ -4151,6 +4077,79 @@
    ],
    "headline_zh": "科技巨頭「華為」傳洽租西九IGC兩層！涉約7萬呎樓面 呎租約40蚊",
    "first_seen": "2026-11-05T07:07:10+08:00",
+   "is_new": false
+  },
+  {
+   "id": "657bb72b05aa",
+   "kind": "property",
+   "headline": "Global legal body opens Hong Kong office, boosts city's law hub push",
+   "date": "2026-11-02",
+   "first_reported": "2026-11-02",
+   "month": "2026-11",
+   "company": "Global legal body",
+   "types": [
+    "New office"
+   ],
+   "type": "New office",
+   "building": "",
+   "landlords": [],
+   "area": "Hong Kong (district not stated)",
+   "grade": "Not stated",
+   "sectors": [
+    "Finance & Professional Services"
+   ],
+   "sector": "Finance & Professional Services",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
+   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "actions": [
+    "Find Global legal body's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
+    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
+    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Global%20legal%20body%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Global%20legal%20body%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW1CTkhrS19wZTRNNHJ6dmw0dkxBQzZGaFI4Q2dqVU8tV3BaaVBlajlJLTdKYlRtUWpISmJWcnpvcUdZdlVDaUZLWnN4c25OcllHSnZDZkNpcEVmSXIybml2dkxjUDR6dEtQb0FVVzhYaERXTlhYZjBFSXBOTmpJSU5RVDgxQkE5OHNBM2x1YktQbWtPR2tqZ091RFlUU19UUjFEX1lkQTFFMGUxY0xLQjNWVzZWNDg1eTd2SFA1UzNKZw?oc=5",
+     "title": "Global legal body opens Hong Kong office, boosts city's law hub push",
+     "date": "2026-11-02"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "New office opening (+1)",
+    "High-security tenant (finance / legal / luxury / data) (+2)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "grade:Not stated",
+    "kind:property",
+    "move:New office",
+    "sector:Finance & Professional Services"
+   ],
+   "first_seen": "2026-11-03T07:01:56+08:00",
    "is_new": false
   },
   {
@@ -4300,77 +4299,78 @@
    "is_new": false
   },
   {
-   "id": "657bb72b05aa",
+   "id": "b98d574028eb",
    "kind": "property",
-   "headline": "Global legal body opens Hong Kong office, boosts city's law hub push",
-   "date": "2026-11-02",
-   "first_reported": "2026-11-02",
-   "month": "2026-11",
-   "company": "Global legal body",
+   "headline": "Shandong Weigao Relocates Principal Hong Kong Office to Central District",
+   "date": "2026-10-31",
+   "first_reported": "2026-10-31",
+   "month": "2026-10",
+   "company": "Shandong Weigao",
    "types": [
-    "New office"
+    "Relocation"
    ],
-   "type": "New office",
+   "type": "Relocation",
    "building": "",
    "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
+   "area": "Central / Sheung Wan",
+   "grade": "Prime office district",
    "sectors": [
-    "Finance & Professional Services"
+    "Facility Management & Real Estate"
    ],
-   "sector": "Finance & Professional Services",
+   "sector": "Facility Management & Real Estate",
    "size": null,
    "size_txt": "",
    "floors": null,
    "floors_txt": "",
    "lang": "en",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "who": "Landlords' asset & property managers, building management offices, FM companies",
+   "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
    "actions": [
-    "Find Global legal body's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Find Shandong Weigao's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at Central / Sheung Wan for the fit-out timeline and contractor.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
     "Update Status here after each contact so the team can see progress."
    ],
    "links": [
     {
      "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Global%20legal%20body%20Hong%20Kong%20facilities"
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Shandong%20Weigao%20Hong%20Kong%20facilities"
     },
     {
      "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Global%20legal%20body%20Hong%20Kong%20office%20address"
+     "url": "https://www.google.com/search?q=Shandong%20Weigao%20Hong%20Kong%20office%20address"
     }
    ],
    "sources": [
     {
-     "name": "Nikkei Asia",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW1CTkhrS19wZTRNNHJ6dmw0dkxBQzZGaFI4Q2dqVU8tV3BaaVBlajlJLTdKYlRtUWpISmJWcnpvcUdZdlVDaUZLWnN4c25OcllHSnZDZkNpcEVmSXIybml2dkxjUDR6dEtQb0FVVzhYaERXTlhYZjBFSXBOTmpJSU5RVDgxQkE5OHNBM2x1YktQbWtPR2tqZ091RFlUU19UUjFEX1lkQTFFMGUxY0xLQjNWVzZWNDg1eTd2SFA1UzNKZw?oc=5",
-     "title": "Global legal body opens Hong Kong office, boosts city's law hub push",
-     "date": "2026-11-02"
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcEN6d2VYQkE1bnFLRDBjam4xTXZpS3M0dzJYNTBCcERKRkRuZGhKYVlNRUV2QXpmcU1RUjJ5UnB3RWZJQURsaFlGQnJmbEFyNjQ4cVRQYlFtMm4zcnRyWVozYl9jR2ZoYWlLc0lISUpvaF80bjRETWs4bUFsSWxEdnRZVmp5YUJnbUwzOFZ6dnpxUmtHTnlOTXRGcXFETTd6bW1XWkptakpoYXp6YTNYZGU1blk1X1lJd2dwZXp3c1Q4UVNFd0ZRZDVZTzFra0E5MnNsUVJ4V1J5dXhxZWtrelNWQUdCUFkwVUh6LTRMZw?oc=5",
+     "title": "Shandong Weigao Relocates Principal Hong Kong Office to Central District",
+     "date": "2026-10-31"
     }
    ],
    "verification": "Single outlet: open source to confirm",
-   "score": 3,
+   "score": 4,
    "level": "LOW",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
-    "New office opening (+1)",
-    "High-security tenant (finance / legal / luxury / data) (+2)"
+    "Move-in: new premises need security systems (+2)",
+    "Prime office district: Central / Sheung Wan (+1)",
+    "Team feedback on similar items: +0.2 level on average across 12 re-ratings (+1)"
    ],
    "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
+    "area:Central / Sheung Wan",
+    "grade:Prime office district",
     "kind:property",
-    "move:New office",
-    "sector:Finance & Professional Services"
+    "move:Relocation",
+    "sector:Facility Management & Real Estate"
    ],
-   "first_seen": "2026-11-03T07:01:56+08:00",
-   "is_new": false
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
   },
   {
    "id": "c8ac76fe38ba",
@@ -5152,7 +5152,7 @@
   {
    "id": "9388bc824002",
    "kind": "property",
-   "headline": "Futu's Global Headquarters Moves into Pacific Place, Planning to Hire 2,000 More People in Hong Kong Over the Next 5 Years",
+   "headline": "Futu's Global Headquarters Moves into Pacific Place, Planning to Hire 2,000 More People in Hong Kong Over the Next Five Years",
    "date": "2026-09-21",
    "first_reported": "2026-09-21",
    "month": "2026-09",
@@ -5196,15 +5196,15 @@
    ],
    "sources": [
     {
-     "name": "on.cc東網",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFNJOEl5cVpXRHJfV1hpY1c4NmxndTNRNFZuRERndGRjSS1OanBPaUpxS05GNm81TF80QTVELTd6dTF5d0s2UnJ3WjBEN2RPRjNJZFdVTGxucVVmLVJzdEwtS0h3SXpidjdSSDFFcWY3NjRVQzRzbzVDdkdVVGpEUllxZEN4RU9CdV82RkNaQQ?oc=5",
-     "title": "Futu's Global Headquarters Moves into Pacific Place, Planning to Hire 2,000 More People in Hong Kong Over the Next 5 Years",
-     "date": "2026-09-21"
-    },
-    {
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOcmx1Yllnbi0wZ3NIU20tcUd5MldIRnBxbFZqMXNCNlRJbnU5eDdidU9odnVqYTlaYnlUdk1JTDVaRVM0eVk4UUVNSHdteS10RFJzb2h5cXpVOWlJdjZLWWJSUjdTTERkQXc1U0tkbXlZdldPekVidmRrUy1nN2dSMTRlaDd6bEJ5aWl3ckxIbWd6dGkxbjJETkpFWjR3bTl3WER0QmM1ZlhnN0Q2Y2ViWkMyUG1OajZ6XzZ3VHZDZW1XNFpRby16MDFOS0trRExZc3dmNmdVRWxNbU1DNkhCSGZCUmdhd3lDdWlqMktsVFVQZFh1NU16NGVMX1pMZWJjRkpwNU9KdGVjSFNMclRVbkNXenRZOFR4QWVjVDVMc2ZwbUdWcVktODU5X0hVMG1fSEJ5ZmJnczlReXRTaGt6Si1ZLVJadjNJbzlBTnhYc2F6SUhXUWNpcDl6ZFdtc0dQLXp3Y2paZDN3VDhpSXNNTW5GZmZuMnl5R25Ob2czU0JIX2wxOWpVMzI4aVZKRmNU?oc=5",
      "title": "Futu's Global Headquarters Moves into Pacific Place, Planning to Hire 2,000 More People in Hong Kong Over the Next Five Years",
+     "date": "2026-09-21"
+    },
+    {
+     "name": "on.cc東網",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFNJOEl5cVpXRHJfV1hpY1c4NmxndTNRNFZuRERndGRjSS1OanBPaUpxS05GNm81TF80QTVELTd6dTF5d0s2UnJ3WjBEN2RPRjNJZFdVTGxucVVmLVJzdEwtS0h3SXpidjdSSDFFcWY3NjRVQzRzbzVDdkdVVGpEUllxZEN4RU9CdV82RkNaQQ?oc=5",
+     "title": "Futu's Global Headquarters Moves into Pacific Place, Planning to Hire 2,000 More People in Hong Kong Over the Next 5 Years",
      "date": "2026-09-21"
     }
    ],
@@ -5231,7 +5231,7 @@
     "move:Relocation",
     "sector:Finance & Professional Services"
    ],
-   "headline_zh": "富途環球總部進駐太古廣場 擬未來5年在港增聘2千人",
+   "headline_zh": "富途環球總部進駐太古廣場 計劃未來五年在港增聘2000人",
    "first_seen": "2026-10-12T01:08:09+08:00",
    "is_new": false
   },
@@ -5239,13 +5239,12 @@
    "id": "35311802845e",
    "kind": "property",
    "headline": "US Quant Trading Giant SIG Leases Three Floors at Cheung Kong Center II, Bringing Occupancy to Near Full",
-   "date": "2026-09-18",
+   "date": "2026-09-17",
    "first_reported": "2026-09-16",
    "month": "2026-09",
    "company": "Susquehanna (SIG)",
    "types": [
-    "Lease / pre-lease",
-    "Expansion"
+    "Lease / pre-lease"
    ],
    "type": "Lease / pre-lease",
    "building": "Cheung Kong Center II",
@@ -5259,8 +5258,8 @@
     "Facility Management & Real Estate"
    ],
    "sector": "Finance & Professional Services",
-   "size": 52000,
-   "size_txt": "5.2萬呎",
+   "size": null,
+   "size_txt": "",
    "floors": 3,
    "floors_txt": "Three Floors",
    "lang": "en",
@@ -5269,7 +5268,7 @@
    "actions": [
     "Find Susquehanna (SIG)'s workplace / facilities / office-admin lead in Hong Kong (links below).",
     "Call CK Asset leasing / building management at Cheung Kong Center II for the fit-out timeline, contractor and consultant.",
-    "Expansion: offer to extend and unify their CCTV and access control across the new floors.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
     "Update Status here after each contact so the team can see progress."
    ],
@@ -5297,21 +5296,9 @@
      "date": "2026-09-17"
     },
     {
-     "name": "Yahoo 財經",
-     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQRHl2Z0Rxdm94dXZHSi1XcVdJcE1WdF84QTljYTdnaENEMm95cE9JcG1EVkhJWVNNRUIwaW14eUZRUmJOc2Jva0JMUWJFV2U2UFZPZU44cGpwTXU4YV9LblBUOGl6d2lYM1QtQ3hNLTF4Y3BhWmdHWXVaMUx5bUdMUHlQbndfWHNEb1hPcXFIYXFNUk55cGRLOXpCbWpCLWxHMERvSDUxQy1pUjc0SmJYOEdqNU1DNFF1dDJKb0tlZVRuUXFwMUdraHc5dzFGbUgtaWxGSnhYS3VaaXg2aWxJUTJvOWJkQkJYSExvN0RjWWxISG5GakZjVm00YURXWHQtRGlRMlQteF93Z1Y0T2xWNDI5bGZXTnBFY3Y1ajdDVUstV0FmVW5lNWJRcl8wei1fLVQxdWphb2YwVDY3QVRyN0RXaUk1NDRjTGM5akFBeHhPVEJCR2JhaGlXbm5keldWQ2t4ZXQza1JrNUpzYkE?oc=5",
-     "title": "Almost all of Cheung Kong Center Phase II has been leased out. A major quantitative firm has leased 3 floors, covering 52,000 square feet.",
-     "date": "2026-09-17"
-    },
-    {
      "name": "香港經濟日報HKET",
      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPNE14dHZSZ09faXA5TUVONzlyTnNLZVdHaEF0cHhSemJYdjMwOVFyUUMtMUpZamVOTzRXUVZhR05UaEhnWHc4WlBzZ3FiMEVuajRxTWZCUzRqaDM0NUl5Si14bzlEQXhHaVR2UE13M3B3TGFfZFVaQ3lwMzBza0VPNGtsSU5GV3B5Z2F1Wl9aYVctZERORkJwdWU1RmNNOTB0LU1yREJEaFdmSWtWaDlmQ0hIT2tuT1BpQ1dIamoxcExpUVluWHE4VXJ1ZS0yWTFqUl90M2N1VTBhYlZHVGxFaTBwVDhMRHNrbFdPYm5TR1VIeGNDYWNraDNBaTl4ZWJQOFRpejJsRXo0NTNMaW1uTFYyTG9PN0hfMUlTSlY3OHlLajBQYVZqSnQ0ZzgxWUNxQjVwLXdwUlhudUpraFlSUUFpYlBxM002Z29wTENMclh3OTAzalhBRWhWLXJpTmtMb25lY0VEWVpMMnRLUG5CQ3VrMFRqZ3JCeEItdjFBRWp4MF9XQmh1RDh5SmNjTjZaaTk0bEtHc3A2TnczS3I0SzFESWdELWZ4c2pXbUxRT1k1cmlwUGdSYjNsYTVyYnlab2owWjJOYnRWeDJQall0QWRKQVExRDhIa3dYMnE3SWRoRWJ6LU1BeFh2eU43YndjRUN5a0JOcHpIWUVldmE5Mi1fYWVzc3E4cXFZV0JfRThXVFQzV0dGejVHRlNyR01SVk9LY19pWkZMbmZYdHQ5TDVBbHNUWGltTWtwRWp6SGFMQ0hMdU14MEhPNGNwSUE4Unc?oc=5",
      "title": "[1113] Cheung Kong Center Phase II is nearly fully leased. Hutchison Properties: The U.S. quantitative trading firm Susquehanna has signed a lease for 3 floors of office space.",
-     "date": "2026-09-17"
-    },
-    {
-     "name": "橙新聞",
-     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQ3RMckZvTXZlcVFxOWlXa1FacHVpYW5TMERuSGJIcC02OGdaQU5yS29feHpqZE1Cd1RLb1dhU0ZoM3c2dlF2TFpmMHpDcmF3Z1FqZW1YRzlnTmVyMWJPNWNScFl0V1pHd05aclB3WmtVdk5GZWlpb25udTU0QV9yV3hPXzYtbHpDNjNNaU9ScGVsQ19qSlNrY1pUSHVBYkVxOV8xSEVkQXhqQTV6dElTOElmZVcwRlMtbkMtemh6Z2hLb0I4M3ZETVBZdG12M25rZzBpc09wVXJnRjBER3dTbEVkNzJxQUdwMUVIdnFJWEJBWWZLWlU0U3RGMlBiM1dVVnp4RVFvNExxWmNYVGRmZmtySDhOekJRN2Fob0t3TU5kVmNIYUVZVVZxR2pvVEJqcGhzZGVjRHNBbHBFWHIwREFWOVVmX1dsRnM1TFVPUGZZLVcxVF9hckh6SnRIUXFNRkVTNmdTVjZHZUk?oc=5",
-     "title": "U.S. Quantitative Trading Giant Leases Nearly 52,000 Square Feet Across Three Floors in Cheung Kong Center Phase II",
      "date": "2026-09-17"
     },
     {
@@ -5319,36 +5306,27 @@
      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPN2F3SVBVOWRuT0pLYUpwTHduWFZzcmdaVWM2S2xjdHNmY1hLVjIweGRnRWFtVlhoaVFYQVZIeEdrZW1GSlVhV1JaV3Q2VGk1ZzdGZXZOYTV2Zkx1cF9HSUpnY2twLVcyYmhyNk5rSV9od2VFWUNNenhzQTVCNldvWUhVYWV1S3hlLVRMLTV1RmNYY2MzTFZFUnpoMzByZmRVZ2ktOGpFZmZVR2lPa2dxbUwtT08zLW1IWkwxdGdjMGJnenhpOC1pM0RGZ005ZGdVTEZiNzEydVdxX3Uza1pWZ3ozVlN1d3A3dkxzYzBic002SzQtUUdWV05MSFlSWi1PN0JpYXk2SC01OXNCTFVIZXFHYjJlMXJ4V3lvNGNVenhlbFpxcG9hZUNCR09YamdQWTJBOGdUVnBld1Q3NDk4M3BfNzVoaGpBd0ExX0tyRmY0N3hoX3JZMjQtYmlJZzN4LXZiUE9uOUlwYVZZQzR1Q2FzckV0WEZiV2NWTmRETDg4b19CdFhKQlJhTVliRDJRanRaMjhfbThNNk5uR3V3d01CYThoblBEbmd1bGJtZ2RaVEtvZGxZX1Fwa3otcUtMaHJ3Ug?oc=5",
      "title": "Changjiang Center Phase II is almost fully leased. Cheung Kong has confirmed that SIG, a major U.S. quantitative trading firm, has leased 3 floors of office space.",
      "date": "2026-09-17"
-    },
-    {
-     "name": "香港經濟日報HKET",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPejYxMnFaSEItLW93SWtzYUlrM1VrdTAtYWlsT1NuTVNac2JtUVNqcTJVYTExRXJVWk11WElOd09MdmZxUTBwV2wxMmpDd1RNbjVlWjQzQXBOMFBxWDgtcTJKc3ppek9IUmxSeGl0NktmZTc2dHNyNnNsT0RBNTJYZERhUXpUQTlMR3kwV2Q4ZENQOGZsU25NalN2QlI0Sk5NeUttMGMwSkdGZGp2UFRTTnNXdWpHR2V2Q3NZZXpPYWEyTEEzR2FRbkh2SHVsT21GU1JqU1JnT1hzYTdpYkcyckJxaFBrVTNyQVQ4alQtSTY3Sm9uLTFV?oc=5",
-     "title": "U.S.-based quantitative trading giant SIG leases nearly 52,000 square feet across three floors in Yangtze River Center Phase 2, with an expected rent of 100 per square foot, for both an upgrade and expansion.",
-     "date": "2026-09-18"
     }
    ],
-   "verification": "Corroborated by 6 outlets",
-   "score": 12,
-   "level": "HIGH",
+   "verification": "Corroborated by 4 outlets",
+   "score": 7,
+   "level": "MEDIUM",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "Move-in: new premises need security systems (+2)",
-    "Expansion: extra floors to secure (+2)",
     "Grade A building: Cheung Kong Center II (+2)",
-    "Large space (52,000 sq ft) (+3)",
     "3 floors (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 6 outlets (+1)",
+    "Reported by 4 outlets (+1)",
     "Team feedback on similar items: -0.2 level on average across 11 re-ratings (-1)"
    ],
    "features": [
     "area:Central / Sheung Wan",
     "grade:Grade A building (named)",
     "kind:property",
-    "move:Expansion",
     "move:Lease / pre-lease",
     "sector:Finance & Professional Services"
    ],
@@ -5539,7 +5517,7 @@
    ],
    "sector": "Finance & Professional Services",
    "size": 45000,
-   "size_txt": "4.5萬呎",
+   "size_txt": "4.5萬平方呎",
    "floors": 4,
    "floors_txt": "four floors",
    "lang": "en",
@@ -5571,20 +5549,26 @@
     },
     {
      "name": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd3RMVFFYaVZRZ0ZlTTRzdThyZU8zcWxrcnE0WFZsVloxbUpMQmpMM0ltS2RCWHFKdlpqSnNZSzd0UXo5ZmNHNVVaclQ4Y254Uk51RDdXZHl2QVZZY2UxTk9qNzhaNzVPZ3BlVTRVa29BM1JiSDlFcGpUOVhMcklsZjh2UGNZU3ZWRUFSYVRXaTlWVXNieEpSX21yNHhKT3NfcUVERlhNNkdFOTc3MTJBZC16MTNfQldGV2xRb3BsTG5JeUhLZ1pxZzA3WS1yeTZ0di04VFBR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd3RMVFFYaVZRZ0ZlTTRzdThyZU8zcWxrcnE0WFZsVloxbUpMQmpMM0ltS2RCWHFKdlpqSnNZSzd0UXo5ZmNHNVVaclQ4Y254Uk51RDdXZHl2QVZZY2UxTk9qNzhaNzVPZ3BlVTRVa29BM1JiSDlFcGpUOVhMcklsZjh2UGNZU3ZWRUFSYVRXaTlWVXNieEpSX21yNHhKT3NfcUVERlhNNkdFOTc3MTJBZC16MTNfQldGV2xRb3BsTG5JeUhLZ1pxZzA3WS1yeTZ0di04VFBR0gHWAUFVX3lxTFB3TWlpSks2ZFRHX3VURVFxdlV2dFpJMHh5Mk1GMFJNei1pS2dPcTZZbGtxbkVWY2dhclpld3Q5UUNDRkwxV1RPTW44dE91YmpIeklsMnJxSldoMEZiQnFBZnZSYnpRTnJURnpFel9KRDVGRGpaenQxQTBEQVBRNGRqMUo5M1ZvMVgxV2tPVWtvdlhlQ3E2b1h3TGpkeDM0b3B5ZEd3Y283d0VBX0c5Q0F6dnRURDRzbG5LRjR0dTYtbVR0cUNUV0dJdzRDRnBKNVQ2d2N3Y1E?oc=5",
      "title": "Hysan courts fintech as ZA Bank commits to new Causeway Bay headquarters",
      "date": "2026-09-09"
     },
     {
-     "name": "on.cc東網",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1RsMUlDRnhlV0pmRDhhTlZwb05vbzFqbzJlTzFEaUJ5NmNqVF9yWEJGRDFVYjZHRDNmRjAzdmFBdUJjNURzNmxxVzE5ejJBYzh3ZUhmM2VQa2JLNjNpWjhBTWFqNFdNUjJIYjlMd0JiNUsxcTNxeTdBN3AzcHJ6c05EVnZMeDhlblhzN0ExQQ?oc=5",
-     "title": "ZA Bank Leases Lee Gardens Eight as New Headquarters, Expected to Open Next Year",
+     "name": "觀點網",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PWkRGbXdfUnpod3RBWUxORjQ3WnBMdmZJVFdwTG1rOEFkY2swWjg5TlRKT3VxWVJtLXgxemVIZl8tQlFvSE5KZ21NeWpRa3p4Qmw3T2k1OXFaLUN0TnpmcHZR?oc=5",
+     "title": "ZA Bank leases approximately 45,000 square feet in Lee Gardens Phase 8, Hong Kong, for its new headquarters",
      "date": "2026-09-09"
     },
     {
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNRklKZjJZNF9HOUF3S2FhOXhfY1huRkYtTi16eWd6M3dtb2RsSnpja1RYS0xjVk9ONFdFc3ZLaGFmMTM0VUQycFZhWTNfekJLbmtkQU90M1FwRkZSN3NoTV8yLTBxTmN6cURCRVQ5Ulh2MjlFa0l0UkZYTzBqS19HSzlxZUZwR0ZvUkJXaVpEVzBmRnljNmNzWGxhWExjWG1JZDlGVFluaFhsVXdacDBjWldSUHAyVnhFNmZlaTM4MElOY2VxbmctTHgtVXN1NmVLN1VrT2RwRGs4X0hTMVg2YXhMVEhBcGFZRWs1LW56eGZ5SGZ6S2ZxdW4tWVNabDE1SmpyaHBIZXptSFQxOHoxVUxocVRBYUlGaDlFMzZlX0l5Nzc4V2VNRXpKMmFzMGZuLVVyTzJ5ellTZEdkSG9USDI5SllkakxjLTYxWkg4M1p0SnRPd184WDNGNDU0NWN3aXJlZ2VTT09ndzNLQ2xMNjBsYjVQMzFXb0FYcGxlTTI5SDZRMmxDbldQRkdfRkhrc2NKVjBXQmpGQ0JYN2JBcVBn?oc=5",
      "title": "ZA Bank's New Headquarters to Be Located in Lee Gardens Phase 8, Leasing Four Floors as a Major Tenant, with Plans to Expand Its Workforce Next Year",
+     "date": "2026-09-09"
+    },
+    {
+     "name": "on.cc東網",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd1RsMUlDRnhlV0pmRDhhTlZwb05vbzFqbzJlTzFEaUJ5NmNqVF9yWEJGRDFVYjZHRDNmRjAzdmFBdUJjNURzNmxxVzE5ejJBYzh3ZUhmM2VQa2JLNjNpWjhBTWFqNFdNUjJIYjlMd0JiNUsxcTNxeTdBN3AzcHJ6c05EVnZMeDhlblhzN0ExQQ?oc=5",
+     "title": "ZA Bank Leases Lee Gardens Eight as New Headquarters, Expected to Open Next Year",
      "date": "2026-09-09"
     },
     {
@@ -5606,15 +5590,15 @@
      "date": "2026-09-09"
     },
     {
-     "name": "香港經濟日報HKET",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnl0S1U1WFJ2VkVqX0l5ak5EZmphT3hqaGNzVlNfaEFtWnJydDNJelYtb0piOWxFUXBOSDJiRXZxXzllbHZKRGJRQzdNbmdValdGaURXY3ktNjI4T25rMDNyRk1DcFpZc2xtOElvTlJma29pVTRMSDJvRkFoVlBIbnJ2NjNIazE1akE?oc=5",
-     "title": "【Digital Banking】ZA Bank Headquarters to Relocate to Lee Gardens Phase 8 in 2027 CEO: Feeling like watching my son graduate from elementary school",
-     "date": "2026-09-09"
-    },
-    {
      "name": "橙新聞",
      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQUVR4Xy0tT1JLNkxDS1hnSXN2QUItYUNLQlVIVFBId2RtVGVyMllZdFNGemdTSzhzeTJEYl9OMFFOOHZ4RDBha3ZIdTU5aFhpNlM2TlRuSlc1REIta1NadHZBUVd3SnZqbDdIUmFiYlR3LVExTk5qd3NzLWRleUNGWnFOLTJrVHJLMTNFWjhyLVk3OEltN29IaVY5SHpDWS1XdXQzVUMwbkp0aWxHb09RRjZPY3lBeWJ1MlBFdU9kNzdPM3FsYWN5OFExS0xDRzFDXzl2aW9Ia3E0NHJxVDV3TFUtemlocVZQdkx3QlpUYi1VbkdEbmFkS0VCT0trcEdlSUxHYVRXOUdDWUNNRlVrcmF4dVlZc0J4TXlDWk5xZTlncmlINkx5VnM5bjZZM2NYaV94QVhPT1p5TzdiSFNvbXdUVU1pUQ?oc=5",
      "title": "Lee Gardens Eight to be completed by the end of the year, with ZA Bank leasing four floors for its new headquarters",
+     "date": "2026-09-09"
+    },
+    {
+     "name": "香港經濟日報HKET",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnl0S1U1WFJ2VkVqX0l5ak5EZmphT3hqaGNzVlNfaEFtWnJydDNJelYtb0piOWxFUXBOSDJiRXZxXzllbHZKRGJRQzdNbmdValdGaURXY3ktNjI4T25rMDNyRk1DcFpZc2xtOElvTlJma29pVTRMSDJvRkFoVlBIbnJ2NjNIazE1akE?oc=5",
+     "title": "【Digital Banking】ZA Bank Headquarters to Relocate to Lee Gardens Phase 8 in 2027 CEO: Feeling like watching my son graduate from elementary school",
      "date": "2026-09-09"
     },
     {
@@ -5630,7 +5614,7 @@
      "date": "2026-09-10"
     }
    ],
-   "verification": "Corroborated by 10 outlets",
+   "verification": "Corroborated by 11 outlets",
    "score": 12,
    "level": "HIGH",
    "thresholds": [
@@ -5644,7 +5628,7 @@
     "Mid-size space (45,000 sq ft) (+2)",
     "4 floors (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 10 outlets (+1)",
+    "Reported by 11 outlets (+1)",
     "Team feedback on similar items: -0.3 level on average across 13 re-ratings (-1)"
    ],
    "features": [
@@ -5820,87 +5804,6 @@
  ],
  "transactions": [
   {
-   "id": "96d0e5c5cee5",
-   "kind": "transaction",
-   "date": "2026-12-01",
-   "month": "2026-12",
-   "group": "Location to confirm",
-   "deal": "Sale",
-   "usage": "Office",
-   "district": "",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "Not stated",
-   "psf": "",
-   "record_source": "News",
-   "party": "Thakral",
-   "party_source": "per news report",
-   "premises": "See headline",
-   "line": "Thakral - Thakral Buys Hong Kong Office; Food Innovators Takes KANBE",
-   "area": "Hong Kong (district not stated)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
-   "actions": [
-    "Buyer named in news: Thakral. Find their facilities / admin lead (links below).",
-    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
-    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Thakral%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Thakral%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWZ1QXpfTngtSnhYNzlPWlhOS1IwYzZjR2p0WVRma2FHZjZMbG5GamlmY19xZWlva1pyNDI5cWFkektrR2pTZXF1a19Dekd0c2xtZDBSRHpDMXJ3OVE0WkJ4d2M0NXR6SU1WWWMyZTh4ZjBUVy0tYW1yNThfd0hQRlZNSXF2TDdLUDJYWlB3?oc=5",
-     "title": "Thakral Buys Hong Kong Office; Food Innovators Takes KANBE",
-     "date": "2026-12-01"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Deal reported in news (+2)",
-    "Buyer / tenant named in a news report (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "deal:Sale",
-    "kind:transaction",
-    "party:named",
-    "record:News",
-    "region:Location to confirm",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "line_zh": "Thakral - Thakral Buys Hong Kong Office; Food Innovators Takes KANBE",
-   "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
-  },
-  {
    "id": "386fc1923064",
    "kind": "transaction",
    "date": "2026-11-25",
@@ -5980,6 +5883,260 @@
    "line_zh": "Kingboard (reported, unconfirmed) - China Resources dropped from exclusive talks as Kingboard buys distressed tower: sources",
    "first_seen": "2026-11-26T12:14:10+08:00",
    "is_new": false
+  },
+  {
+   "id": "fd82759b6424",
+   "kind": "transaction",
+   "date": "2026-12-02",
+   "month": "2026-12",
+   "group": "Kowloon / N.T.",
+   "deal": "Sale",
+   "usage": "Industrial",
+   "district": "Kwai Tsing / Tsuen Wan",
+   "building": "",
+   "building_zh": "",
+   "floor": "",
+   "unit": "",
+   "area_sqft": null,
+   "area_txt": "",
+   "price": null,
+   "price_txt": "Not stated",
+   "psf": "",
+   "record_source": "HKEX filing",
+   "party": "Bettereat Passion Limited",
+   "party_source": "buyer, per HKEX filing",
+   "premises": "Unit A on the 12th Floor, Jing Ho Industrial Building, Nos. 78 –84 Wang Lung Street, Tsuen Wan, New Territories, Hong Kong",
+   "line": "Bettereat Passion Limited - Unit A on the 12th Floor, Jing Ho Industrial Building, Nos. 78 –84 Wang Lung Street, Tsuen Wan, New Territories, Hong Kong",
+   "area": "Kwai Tsing / Tsuen Wan",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol",
+   "actions": [
+    "Buyer named in the filing: Bettereat Passion Limited (subsidiary of / listed company Bauhaus Int'L). Counterparty: Sun Fung Medicine Trading Company (seller). Find their admin / facilities lead (links below).",
+    "Read the filing for the completion or lease start date, then time your approach before move-in / handover.",
+    "Contact the building management office for the fit-out timeline and contractor.",
+    "Pitch: Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Bettereat%20Passion%20Limited%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Bettereat%20Passion%20Limited%20Hong%20Kong%20office%20address"
+    },
+    {
+     "label": "Open the HKEX filing",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200726.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "name": "HKEX filing (Bauhaus Int'L)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120200726.pdf",
+     "title": "DISCLOSEABLE TRANSACTION ACQUISITION OF PROPERTIES",
+     "date": "2026-12-02"
+    }
+   ],
+   "verification": "Official filing (HKEXnews)",
+   "score": 6,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Purchase Not stated (+1)",
+    "Buyer / tenant named in an official HKEX filing (+3)",
+    "Industrial premises (+1)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Kwai Tsing / Tsuen Wan",
+    "deal:Sale",
+    "kind:transaction",
+    "party:named",
+    "record:HKEX filing",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Industrial"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "5e952a11f73a",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "Kowloon / N.T.",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Tsim Sha Tsui",
+   "building": "21 Ashley Road",
+   "building_zh": "亞士厘道21號",
+   "floor": "High",
+   "unit": "",
+   "area_sqft": 5461,
+   "area_txt": "5,461 ft² approx",
+   "price": 338582.0,
+   "price_txt": "HK$338,582/month",
+   "psf": "@62",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "High floor (exact floor not disclosed), 21 Ashley Road",
+   "line": "Tenant not named - High floor (exact floor not disclosed), 21 Ashley Road (Leased for HK$338,582/month)",
+   "area": "Tsim Sha Tsui / West Kowloon",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask 21 Ashley Road's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact 21 Ashley Road's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-tsim-sha-tsui-21-ashley-road/detail/2200400300/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-tsim-sha-tsui-21-ashley-road/detail/2200400300/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 5,461 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)"
+   ],
+   "features": [
+    "area:Tsim Sha Tsui / West Kowloon",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "5d0f5cd0456f",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "Kowloon / N.T.",
+   "deal": "Sale",
+   "usage": "Office",
+   "district": "",
+   "building": "Billion Centre",
+   "building_zh": "",
+   "floor": "",
+   "unit": "",
+   "area_sqft": null,
+   "area_txt": "",
+   "price": null,
+   "price_txt": "Not stated",
+   "psf": "",
+   "record_source": "News",
+   "party": "Thakral",
+   "party_source": "per news report",
+   "premises": "Billion Centre",
+   "line": "Thakral - Thakral buys office space at Hong Kong's Billion Centre for $12.64 mil",
+   "area": "Cheung Sha Wan / Lai Chi Kok",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
+   "actions": [
+    "Buyer named in news: Thakral. Find their facilities / admin lead (links below).",
+    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
+    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Thakral%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Thakral%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EdgeProp.sg",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTBaa3A5SHNtR3M5OVo0ZDlJemRaeDhGaU9Xc0htQzJMVnNkRUk2RWtjLUVmZEtWUTFJQUV2ZXNlQWtNZDlDd0lYWDd4ckRLWUtfdnNsY0RueTdsOG1BNnZKLUJtd0RNeHFMVzV6MXozbl9rQmFjLUtSX1ZDdElCbDFlMUtMOXVfdzA4S19NaVMyaS1URFpiNlpoLVdWeWM?oc=5",
+     "title": "Thakral buys office space at Hong Kong's Billion Centre for $12.64 mil",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWZ1QXpfTngtSnhYNzlPWlhOS1IwYzZjR2p0WVRma2FHZjZMbG5GamlmY19xZWlva1pyNDI5cWFkektrR2pTZXF1a19Dekd0c2xtZDBSRHpDMXJ3OVE0WkJ4d2M0NXR6SU1WWWMyZTh4ZjBUVy0tYW1yNThfd0hQRlZNSXF2TDdLUDJYWlB3?oc=5",
+     "title": "Thakral Buys Hong Kong Office; Food Innovators Takes KANBE",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Corroborated by 2 outlets",
+   "score": 7,
+   "level": "HIGH",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Deal reported in news (+2)",
+    "Buyer / tenant named in a news report (+2)",
+    "Known building: Billion Centre (+2)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Cheung Sha Wan / Lai Chi Kok",
+    "deal:Sale",
+    "kind:transaction",
+    "party:named",
+    "record:News",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "line_zh": "Thakral - Thakral buys office space at Hong Kong's Billion Centre for $12.64 mil",
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
   },
   {
    "id": "a23ce51b64ec",
@@ -6064,6 +6221,251 @@
     "usage:Retail"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "8b5d423fd49d",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "Kowloon / N.T.",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Kwun Tong",
+   "building": "Millennium City 1 Tower 1",
+   "building_zh": "創紀之城一期一座",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 6902,
+   "area_txt": "6,902 ft² approx",
+   "price": 165648.0,
+   "price_txt": "HK$165,648/month",
+   "psf": "@24",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Millennium City 1 Tower 1",
+   "line": "Tenant not named - Low floor (exact floor not disclosed), Millennium City 1 Tower 1 (Leased for HK$165,648/month)",
+   "area": "Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Millennium City 1 Tower 1's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Millennium City 1 Tower 1's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-millennium-city-1-tower-1/detail/2800402250/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-millennium-city-1-tower-1/detail/2800402250/",
+     "title": "",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Register record",
+   "score": 6,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 6,902 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Millennium City 1 Tower 1 (+2)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "a404248c3483",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "Kowloon / N.T.",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Kwun Tong",
+   "building": "Millennium City Phase 6",
+   "building_zh": "創紀之城六期",
+   "floor": "High",
+   "unit": "",
+   "area_sqft": 11737,
+   "area_txt": "11,737 ft² approx",
+   "price": 281688.0,
+   "price_txt": "HK$281,688/month",
+   "psf": "@24",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "High floor (exact floor not disclosed), Millennium City Phase 6",
+   "line": "Tenant not named - High floor (exact floor not disclosed), Millennium City Phase 6 (Leased for HK$281,688/month)",
+   "area": "Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Millennium City Phase 6's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Millennium City Phase 6's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-millennium-city-phase-6/detail/2800436200/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-millennium-city-phase-6/detail/2800436200/",
+     "title": "",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Register record",
+   "score": 7,
+   "level": "HIGH",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large lease (11,737 sq ft) (+3)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Millennium City Phase 6 (+2)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:l",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "0969865c9630",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "Kowloon / N.T.",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Sheung Shui",
+   "building": "Landmark North",
+   "building_zh": "上水廣場",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 11900,
+   "area_txt": "11,900 ft² approx",
+   "price": 333200.0,
+   "price_txt": "HK$333,200/month",
+   "psf": "@28",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Landmark North",
+   "line": "Tenant not named - Low floor (exact floor not disclosed), Landmark North (Leased for HK$333,200/month)",
+   "area": "Northern Metropolis / NT North-West",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Landmark North's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Landmark North's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/new-territories-sheung-shui-landmark-north/detail/6240400040/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/new-territories-sheung-shui-landmark-north/detail/6240400040/",
+     "title": "",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Register record",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large lease (11,900 sq ft) (+3)",
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Northern Metropolis / NT North-West",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:Kowloon / N.T.",
+    "sector:Facility Management & Real Estate",
+    "size:l",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
    "is_new": true
   },
   {
@@ -6144,6 +6546,86 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "e9e0226e4257",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "Kowloon / N.T.",
+   "deal": "Sale",
+   "usage": "Industrial",
+   "district": "Cheung Sha Wan",
+   "building": "Dr. Kong Centre",
+   "building_zh": "江博士中心",
+   "floor": "22/F",
+   "unit": "05,06,07,08",
+   "area_sqft": 7929,
+   "area_txt": "7,929 ft² approx",
+   "price": 45890000.0,
+   "price_txt": "HK$45.9M",
+   "psf": "@5,787",
+   "record_source": "Land Search",
+   "party": "",
+   "party_source": "",
+   "premises": "22/F Unit 05,06,07,08, Dr. Kong Centre",
+   "line": "Buyer not named - 22/F Unit 05,06,07,08, Dr. Kong Centre (Bought for HK$45.9M)",
+   "area": "Cheung Sha Wan / Lai Chi Kok",
+   "sectors": [
+    "Logistics & Supply Chain"
+   ],
+   "sector": "Logistics & Supply Chain",
+   "who": "",
+   "pitch": "Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol",
+   "actions": [
+    "Get the buyer's name from a Land Registry search (IRIS Online, small fee) on Dr. Kong Centre 22/F 05,06,07,08.",
+    "Owner-occupiers usually refurbish before moving in, and investors often re-tender FM and security: find out which applies.",
+    "Contact Dr. Kong Centre's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Industrial: perimeter CCTV, intruder alarm with SOC response, access control, mobile patrol.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/industrial/kowloon-cheung-sha-wan-dr-kong-centre/detail/2610400030/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Land Search)",
+     "url": "https://oir.centanet.com/en/transaction/all/industrial/kowloon-cheung-sha-wan-dr-kong-centre/detail/2610400030/",
+     "title": "",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Register record",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Purchase HK$45.9M (+2)",
+    "Land Registry record: exact unit known (+1)"
+   ],
+   "features": [
+    "area:Cheung Sha Wan / Lai Chi Kok",
+    "deal:Sale",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Land Search",
+    "region:Kowloon / N.T.",
+    "sector:Logistics & Supply Chain",
+    "size:m",
+    "usage:Industrial"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
    "is_new": true
   },
   {
@@ -7528,7 +8010,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b02156c4e12f",
@@ -7991,15 +8473,9 @@
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSEV4d2Z3TC1acmozRG9DNWVQOTljWXc2b3IybDJCX3ZJVmZzUE1NbC1POG1nUk9INFJQNFJpQ2RXNWlGWFJ5eGsxQkc0eGJkOEdrS25xOXFIVG13bVZ5OFh2WnhYMHBMRUhJX1lmVW1yODN3YzdjLXhmZUVPTHFpNmxsci10VzZuN1JhdHJLLWwwVzBnOGlOVDJsVUVoTXNBMlVfLWVaTGh5RHVmM0dLY0Y5RUxTRVRqVC1MSEJ2UmNZQ2RaSnVLVmQ1c0dCVGFablFWR0M2SFVBN2tVY2NUVDBEc3h0bmNHOElfeVNWOXF1SVV6QkxnSEdCZDJiYTQ?oc=5",
      "title": "Kingboard斥27億購觀塘全幢甲廈銀主盤今年最大額商廈成交9年貶值7成",
      "date": "2026-11-14"
-    },
-    {
-     "name": "星島頭條",
-     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNSlRsUzVBYlRjOUpTMHN4X210Uk9ULTU5NmNHckRIcW1hcl9lVGtZVFoxVzZhdXB6VjdfdUltczhWT193TWJuLXFvNkNLSnpPZGc4dUdtb29hV0FiWWVDSmxmb2NXaENwOWJiQnFSTXctN2JDR2FmOU1mc2ZwaVFaNTR5amIwYU9uYlJISlkybnhOOFMwQ3huRE00RlUwUkFyTzZnZGd4YWVfSkQ5NUZDWG0xcWJnazNRR1J0bGlYQXI3djdXSGU5Ry1tbFhMSDluazdVWE9heE5mN051ckFNR1V5eXdJX3J1MWVOYnRRRHNJN0hxNzNrT0FXOFl1NjRaVjUxTzBURThBdURTUTRRbWhEcGQ3b3NDcFYwcFVzLUFFdEVHTFl5YU9UM01ZR205S2VQUWlua0VSQTRSUVFOei13Yy1yVEl2bF9heW9xMGxTeUp2MnBKLTVJWWJ4bjhkZ2Y0VjVraGFNYTlLbm03aDYxaTJFdXNI?oc=5",
-     "title": "A bargain at 30% off! Kingboard swoops in with HK$2.7 billion to acquire Kwun Tong's GreenView NEO, at a price per square foot of just HK$4,410 – cheaper than industrial buildings",
-     "date": "2026-11-13"
     }
    ],
-   "verification": "Corroborated by 2 outlets",
+   "verification": "Single outlet: open source to confirm",
    "score": 5,
    "level": "MEDIUM",
    "thresholds": [
@@ -8998,7 +9474,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b9054a6c682b",
@@ -10239,7 +10715,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca2fa3175c45",
@@ -13978,170 +14454,6 @@
    "is_new": false
   },
   {
-   "id": "233478c7fac3",
-   "kind": "transaction",
-   "date": "2026-10-09",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Kwai Chung",
-   "building": "Metroplaza I",
-   "building_zh": "新都會廣場第一期",
-   "floor": "16/F",
-   "unit": "01-08&25",
-   "area_sqft": 5479,
-   "area_txt": "5,479 ft² approx",
-   "price": 136975.0,
-   "price_txt": "HK$136,975/month",
-   "psf": "@25",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "16/F Unit 01-08&25, Metroplaza I",
-   "line": "Tenant not named - 16/F Unit 01-08&25, Metroplaza I (Leased for HK$136,975/month)",
-   "area": "Kwai Tsing / Tsuen Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Get the tenant's name from a Land Registry search (IRIS Online, small fee) on Metroplaza I 16/F 01-08&25.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Metroplaza I's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/new-territories-kwai-chung-metroplaza-i/detail/3260400230/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/new-territories-kwai-chung-metroplaza-i/detail/3260400230/",
-     "title": "",
-     "date": "2026-10-09"
-    }
-   ],
-   "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 5,479 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Land Registry record: exact unit known (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Kwai Tsing / Tsuen Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-11-13T08:41:33+08:00",
-   "is_new": false
-  },
-  {
-   "id": "5796d7e13ebc",
-   "kind": "transaction",
-   "date": "2026-10-09",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Kai Tak",
-   "building": "AIRSIDE",
-   "building_zh": "AIRSIDE",
-   "floor": "High",
-   "unit": "",
-   "area_sqft": 10291,
-   "area_txt": "10,291 ft² approx",
-   "price": 370476.0,
-   "price_txt": "HK$370,476/month",
-   "psf": "@36",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "High floor (exact floor not disclosed), AIRSIDE",
-   "line": "Tenant not named - High floor (exact floor not disclosed), AIRSIDE (Leased for HK$370,476/month)",
-   "area": "Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask AIRSIDE's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact AIRSIDE's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kai-tak-airside/detail/2850401001/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kai-tak-airside/detail/2850401001/",
-     "title": "",
-     "date": "2026-10-09"
-    }
-   ],
-   "verification": "Register record",
-   "score": 7,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Large lease (10,291 sq ft) (+3)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: AIRSIDE (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:l",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-31T06:58:41+08:00",
-   "is_new": false
-  },
-  {
    "id": "14ec7ec9281b",
    "kind": "transaction",
    "date": "2026-10-09",
@@ -14304,252 +14616,6 @@
    "is_new": false
   },
   {
-   "id": "abad02e4edc8",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Kwun Tong",
-   "building": "Landmark East - AXA Tower(Twr1)",
-   "building_zh": "安盛金融大樓",
-   "floor": "43/F",
-   "unit": "WF",
-   "area_sqft": 15339,
-   "area_txt": "15,339 ft² approx",
-   "price": 349729.0,
-   "price_txt": "HK$349,729/month",
-   "psf": "@22.8",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "43/F Unit WF, Landmark East - AXA Tower(Twr1)",
-   "line": "Tenant not named - 43/F Unit WF, Landmark East - AXA Tower(Twr1) (Leased for HK$349,729/month)",
-   "area": "Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Get the tenant's name from a Land Registry search (IRIS Online, small fee) on Landmark East - AXA Tower(Twr1) 43/F WF.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Landmark East - AXA Tower(Twr1)'s building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-landmark-east-axa-tower-twr1/detail/2950400070/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-kwun-tong-landmark-east-axa-tower-twr1/detail/2950400070/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 9,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Large lease (15,339 sq ft) (+3)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Landmark East - AXA Tower(Twr1) (+2)",
-    "Whole floor(s) or several floors (+1)",
-    "Land Registry record: exact unit known (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Kowloon East (Kwun Tong / Kowloon Bay / Kai Tak)",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:l",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-17T06:52:04+08:00",
-   "is_new": false
-  },
-  {
-   "id": "190882cb6fe9",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Cheung Sha Wan",
-   "building": "83 King Lam Street Tower A",
-   "building_zh": "瓊林街83號 A座",
-   "floor": "High",
-   "unit": "",
-   "area_sqft": 9630,
-   "area_txt": "9,630 ft² approx",
-   "price": 240750.0,
-   "price_txt": "HK$240,750/month",
-   "psf": "@25",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "High floor (exact floor not disclosed), 83 King Lam Street Tower A",
-   "line": "Tenant not named - High floor (exact floor not disclosed), 83 King Lam Street Tower A (Leased for HK$240,750/month)",
-   "area": "Cheung Sha Wan / Lai Chi Kok",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask 83 King Lam Street Tower A's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact 83 King Lam Street Tower A's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-cheung-sha-wan-83-king-lam-street-tower-a/detail/2670401700/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-cheung-sha-wan-83-king-lam-street-tower-a/detail/2670401700/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 9,630 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Cheung Sha Wan / Lai Chi Kok",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "3805dc7d1ff4",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Cheung Sha Wan",
-   "building": "83 King Lam Street Tower B",
-   "building_zh": "瓊林街83號 B座",
-   "floor": "High",
-   "unit": "",
-   "area_sqft": 18332,
-   "area_txt": "18,332 ft² approx",
-   "price": 458300.0,
-   "price_txt": "HK$458,300/month",
-   "psf": "@25",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "High floor (exact floor not disclosed), 83 King Lam Street Tower B",
-   "line": "Tenant not named - High floor (exact floor not disclosed), 83 King Lam Street Tower B (Leased for HK$458,300/month)",
-   "area": "Cheung Sha Wan / Lai Chi Kok",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask 83 King Lam Street Tower B's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact 83 King Lam Street Tower B's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-cheung-sha-wan-83-king-lam-street-tower-b/detail/2670401710/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/kowloon-cheung-sha-wan-83-king-lam-street-tower-b/detail/2670401710/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Large lease (18,332 sq ft) (+3)",
-    "Office premises: fit-out and access control (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Cheung Sha Wan / Lai Chi Kok",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:l",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
    "id": "7468ad3c04b6",
    "kind": "transaction",
    "date": "2026-10-05",
@@ -14631,92 +14697,6 @@
     "sector:Facility Management & Real Estate",
     "size:m",
     "usage:Industrial"
-   ],
-   "first_seen": "2026-10-13T23:38:54+08:00",
-   "is_new": false
-  },
-  {
-   "id": "1b1d729b0e75",
-   "kind": "transaction",
-   "date": "2026-09-28",
-   "month": "2026-09",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office / commercial",
-   "district": "Tsim Sha Tsui / West Kowloon",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": 500000.0,
-   "price_txt": "HK$500,000 (total stated in filing)",
-   "psf": "",
-   "record_source": "HKEX filing",
-   "party": "Gonpachi Restaurant Limited",
-   "party_source": "tenant, per HKEX filing",
-   "premises": "28th Floor, One Peking, No. 1 Peking Road, Tsim Sha Tsui, Kowloon",
-   "line": "Gonpachi Restaurant Limited - 28th Floor, One Peking, No. 1 Peking Road, Tsim Sha Tsui, Kowloon",
-   "area": "Tsim Sha Tsui / West Kowloon",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Tenant named in the filing: Gonpachi Restaurant Limited (subsidiary of / listed company 1957 & Co.). Counterparty: Glory Star Investments Limited (landlord). Find their admin / facilities lead (links below).",
-    "Read the filing for the completion or lease start date, then time your approach before move-in / handover.",
-    "Contact the building management office for the fit-out timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Gonpachi%20Restaurant%20Limited%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Gonpachi%20Restaurant%20Limited%20Hong%20Kong%20office%20address"
-    },
-    {
-     "label": "Open the HKEX filing",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0928/2026092801709.pdf"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HKEX filing (1957 & Co.)",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/0928/2026092801709.pdf",
-     "title": "DISCLOSEABLE TRANSACTION\nIN RELATION TO RENEWAL OF TENANCY AGREEMENT\nFOR AN EXISTING JAPANESE CUISINE RESTAURANT\nIN ONE PEKING",
-     "date": "2026-09-28"
-    }
-   ],
-   "verification": "Official filing (HKEXnews)",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "New / renewed lease (+2)",
-    "Buyer / tenant named in an official HKEX filing (+3)",
-    "Office / commercial premises (+1)",
-    "Renewal of an existing lease: no move (-2)"
-   ],
-   "features": [
-    "area:Tsim Sha Tsui / West Kowloon",
-    "deal:Lease",
-    "kind:transaction",
-    "party:named",
-    "record:HKEX filing",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office / commercial"
    ],
    "first_seen": "2026-10-13T23:38:54+08:00",
    "is_new": false
@@ -14808,6 +14788,413 @@
    "is_new": false
   },
   {
+   "id": "62993b906f25",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Sheung Wan",
+   "building": "Alliance Building",
+   "building_zh": "誠信大廈",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 9492,
+   "area_txt": "9,492 ft² approx",
+   "price": 180000.0,
+   "price_txt": "HK$180,000/month",
+   "psf": "@19",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Alliance Building",
+   "line": "Tenant not named - Low floor (exact floor not disclosed), Alliance Building (Leased for HK$180,000/month)",
+   "area": "Central / Sheung Wan",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Alliance Building's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Alliance Building's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-sheung-wan-alliance-building/detail/1140400020/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-sheung-wan-alliance-building/detail/1140400020/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 9,492 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Central / Sheung Wan",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "f736d954ab82",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Wan Chai",
+   "building": "Sun Hung Kai Centre",
+   "building_zh": "新鴻基中心",
+   "floor": "High",
+   "unit": "",
+   "area_sqft": 4619,
+   "area_txt": "4,619 ft² approx",
+   "price": 277140.0,
+   "price_txt": "HK$277,140/month",
+   "psf": "@60",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "High floor (exact floor not disclosed), Sun Hung Kai Centre",
+   "line": "Tenant not named - High floor (exact floor not disclosed), Sun Hung Kai Centre (Leased for HK$277,140/month)",
+   "area": "Wan Chai",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Sun Hung Kai Centre's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Sun Hung Kai Centre's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-sun-hung-kai-centre/detail/1350400040/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-sun-hung-kai-centre/detail/1350400040/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 4,619 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Sun Hung Kai Centre (+2)"
+   ],
+   "features": [
+    "area:Wan Chai",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "453f918c2d6b",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Wan Chai",
+   "building": "Sun Hung Kai Centre",
+   "building_zh": "新鴻基中心",
+   "floor": "Mid",
+   "unit": "",
+   "area_sqft": 14461,
+   "area_txt": "14,461 ft² approx",
+   "price": 766433.0,
+   "price_txt": "HK$766,433/month",
+   "psf": "@53",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Mid floor (exact floor not disclosed), Sun Hung Kai Centre",
+   "line": "Tenant not named - Mid floor (exact floor not disclosed), Sun Hung Kai Centre (Leased for HK$766,433/month)",
+   "area": "Wan Chai",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Sun Hung Kai Centre's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Sun Hung Kai Centre's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-sun-hung-kai-centre/detail/1350400040/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-sun-hung-kai-centre/detail/1350400040/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 6,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large lease (14,461 sq ft) (+3)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Sun Hung Kai Centre (+2)"
+   ],
+   "features": [
+    "area:Wan Chai",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:l",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "822857e1b043",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Quarry Bay",
+   "building": "Dorset House",
+   "building_zh": "多盛大廈",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 5892,
+   "area_txt": "5,892 ft² approx",
+   "price": 241572.0,
+   "price_txt": "HK$241,572/month",
+   "psf": "@41",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Dorset House",
+   "line": "Tenant not named - Low floor (exact floor not disclosed), Dorset House (Leased for HK$241,572/month)",
+   "area": "Island East (North Point / Quarry Bay / Taikoo)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Dorset House's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Dorset House's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-quarry-bay-dorset-house/detail/1550400170/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-quarry-bay-dorset-house/detail/1550400170/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 6,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 5,892 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Dorset House (+2)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Island East (North Point / Quarry Bay / Taikoo)",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "538abb61c5fe",
+   "kind": "transaction",
+   "date": "2026-12-01",
+   "month": "2026-12",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Quarry Bay",
+   "building": "Lincoln House",
+   "building_zh": "林肯大廈",
+   "floor": "High",
+   "unit": "",
+   "area_sqft": 10740,
+   "area_txt": "10,740 ft² approx",
+   "price": 440340.0,
+   "price_txt": "HK$440,340/month",
+   "psf": "@41",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "High floor (exact floor not disclosed), Lincoln House",
+   "line": "Tenant not named - High floor (exact floor not disclosed), Lincoln House (Leased for HK$440,340/month)",
+   "area": "Island East (North Point / Quarry Bay / Taikoo)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Lincoln House's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Lincoln House's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-quarry-bay-lincoln-house/detail/1550400200/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-quarry-bay-lincoln-house/detail/1550400200/",
+     "title": "",
+     "date": "2026-12-01"
+    }
+   ],
+   "verification": "Register record",
+   "score": 7,
+   "level": "HIGH",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large lease (10,740 sq ft) (+3)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Lincoln House (+2)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Island East (North Point / Quarry Bay / Taikoo)",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:l",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
    "id": "d270470a8c5c",
    "kind": "transaction",
    "date": "2026-11-30",
@@ -14887,6 +15274,168 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "c29fc2b7e710",
+   "kind": "transaction",
+   "date": "2026-11-30",
+   "month": "2026-11",
+   "group": "HK Island",
+   "deal": "Lease",
+   "usage": "Office",
+   "district": "Wan Chai",
+   "building": "Central Plaza",
+   "building_zh": "中環廣場",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 4361,
+   "area_txt": "4,361 ft² approx",
+   "price": 222411.0,
+   "price_txt": "HK$222,411/month",
+   "psf": "@51",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Central Plaza",
+   "line": "Tenant not named - Low floor (exact floor not disclosed), Central Plaza (Leased for HK$222,411/month)",
+   "area": "Wan Chai",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Central Plaza's building management office, or the agent, who the tenant is.",
+    "New tenants fit out before moving in: reach them before the fit-out tender.",
+    "Contact Central Plaza's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-central-plaza/detail/1350400050/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-wan-chai-central-plaza/detail/1350400050/",
+     "title": "",
+     "date": "2026-11-30"
+    }
+   ],
+   "verification": "Register record",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Lease 4,361 sq ft (+2)",
+    "Office premises: fit-out and access control (+1)",
+    "Grade A / landmark building: Central Plaza (+2)"
+   ],
+   "features": [
+    "area:Wan Chai",
+    "deal:Lease",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
+   "is_new": true
+  },
+  {
+   "id": "794aa3160aaa",
+   "kind": "transaction",
+   "date": "2026-11-27",
+   "month": "2026-11",
+   "group": "HK Island",
+   "deal": "Sale",
+   "usage": "Office",
+   "district": "Central",
+   "building": "Yuen Yick Building",
+   "building_zh": "元益商業大廈",
+   "floor": "Low",
+   "unit": "",
+   "area_sqft": 6828,
+   "area_txt": "6,828 ft² approx",
+   "price": 92500000.0,
+   "price_txt": "HK$92.5M",
+   "psf": "@13,547",
+   "record_source": "Market News",
+   "party": "",
+   "party_source": "",
+   "premises": "Low floor (exact floor not disclosed), Yuen Yick Building",
+   "line": "Buyer not named - Low floor (exact floor not disclosed), Yuen Yick Building (Bought for HK$92.5M)",
+   "area": "Central / Sheung Wan",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
+   "actions": [
+    "Ask Yuen Yick Building's building management office, or the agent, who the buyer is.",
+    "Owner-occupiers usually refurbish before moving in, and investors often re-tender FM and security: find out which applies.",
+    "Contact Yuen Yick Building's building management office for the fit-out / handover timeline and contractor.",
+    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "Land Registry search (IRIS)",
+     "url": "https://www.iris.gov.hk/"
+    },
+    {
+     "label": "Centaline record",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-yuen-yick-building/detail/1240401300/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Centaline register (Market News)",
+     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-yuen-yick-building/detail/1240401300/",
+     "title": "",
+     "date": "2026-11-27"
+    }
+   ],
+   "verification": "Register record",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Sizeable purchase (HK$92.5M) (+3)",
+    "Office premises: fit-out and access control (+1)",
+    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Central / Sheung Wan",
+    "deal:Sale",
+    "kind:transaction",
+    "party:unnamed",
+    "record:Market News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:l",
+    "usage:Office"
+   ],
+   "first_seen": "2026-12-03T01:40:25+08:00",
    "is_new": true
   },
   {
@@ -14969,7 +15518,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-01T19:00:32+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6d86aa2ecb80",
@@ -20375,498 +20924,6 @@
    "is_new": false
   },
   {
-   "id": "d2c0848085de",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "Champion Tower",
-   "building_zh": "冠君大廈",
-   "floor": "Mid",
-   "unit": "",
-   "area_sqft": 1872,
-   "area_txt": "1,872 ft² approx",
-   "price": 166608.0,
-   "price_txt": "HK$166,608/month",
-   "psf": "@89",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "Mid floor (exact floor not disclosed), Champion Tower",
-   "line": "Tenant not named - Mid floor (exact floor not disclosed), Champion Tower (Leased for HK$166,608/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask Champion Tower's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Champion Tower's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-champion-tower/detail/1240400800/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-champion-tower/detail/1240400800/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 6,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 1,872 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Champion Tower (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "d402594dd909",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "New World Tower I",
-   "building_zh": "新世界大廈1期",
-   "floor": "Low",
-   "unit": "",
-   "area_sqft": 4683,
-   "area_txt": "4,683 ft² approx",
-   "price": 290000.0,
-   "price_txt": "HK$290,000/month",
-   "psf": "@61.9",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "Low floor (exact floor not disclosed), New World Tower I",
-   "line": "Tenant not named - Low floor (exact floor not disclosed), New World Tower I (Leased for HK$290,000/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask New World Tower I's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact New World Tower I's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-new-world-tower-i/detail/1240400560/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-new-world-tower-i/detail/1240400560/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 4,683 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "0f18f56c7b0a",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "Baskerville House",
-   "building_zh": "樂成行",
-   "floor": "Low",
-   "unit": "",
-   "area_sqft": 3843,
-   "area_txt": "3,843 ft² approx",
-   "price": 200000.0,
-   "price_txt": "HK$200,000/month",
-   "psf": "@52",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "Low floor (exact floor not disclosed), Baskerville House",
-   "line": "Tenant not named - Low floor (exact floor not disclosed), Baskerville House (Leased for HK$200,000/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask Baskerville House's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Baskerville House's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-baskerville-house/detail/1240400830/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-baskerville-house/detail/1240400830/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 3,843 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "5c8b8b5ddd9d",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "Two International Finance Centre",
-   "building_zh": "國際金融中心二期",
-   "floor": "26,27,69/F",
-   "unit": "26WF,2710-15,6910-14",
-   "area_sqft": 38897,
-   "area_txt": "38,897 ft² approx",
-   "price": 5251095.0,
-   "price_txt": "HK$5.3M/month",
-   "psf": "@135",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "26,27,69/F Unit 26WF,2710-15,6910-14, Two International Finance Centre",
-   "line": "Tenant not named - 26,27,69/F Unit 26WF,2710-15,6910-14, Two International Finance Centre (Leased for HK$5.3M/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Get the tenant's name from a Land Registry search (IRIS Online, small fee) on Two International Finance Centre 26,27,69/F 26WF,2710-15,6910-14.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Two International Finance Centre's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-two-international-finance-centre/detail/1240401780/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-two-international-finance-centre/detail/1240401780/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 10,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Very large lease (38,897 sq ft) (+4)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Two International Finance Centre (+2)",
-    "Whole floor(s) or several floors (+1)",
-    "Land Registry record: exact unit known (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:xl",
-    "usage:Office"
-   ],
-   "first_seen": "2026-11-13T08:41:33+08:00",
-   "is_new": false
-  },
-  {
-   "id": "2dc9f54fba8e",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Causeway Bay",
-   "building": "Times Square, Tower 2",
-   "building_zh": "時代廣場2座",
-   "floor": "Mid",
-   "unit": "",
-   "area_sqft": 10028,
-   "area_txt": "10,028 ft² approx",
-   "price": 461288.0,
-   "price_txt": "HK$461,288/month",
-   "psf": "@46",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "Mid floor (exact floor not disclosed), Times Square, Tower 2",
-   "line": "Tenant not named - Mid floor (exact floor not disclosed), Times Square, Tower 2 (Leased for HK$461,288/month)",
-   "area": "Causeway Bay",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask Times Square, Tower 2's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Times Square, Tower 2's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-causeway-bay-times-square-tower-2/detail/1320400160/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-causeway-bay-times-square-tower-2/detail/1320400160/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 7,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Large lease (10,028 sq ft) (+3)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Times Square, Tower 2 (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Causeway Bay",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:l",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "0904634e78f5",
-   "kind": "transaction",
-   "date": "2026-10-08",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "Cheung Kong Center II",
-   "building_zh": "長江集團中心二期",
-   "floor": "Low",
-   "unit": "",
-   "area_sqft": 5268,
-   "area_txt": "5,268 ft² approx",
-   "price": 500460.0,
-   "price_txt": "HK$500,460/month",
-   "psf": "@95",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "Low floor (exact floor not disclosed), Cheung Kong Center II",
-   "line": "Tenant not named - Low floor (exact floor not disclosed), Cheung Kong Center II (Leased for HK$500,460/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask Cheung Kong Center II's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact Cheung Kong Center II's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-cheung-kong-center-ii/detail/1240400810/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-cheung-kong-center-ii/detail/1240400810/",
-     "title": "",
-     "date": "2026-10-08"
-    }
-   ],
-   "verification": "Register record",
-   "score": 6,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 5,268 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Cheung Kong Center II (+2)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
    "id": "e611afe767ac",
    "kind": "transaction",
    "date": "2026-10-08",
@@ -21099,87 +21156,6 @@
     "sector:Logistics & Supply Chain",
     "size:l",
     "usage:Industrial"
-   ],
-   "first_seen": "2026-10-13T00:12:05+08:00",
-   "is_new": false
-  },
-  {
-   "id": "46863c5b0a1c",
-   "kind": "transaction",
-   "date": "2026-10-07",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Lease",
-   "usage": "Office",
-   "district": "Central",
-   "building": "On Hing Building",
-   "building_zh": "安慶大廈",
-   "floor": "High",
-   "unit": "",
-   "area_sqft": 4580,
-   "area_txt": "4,580 ft² approx",
-   "price": 151140.0,
-   "price_txt": "HK$151,140/month",
-   "psf": "@33",
-   "record_source": "Market News",
-   "party": "",
-   "party_source": "",
-   "premises": "High floor (exact floor not disclosed), On Hing Building",
-   "line": "Tenant not named - High floor (exact floor not disclosed), On Hing Building (Leased for HK$151,140/month)",
-   "area": "Central / Sheung Wan",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Ask On Hing Building's building management office, or the agent, who the tenant is.",
-    "New tenants fit out before moving in: reach them before the fit-out tender.",
-    "Contact On Hing Building's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-on-hing-building/detail/1240400430/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Market News)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-central-on-hing-building/detail/1240400430/",
-     "title": "",
-     "date": "2026-10-07"
-    }
-   ],
-   "verification": "Register record",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Lease 4,580 sq ft (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Team feedback on similar items: +0.5 level on average across 3 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Central / Sheung Wan",
-    "deal:Lease",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Market News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
    ],
    "first_seen": "2026-10-13T00:12:05+08:00",
    "is_new": false
@@ -21480,7 +21456,7 @@
    "group": "Events",
    "name": "Official event websites (data centre, art, HNW)",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "group": "Property",
@@ -21503,9 +21479,8 @@
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" \"regional headquarters\" office opens OR relocates",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "count": 9
   },
   {
    "group": "Property",
@@ -21523,33 +21498,31 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office \"moves to\" Central OR \"Island East\" OR \"Kowloon East\" OR \"West Kowloon\" OR Admiralty OR \"Quarry Bay\"",
    "ok": true,
-   "count": 40
+   "count": 42
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office floor sold OR buys OR acquires HK$",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "count": 2
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office lease \"sq ft\"",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "count": 49
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office relocation",
    "ok": true,
-   "count": 32
+   "count": 20
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" relocates headquarters tower",
    "ok": true,
-   "count": 7
+   "count": 10
   },
   {
    "group": "Property",
@@ -21567,7 +21540,7 @@
    "group": "Property",
    "name": "News search (EN): \"opens Hong Kong office\"",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "group": "Property",
@@ -21579,7 +21552,7 @@
    "group": "Property",
    "name": "News search (EN): asianinvestor.net",
    "ok": true,
-   "count": 55
+   "count": 35
   },
   {
    "group": "Property",
@@ -21597,37 +21570,37 @@
    "group": "Property",
    "name": "News search (EN): campaignasia.com",
    "ok": true,
-   "count": 48
+   "count": 47
   },
   {
    "group": "Property",
    "name": "News search (EN): datacenterdynamics.com",
    "ok": true,
-   "count": 100
+   "count": 61
   },
   {
    "group": "Property",
    "name": "News search (EN): edgeprop.sg",
    "ok": true,
-   "count": 100
+   "count": 63
   },
   {
    "group": "Property",
    "name": "News search (EN): finews.asia",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "group": "Property",
    "name": "News search (EN): globenewswire.com",
    "ok": true,
-   "count": 60
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (EN): hongkongbusiness.hk",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "group": "Property",
@@ -21639,19 +21612,19 @@
    "group": "Property",
    "name": "News search (EN): insideretail.asia",
    "ok": true,
-   "count": 100
+   "count": 33
   },
   {
    "group": "Property",
    "name": "News search (EN): law.com",
    "ok": true,
-   "count": 42
+   "count": 39
   },
   {
    "group": "Property",
    "name": "News search (EN): mingtiandi.com",
    "ok": true,
-   "count": 79
+   "count": 76
   },
   {
    "group": "Property",
@@ -21669,26 +21642,25 @@
    "group": "Property",
    "name": "News search (EN): prnewswire.com",
    "ok": true,
-   "count": 100
+   "count": 68
   },
   {
    "group": "Property",
    "name": "News search (EN): realestateasia.com",
    "ok": true,
-   "count": 14
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (EN): reuters.com",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (EN): rthk.hk",
    "ok": true,
-   "count": 69
+   "count": 65
   },
   {
    "group": "Property",
@@ -21699,15 +21671,14 @@
   {
    "group": "Property",
    "name": "News search (EN): therealdeal.com",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "count": 90
   },
   {
    "group": "Property",
    "name": "News search (EN): thestandard.com.hk",
    "ok": true,
-   "count": 31
+   "count": 100
   },
   {
    "group": "Property",
@@ -21719,7 +21690,7 @@
    "group": "Property",
    "name": "News search (EN): w.media",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "group": "Property",
@@ -21731,7 +21702,7 @@
    "group": "Property",
    "name": "News search (中文): am730.com.hk",
    "ok": true,
-   "count": 100
+   "count": 45
   },
   {
    "group": "Property",
@@ -21743,19 +21714,19 @@
    "group": "Property",
    "name": "News search (中文): dotdotnews.com",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "group": "Property",
    "name": "News search (中文): etnet.com.hk",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "group": "Property",
    "name": "News search (中文): hk01.com",
    "ok": true,
-   "count": 100
+   "count": 89
   },
   {
    "group": "Property",
@@ -21767,13 +21738,13 @@
    "group": "Property",
    "name": "News search (中文): hkej.com",
    "ok": true,
-   "count": 100
+   "count": 48
   },
   {
    "group": "Property",
    "name": "News search (中文): hket.com",
    "ok": true,
-   "count": 68
+   "count": 72
   },
   {
    "group": "Property",
@@ -21791,7 +21762,7 @@
    "group": "Property",
    "name": "News search (中文): now.com",
    "ok": true,
-   "count": 85
+   "count": 84
   },
   {
    "group": "Property",
@@ -21803,7 +21774,7 @@
    "group": "Property",
    "name": "News search (中文): orangenews.hk",
    "ok": true,
-   "count": 100
+   "count": 76
   },
   {
    "group": "Property",
@@ -21827,13 +21798,13 @@
    "group": "Property",
    "name": "News search (中文): wenweipo.com",
    "ok": true,
-   "count": 52
+   "count": 100
   },
   {
    "group": "Property",
    "name": "News search (中文): 億購 商廈 OR 寫字樓 OR 工廈",
    "ok": true,
-   "count": 73
+   "count": 28
   },
   {
    "group": "Property",
@@ -21845,67 +21816,67 @@
    "group": "Property",
    "name": "News search (中文): 寫字樓 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 76
+   "count": 31
   },
   {
    "group": "Property",
    "name": "News search (中文): 工廈 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 32
+   "count": 30
   },
   {
    "group": "Property",
    "name": "News search (中文): 承租 寫字樓 樓面 總部",
    "ok": true,
-   "count": 20
+   "count": 23
   },
   {
    "group": "Property",
    "name": "News search (中文): 租客為 寫字樓 OR 商廈",
    "ok": true,
-   "count": 14
+   "count": 54
   },
   {
    "group": "Property",
    "name": "News search (中文): 租用 甲廈 平方呎",
    "ok": true,
-   "count": 30
+   "count": 11
   },
   {
    "group": "Property",
    "name": "News search (中文): 萬購 全層 自用",
    "ok": true,
-   "count": 35
+   "count": 21
   },
   {
    "group": "Property",
    "name": "News search (中文): 註冊處資料顯示 買家 有限公司",
    "ok": true,
-   "count": 24
+   "count": 27
   },
   {
    "group": "Property",
    "name": "News search (中文): 購入 寫字樓 全層",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "group": "Property",
    "name": "News search (中文): 進駐 甲廈 樓面",
    "ok": true,
-   "count": 39
+   "count": 8
   },
   {
    "group": "Property",
    "name": "News search (中文): 預租 甲廈 總部",
    "ok": true,
-   "count": 10
+   "count": 16
   },
   {
    "group": "Property",
    "name": "News search (中文): 香港 寫字樓 搬遷",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "group": "Property",
@@ -21923,7 +21894,7 @@
    "group": "Transactions",
    "name": "Centaline Commercial transaction register",
    "ok": true,
-   "count": 2289
+   "count": 2318
   },
   {
    "group": "Transactions",

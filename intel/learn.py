@@ -12,18 +12,24 @@ import json
 import urllib.request
 
 LEVELS = {"LOW": 0, "MEDIUM": 1, "HIGH": 2}
-POINTS_PER_LEVEL = {"event": 2, "property": 3, "transaction": 2}
+POINTS_PER_LEVEL = {"event": 2, "property": 3, "transaction": 2, "infra": 2, "logistics": 2, "luxury": 2, "security": 2}
 PRIOR = 3          # pseudo-examples of "no change" per feature
 MIN_EXAMPLES = 2   # ignore features seen fewer times
 
 
-def fetch_overrides(url, passcode):
+def fetch_state(url, passcode):
+    """Read the team sheet (tracker, comments, user-added sources)."""
     body = json.dumps({"action": "read", "passcode": passcode}).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "text/plain;charset=utf-8"})
     with urllib.request.urlopen(req, timeout=60) as r:
         res = json.loads(r.read().decode())
     if not res.get("ok"):
         raise RuntimeError(res.get("error", "read failed"))
+    return res
+
+
+def fetch_overrides(url, passcode, res=None):
+    res = res or fetch_state(url, passcode)
     tracker = res.get("tracker") or {}
     sample = next(iter(tracker.values()), {})
     print(f"Sheet check: {len(tracker)} tracked items; script returns priority field: {'priority' in sample}; "
@@ -32,7 +38,8 @@ def fetch_overrides(url, passcode):
           f"comments feature: {'comments' in res}; team members with an email: "
           f"{sum(1 for v in (res.get('team') or {}).values() if v)} of {len(res.get('team') or {})}; "
           f"items with several PICs: {sum(1 for t in tracker.values() if ',' in (t.get('pic') or ''))}; "
-          f"office move-ins with a PIC: {sum(1 for t in tracker.values() if t.get('kind') == 'property' and t.get('pic'))}")
+          f"office move-ins with a PIC: {sum(1 for t in tracker.values() if t.get('kind') == 'property' and t.get('pic'))}; "
+          f"user sources: {len(res.get('sources') or [])}; edited plans: {sum(1 for t in tracker.values() if t.get('plan'))}")
     rows = []
     for t in tracker.values():
         if t.get("priority") in LEVELS and t.get("systemLevel") in LEVELS and t.get("features"):

@@ -815,6 +815,8 @@ def add_features(records):
         elif r["kind"] == "property":
             f += [f"move:{t}" for t in r["types"]] + [f"grade:{r['grade']}"]
             r.setdefault("thresholds", [8, 5])
+        elif r["kind"] != "transaction":
+            f += [f"category:{r.get('category', '')}", "named:yes" if r.get("company") else "named:no"]
         else:
             a, p = r.get("area_sqft") or 0, r.get("price") or 0
             size = ("size:xl" if (p >= 100e6 or a >= 20000) else "size:l" if (p >= 50e6 or a >= 10000) else "size:m")

@@ -16,9 +16,11 @@ const LEVELS = ['HIGH', 'MEDIUM', 'LOW'];
 const NOTIFY_KINDS = ['event', 'property'];   // item types that can send an assignment email (the page asks first)
 const DASHBOARD_URL = 'https://xl888163.github.io/hk-commercial-intelligence/';
 // New columns are only ever added at the end, so existing sheets keep working.
-const TRACKER_HEAD = ['id', 'pic', 'status', 'title', 'kind', 'url', 'itemDate', 'createdAt', 'updatedAt', 'updatedBy', 'priority', 'systemLevel', 'features'];
+const TRACKER_HEAD = ['id', 'pic', 'status', 'title', 'kind', 'url', 'itemDate', 'createdAt', 'updatedAt', 'updatedBy', 'priority', 'systemLevel', 'features', 'plan', 'party'];
 const LOG_HEAD = ['at', 'itemId', 'title', 'kind', 'field', 'from', 'to', 'by'];
-const COMMENT_HEAD = ['at', 'itemId', 'title', 'kind', 'by', 'text'];
+const COMMENT_HEAD = ['at', 'itemId', 'title', 'kind', 'by', 'text', 'cid', 'editedAt', 'editedBy', 'deleted'];
+const SOURCES_HEAD = ['id', 'url', 'domain', 'note', 'addedBy', 'addedAt', 'removed'];
+const FIELD_MAX = { pic: 120, status: 40, priority: 10, plan: 4000, party: 150 };
 const TEAM_HEAD = ['Name', 'Email'];
 
 function doGet() {
@@ -30,20 +32,56 @@ function doPost(e) {
   try { req = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad_request' }); }
   if (!req || PASSCODE === 'CHANGE-ME' || req.passcode !== PASSCODE) return out_({ ok: false, error: 'bad_passcode' });
   if (req.action === 'read') return state_({});
+
+  if (req.action === 'source_add') {
+    const url = String(req.url || '').trim();
+    if (!/^https?:\/\/[^\s"<>]{4,490}$/.test(url)) return out_({ ok: false, error: 'bad_url' });
+    const domain = url.replace(/^https?:\/\//, '').split('/')[0].replace(/^www\./, '').toLowerCase();
+    sheet_('Sources', SOURCES_HEAD).appendRow([Utilities.getUuid().slice(0, 12), clean_(url, 500), clean_(domain, 200),
+      clean_(req.note, 200), clean_(req.by, 60), new Date().toISOString(), '']);
+    return state_({});
+  }
+  if (req.action === 'source_remove') {
+    const sh = sheet_('Sources', SOURCES_HEAD), data = sh.getDataRange().getValues();
+    for (let i = 1; i < data.length; i++) if (String(data[i][0]) === String(req.sid)) sh.getRange(i + 1, 7).setValue('removed by ' + clean_(req.by, 60));
+    return state_({});
+  }
+  if (req.action === 'comment_edit' || req.action === 'comment_delete') {
+    const sh = sheet_('Comments', COMMENT_HEAD), data = sh.getDataRange().getValues();
+    const cidCol = COMMENT_HEAD.indexOf('cid');
+    for (let i = 1; i < data.length; i++) {
+      if (String(data[i][cidCol]) !== String(req.cid)) continue;
+      const now = new Date().toISOString();
+      if (req.action === 'comment_edit') {
+        const text = String(req.text || '').trim();
+        if (!text || text.length > 2000) return out_({ ok: false, error: 'bad_value' });
+        sh.getRange(i + 1, COMMENT_HEAD.indexOf('text') + 1).setValue(clean_(text, 2000));
+        sh.getRange(i + 1, COMMENT_HEAD.indexOf('editedAt') + 1, 1, 2).setValues([[now, clean_(req.by, 60)]]);
+      } else {
+        sh.getRange(i + 1, COMMENT_HEAD.indexOf('deleted') + 1).setValue('deleted by ' + clean_(req.by, 60));
+      }
+      sheet_('Log', LOG_HEAD).appendRow([now, String(data[i][1]), String(data[i][2]), String(data[i][3]),
+        req.action === 'comment_edit' ? 'comment edited' : 'comment deleted', clean_(String(data[i][5]).slice(0, 120), 120),
+        req.action === 'comment_edit' ? clean_(String(req.text).slice(0, 120), 120) : '', clean_(req.by, 60)]);
+      return state_({});
+    }
+    return out_({ ok: false, error: 'not_found' });
+  }
   if (!/^[A-Za-z0-9_-]{6,40}$/.test(String(req.id || ''))) return out_({ ok: false, error: 'bad_id' });
 
   if (req.action === 'comment') {
     const text = String(req.text || '').trim();
     if (!text || text.length > 2000) return out_({ ok: false, error: 'bad_value' });
     const now = new Date().toISOString();
-    sheet_('Comments', COMMENT_HEAD).appendRow([now, req.id, clean_(req.title, 300), clean_(req.kind, 20), clean_(req.by, 60), clean_(text, 2000)]);
+    sheet_('Comments', COMMENT_HEAD).appendRow([now, req.id, clean_(req.title, 300), clean_(req.kind, 20), clean_(req.by, 60), clean_(text, 2000), Utilities.getUuid().slice(0, 12), '', '', '']);
     sheet_('Log', LOG_HEAD).appendRow([now, req.id, clean_(req.title, 300), clean_(req.kind, 20), 'comment', '', clean_(text.slice(0, 120), 120), clean_(req.by, 60)]);
     return state_({});
   }
 
   if (req.action === 'set') {
     const field = req.field, value = String(req.value || '');
-    if (['pic', 'status', 'priority'].indexOf(field) < 0) return out_({ ok: false, error: 'bad_field' });
+    if (!FIELD_MAX[field]) return out_({ ok: false, error: 'bad_field' });
+    if (value.length > FIELD_MAX[field]) return out_({ ok: false, error: 'bad_value' });
     if (value && field === 'priority' && LEVELS.indexOf(value) < 0) return out_({ ok: false, error: 'bad_value' });
     if (value && field === 'pic' && value.split(/\s*,\s*/).some(function (p) { return PICS.indexOf(p) < 0; })) return out_({ ok: false, error: 'bad_value' });
     if (value && field === 'status' && !/^[A-Za-z][A-Za-z /&\-]{1,39}$/.test(value)) return out_({ ok: false, error: 'bad_value' });
@@ -60,18 +98,18 @@ function doPost(e) {
       prev = row > 0 ? rowObj_(TRACKER_HEAD, data[row]) : {};
       rec = {
         id: req.id,
-        pic: prev.pic || '', status: prev.status || '', priority: prev.priority || '',
+        pic: prev.pic || '', status: prev.status || '', priority: prev.priority || '', plan: prev.plan || '', party: prev.party || '',
         systemLevel: field === 'priority' ? clean_(req.systemLevel, 10) : (prev.systemLevel || ''),
         features: field === 'priority' ? clean_(req.features, 2000) : (prev.features || ''),
         title: clean_(req.title || prev.title, 300), kind: clean_(req.kind || prev.kind, 20),
         url: clean_(req.url || prev.url, 1000), itemDate: clean_(req.itemDate || prev.itemDate, 20),
         createdAt: prev.createdAt || now, updatedAt: now, updatedBy: clean_(req.by, 60),
       };
-      rec[field] = value;
+      rec[field] = (field === 'plan' || field === 'party') ? clean_(value, FIELD_MAX[field]) : value;
       const vals = TRACKER_HEAD.map(function (k) { return rec[k]; });
       if (row > 0) sh.getRange(row + 1, 1, 1, vals.length).setValues([vals]);
       else sh.appendRow(vals);
-      sheet_('Log', LOG_HEAD).appendRow([now, req.id, rec.title, rec.kind, field, prev[field] || '', value, rec.updatedBy]);
+      sheet_('Log', LOG_HEAD).appendRow([now, req.id, rec.title, rec.kind, field, clean_(String(prev[field] || '').slice(0, 200), 200), clean_(value.slice(0, 200), 200), rec.updatedBy]);
     } finally {
       lock.releaseLock();
     }
@@ -145,7 +183,14 @@ function testEmail() {
 
 // ---------- reads ----------
 function state_(extra) {
-  return out_(Object.assign({ ok: true, tracker: readTracker_(), log: readLog_(300), comments: readComments_(1500), team: teamNames_() }, extra));
+  return out_(Object.assign({ ok: true, tracker: readTracker_(), log: readLog_(300), comments: readComments_(1500), team: teamNames_(), sources: readSources_() }, extra));
+}
+
+function readSources_() {
+  const data = sheet_('Sources', SOURCES_HEAD).getDataRange().getValues();
+  const out = [];
+  for (let i = 1; i < data.length; i++) { const o = rowObj_(SOURCES_HEAD, data[i]); if (o.url && !o.removed) out.push(o); }
+  return out;
 }
 
 function teamNames_() {
@@ -180,11 +225,16 @@ function readComments_(n) {
   const last = sh.getLastRow();
   if (last < 2) return {};
   const start = Math.max(2, last - n + 1);
-  const rows = sh.getRange(start, 1, last - start + 1, COMMENT_HEAD.length).getValues();
+  const rng = sh.getRange(start, 1, last - start + 1, COMMENT_HEAD.length), rows = rng.getValues();
+  const cidCol = COMMENT_HEAD.indexOf('cid');
+  let changed = false;
+  rows.forEach(function (r) { if (!r[cidCol]) { r[cidCol] = Utilities.getUuid().slice(0, 12); changed = true; } });   // give older comments an id
+  if (changed) rng.setValues(rows);
   const out = {};
-  rows.reverse().forEach(function (r) {
+  rows.slice().reverse().forEach(function (r) {
     const o = rowObj_(COMMENT_HEAD, r);
-    (out[o.itemId] = out[o.itemId] || []).push({ at: o.at, by: o.by, text: o.text });
+    if (o.deleted) return;
+    (out[o.itemId] = out[o.itemId] || []).push({ cid: o.cid, at: o.at, by: o.by, text: o.text, editedAt: o.editedAt, editedBy: o.editedBy });
   });
   return out;
 }

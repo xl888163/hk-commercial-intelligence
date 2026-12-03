@@ -242,6 +242,10 @@ footer{padding-block:28px;color:var(--muted);font-size:12px}
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" data-tab="ev" aria-selected="true">Industry events <span id="evN" class="muted"></span></button>
     <button class="tab" role="tab" data-tab="pr" aria-selected="false">Office move-ins <span id="prN" class="muted"></span></button>
+    <button class="tab" role="tab" data-tab="infra" aria-selected="false">AI infrastructure &amp; property <span id="n-infra" class="muted"></span></button>
+    <button class="tab" role="tab" data-tab="logistics" aria-selected="false">Logistics <span id="n-logistics" class="muted"></span></button>
+    <button class="tab" role="tab" data-tab="luxury" aria-selected="false">Luxury new stores <span id="n-luxury" class="muted"></span></button>
+    <button class="tab" role="tab" data-tab="security" aria-selected="false">Security industry news <span id="n-security" class="muted"></span></button>
     <button class="tab" role="tab" data-tab="tx" aria-selected="false">Transactions <span id="txN" class="muted"></span></button>
     <button class="tab" role="tab" data-tab="pl" aria-selected="false">Pipeline &amp; history <span id="plN" class="muted"></span></button>
     <button class="tab" role="tab" data-tab="me" aria-selected="false">Sources &amp; method</button>
@@ -260,6 +264,35 @@ footer{padding-block:28px;color:var(--muted);font-size:12px}
     <div class="tw"><table class="rt fx" id="tPr"><colgroup><col style="width:7%"><col style="width:7%"><col style="width:27%"><col style="width:12%"><col style="width:14%"><col style="width:11%"><col style="width:12%"><col style="width:10%"></colgroup><thead><tr>
       <th data-k="score">Priority</th><th data-k="date">Reported</th><th data-k="company">Company &amp; headline</th><th data-k="type">Move &amp; size</th>
       <th data-k="building">Building / area</th><th data-k="sector">Sector</th><th class="ns">Owner &amp; status</th><th data-k="verification">Sources</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="panel" id="p-infra" hidden>
+    <div class="bar"><span>Priorities 1, 2 and 10: new data centres and AI infrastructure, major developments and new buildings, and major infrastructure (airport, rail, stadiums, Northern Metropolis). News from the last 60 days, sorted by priority. Open "Action plan" for the steps.</span><button class="btn xls" type="button" data-xls="infra">Export to Excel</button></div>
+    <div class="tw"><table class="rt fx" id="t-infra"><colgroup><col style="width:8%"><col style="width:8%"><col style="width:31%"><col style="width:13%"><col style="width:13%"><col style="width:9%"><col style="width:10%"><col style="width:8%"></colgroup><thead><tr>
+      <th data-k="score">Priority</th><th data-k="date">Reported</th><th data-k="headline">Organisation &amp; headline</th><th data-k="category">Category</th>
+      <th data-k="area">Building / area</th><th data-k="sector">Sector</th><th class="ns">Owner &amp; status</th><th data-k="verification">Sources</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="panel" id="p-logistics" hidden>
+    <div class="bar"><span>Priority 3: new logistics and industrial developments: warehouses, cold storage, logistics centres, industrial buildings. News from the last 60 days, sorted by priority. Open "Action plan" for the steps.</span><button class="btn xls" type="button" data-xls="logistics">Export to Excel</button></div>
+    <div class="tw"><table class="rt fx" id="t-logistics"><colgroup><col style="width:8%"><col style="width:8%"><col style="width:31%"><col style="width:13%"><col style="width:13%"><col style="width:9%"><col style="width:10%"><col style="width:8%"></colgroup><thead><tr>
+      <th data-k="score">Priority</th><th data-k="date">Reported</th><th data-k="headline">Organisation &amp; headline</th><th data-k="category">Category</th>
+      <th data-k="area">Building / area</th><th data-k="sector">Sector</th><th class="ns">Owner &amp; status</th><th data-k="verification">Sources</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="panel" id="p-luxury" hidden>
+    <div class="bar"><span>Priority 4: luxury brands opening, relocating or refurbishing stores in Hong Kong. News from the last 60 days, sorted by priority. Open "Action plan" for the steps.</span><button class="btn xls" type="button" data-xls="luxury">Export to Excel</button></div>
+    <div class="tw"><table class="rt fx" id="t-luxury"><colgroup><col style="width:8%"><col style="width:8%"><col style="width:31%"><col style="width:13%"><col style="width:13%"><col style="width:9%"><col style="width:10%"><col style="width:8%"></colgroup><thead><tr>
+      <th data-k="score">Priority</th><th data-k="date">Reported</th><th data-k="headline">Organisation &amp; headline</th><th data-k="category">Category</th>
+      <th data-k="area">Building / area</th><th data-k="sector">Sector</th><th class="ns">Owner &amp; status</th><th data-k="verification">Sources</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="panel" id="p-security" hidden>
+    <div class="bar"><span>Priorities 6 to 9: construction contract awards, CCTV / AI / facial recognition, security incidents, and security legislation, licensing and privacy. News from the last 60 days, sorted by priority. Open "Action plan" for the steps.</span><button class="btn xls" type="button" data-xls="security">Export to Excel</button></div>
+    <div class="tw"><table class="rt fx" id="t-security"><colgroup><col style="width:8%"><col style="width:8%"><col style="width:31%"><col style="width:13%"><col style="width:13%"><col style="width:9%"><col style="width:10%"><col style="width:8%"></colgroup><thead><tr>
+      <th data-k="score">Priority</th><th data-k="date">Reported</th><th data-k="headline">Organisation &amp; headline</th><th data-k="category">Category</th>
+      <th data-k="area">Building / area</th><th data-k="sector">Sector</th><th class="ns">Owner &amp; status</th><th data-k="verification">Sources</th>
     </tr></thead><tbody></tbody></table></div>
   </section>
 
@@ -291,6 +324,14 @@ footer{padding-block:28px;color:var(--muted);font-size:12px}
         <li>Company, building, size and floors appear only when stated in the source. Reports of the same item are grouped and labelled "Corroborated by N outlets", "Register record + news report" or "Single outlet: open source to confirm".</li>
         <li><b>Priority, why go, who to meet, pitch and action plan</b> are sales guidance built from rules and Securitas HK's service range: guarding, mobile patrol, electronic security, remote viewing, Pinkerton risk services and MySecuritas. They are not reported facts.</li>
       </ul>
+      <h3>Sources added by the team</h3>
+      <p>Paste a website or page link (news site, organiser's event page, company newsroom…). Each refresh scans the page, its news feeds and Hong Kong news from that website for this dashboard's topics, and adds anything relevant to the matching tab: events, office move-ins, AI infrastructure &amp; property, logistics, luxury stores, security news or transactions. Refreshes run five times a day (06:30, 09:30, 12:30, 15:30 and 18:30 HKT).</p>
+      <form id="srcForm" class="cmtform" style="flex-direction:row;flex-wrap:wrap;align-items:center" autocomplete="off">
+        <input id="srcUrl" type="url" placeholder="https://www.example.com/news" aria-label="Source URL" style="height:36px;flex:2 1 280px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:0 10px;min-width:0">
+        <input id="srcNote" type="text" placeholder="What it is (optional)" aria-label="Note" style="height:36px;flex:1 1 180px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:0 10px;min-width:0">
+        <button class="btn primary" type="submit" id="srcAdd">Add source</button>
+      </form>
+      <div id="srcList" style="margin-top:10px"></div>
       <h3>Learning from your priority changes</h3>
       <div id="learnBox"></div>
       <h3>Source status for this refresh</h3>
@@ -314,9 +355,10 @@ const BUILD = "/*__BUILD__*/";
 const PICS = ["Magnum","Hin","Alan","Joyce","Ken","Peter","Jonathan"];
 const STATUS_SALES = ["Not started","Researching","Contacting","First meeting","Site survey","Quoted","Negotiating","Won","Lost","Not pursuing"];
 const STATUS_EVENT = ["Not started","Registered","Attending","Attended","Following up","Not attending"];
-const STATUSES = [...new Set([...STATUS_SALES, ...STATUS_EVENT])];
+const STATUSES = [...new Set([...STATUS_SALES, ...STATUS_EVENT, "Reviewing","Shared with team","Shared with clients","Actioned","Not relevant"])];
 const ACTIVE = ["Contacting","First meeting","Site survey","Quoted","Negotiating","Following up","Contacted","Meeting set","Proposal sent"];
-const statusList = r => r.kind === "event" ? STATUS_EVENT : STATUS_SALES;
+const STATUS_NEWS = ["Not started","Reviewing","Shared with team","Shared with clients","Actioned","Not relevant"];
+const statusList = r => r.kind === "event" ? STATUS_EVENT : r.kind === "security" ? STATUS_NEWS : STATUS_SALES;
 const LEVELS = ["HIGH","MEDIUM","LOW"], LNAME = { HIGH:"High", MEDIUM:"Medium", LOW:"Low" };
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
@@ -328,15 +370,25 @@ const range = e => e.start === e.end ? fmtD(e.start) : (e.start.slice(0,7) === e
 const store = { get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }, set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} } };
 
 const EV = DATA.events, PR = DATA.property, TX = DATA.transactions || [];
-const ALL = [...EV, ...PR, ...TX];
+const THEMES = DATA.themes || {}, TLABEL = DATA.theme_labels || {};
+const TIDS = Object.keys(THEMES);
+const NEWS = TIDS.flatMap(t => THEMES[t]);
+const ALL = [...EV, ...PR, ...NEWS, ...TX];
 const BYID = Object.fromEntries(ALL.map(r => [r.id, r]));
 EV.forEach(e => e.months = e.months || [e.month]);
 PR.forEach(p => p.months = [p.month]);
 TX.forEach(t => t.months = [t.month]);
-const itemTitle = r => r.kind === "event" ? r.name : r.kind === "property" ? `${r.company}: ${r.headline}` : r.line;
+NEWS.forEach(n => n.months = [n.month]);
+const isNews = r => !!TLABEL[r.kind];
+const partyOf = r => trk(r.id).party || r.party || "";
+const itemTitle = r => r.kind === "event" ? r.name : r.kind === "transaction" ? (partyOf(r) ? `${partyOf(r)} - ${r.premises}` : r.line)
+  : (r.company && !r.headline.toLowerCase().includes(r.company.split(" ")[0].toLowerCase()) ? `${r.company}: ${r.headline}` : r.headline);
+const planSteps = r => trk(r.id).plan ? trk(r.id).plan.split(/\n+/).map(x => x.replace(/^\s*\d+[.)]\s*/, "").trim()).filter(Boolean) : r.actions;
+const kindName = k => k === "event" ? "Event" : k === "transaction" ? "Transaction" : k === "property" ? "Office move-in" : (TLABEL[k] || k);
+function lastEdit(id, field){ const l = log.find(x => x.itemId === id && x.field === field); return l ? `${who(l.by)}, ${fmtTs(l.at)}` : ""; }
 
 // ---------- shared tracker state (Google Sheet via Apps Script) ----------
-let db = null, canWrite = false, tracker = {}, log = [], comments = {}, team = {}, pendingRes = null;
+let db = null, canWrite = false, tracker = {}, log = [], comments = {}, team = {}, userSources = [], pendingRes = null;
 const drafts = {};
 const trk = id => tracker[id] || {};
 const eff = r => trk(r.id).priority || r.level;
@@ -349,11 +401,16 @@ async function api(body){
   return r.json();
 }
 function apply(res){
-  if (document.activeElement && document.activeElement.matches && document.activeElement.matches("textarea.cm")) { pendingRes = res; return; }
-  tracker = res.tracker || {}; log = res.log || []; comments = res.comments || comments; team = res.team || team; renderAll();
+  if (document.activeElement && document.activeElement.matches && document.activeElement.matches("textarea.cm, textarea.planedit, input.partyedit")) { pendingRes = res; return; }
+  tracker = res.tracker || {}; log = res.log || []; comments = res.comments || comments; team = res.team || team; userSources = res.sources || userSources; renderAll(); renderSources();
 }
-document.addEventListener("focusout", e => { if (e.target.matches && e.target.matches("textarea.cm") && pendingRes){ const r = pendingRes; pendingRes = null; setTimeout(() => apply(r), 0); } });
-document.addEventListener("input", e => { if (e.target.matches && e.target.matches("textarea.cm")) drafts[e.target.dataset.id] = e.target.value; });
+document.addEventListener("focusout", e => { if (e.target.matches && e.target.matches("textarea.cm, textarea.planedit, input.partyedit") && pendingRes){ const r = pendingRes; pendingRes = null; setTimeout(() => apply(r), 0); } });
+document.addEventListener("input", e => {
+  if (!e.target.matches) return;
+  if (e.target.matches("textarea.planedit")) planDrafts[e.target.dataset.id] = e.target.value;
+  else if (e.target.matches("input.partyedit")) partyDrafts[e.target.dataset.id] = e.target.value;
+  else if (e.target.matches("textarea.cm")) drafts[e.target.dataset.id] = e.target.value;
+});
 function toast(msg, ok){ const n = $("#dbNotice"); n.textContent = msg; n.classList.toggle("ok", !!ok); n.hidden = false; if (ok) setTimeout(() => { if (n.textContent === msg) n.hidden = true; }, 8000); }
 async function load(){
   if (!CONFIG.sheets_url || !teamPass) return;
@@ -402,16 +459,16 @@ function ask(title, bodyHtml, buttons){
 function ymd(d){ return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
 function o365Link(e){
   const [y, m, d] = e.end.split("-").map(Number), after = new Date(y, m - 1, d + 1);
-  const body = [`${e.name}`, `${range(e)} · ${e.venue || e.area}`, "", "Action plan:", ...e.actions.map((a, i) => `${i + 1}. ${a}`), "", `Listing: ${e.sources[0].url}`, `Dashboard: ${location.origin + location.pathname}`].join("\n");
+  const body = [`${e.name}`, `${range(e)} · ${e.venue || e.area}`, "", "Action plan:", ...planSteps(e).map((a, i) => `${i + 1}. ${a}`), "", `Listing: ${e.sources[0].url}`, `Dashboard: ${location.origin + location.pathname}`].join("\n");
   return "https://outlook.office.com/calendar/0/deeplink/compose?" + new URLSearchParams({
     path: "/calendar/action/compose", rru: "addevent", subject: e.name, startdt: e.start, enddt: ymd(after),
     allday: "true", location: e.venue || "", body }).toString();
 }
 function notifyFor(item){
   if (!item) return undefined;
-  if (item.kind === "event") return { when: range(item), venue: item.venue, access: item.access, organiser: item.organiser, actions: item.actions, calendar_url: o365Link(item) };
+  if (item.kind === "event") return { when: range(item), venue: item.venue, access: item.access, organiser: item.organiser, actions: planSteps(item), calendar_url: o365Link(item) };
   if (item.kind === "property") return { company: item.company, headline: item.headline, move: item.types.join(", "),
-    place: [item.building, item.area].filter(Boolean).join(", "), size: [item.size_txt, item.floors_txt].filter(Boolean).join(" · "), actions: item.actions };
+    place: [item.building, item.area].filter(Boolean).join(", "), size: [item.size_txt, item.floors_txt].filter(Boolean).join(" · "), actions: planSteps(item) };
   return undefined;
 }
 async function assignPic(id, value){
@@ -523,7 +580,7 @@ function pass(r){
   if (!has("status", s => s.has(t.status || "__none"))) return false;
   const q = $("#fq").value.trim().toLowerCase();
   if (q){
-    const hay = [r.name, r.headline, r.headline_zh, r.company, r.company_zh, r.party, r.party_zh, r.line_zh, r.name_zh, r.building, r.building_zh, r.line, r.district, r.venue, r.organiser, r.area, r.sectors.join(" "), t.pic, t.status, ...(r.sources||[]).map(s => s.title || s.name)].join(" ").toLowerCase();
+    const hay = [r.category, trk(r.id).party, r.name, r.headline, r.headline_zh, r.company, r.company_zh, r.party, r.party_zh, r.line_zh, r.name_zh, r.building, r.building_zh, r.line, r.district, r.venue, r.organiser, r.area, r.sectors.join(" "), t.pic, t.status, ...(r.sources||[]).map(s => s.title || s.name)].join(" ").toLowerCase();
     if (!hay.includes(q)) return false;
   }
   return true;
@@ -531,6 +588,7 @@ function pass(r){
 
 // ---------- sorting ----------
 const sortState = { ev:{k:"start",dir:1}, pr:{k:"score",dir:-1}, tx:{k:"score",dir:-1} };
+TIDS.forEach(t => sortState[t] = { k:"score", dir:-1 });
 const LRANK = { HIGH:3, MEDIUM:2, LOW:1 };
 function sortRows(rows, st){
   return rows.slice().sort((a,b) => {
@@ -541,7 +599,7 @@ function sortRows(rows, st){
   });
 }
 document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
-  const id = th.closest("table").id, t = id === "tEv" ? "ev" : id === "tPr" ? "pr" : "tx", st = sortState[t], k = th.dataset.k;
+  const id = th.closest("table").id, t = id === "tEv" ? "ev" : id === "tPr" ? "pr" : id === "tTx" ? "tx" : id.slice(2), st = sortState[t], k = th.dataset.k;
   st.dir = st.k === k ? -st.dir : (["score","date","size","price"].includes(k) ? -1 : 1); st.k = k; renderTables();
 });
 
@@ -577,13 +635,21 @@ function statusCell(r){
 }
 const openPlans = new Set();
 const planBtn = r => `<button type="button" class="planbtn" data-plan="${r.id}" aria-expanded="${openPlans.has(r.id)}">Action plan</button>`;
+const editPlans = new Set(), planDrafts = {};
 function planRow(r, cols){
   if (!openPlans.has(r.id)) return "";
+  const t = trk(r.id), edited = !!t.plan, steps = planSteps(r);
+  const stepsHtml = editPlans.has(r.id)
+    ? `<textarea class="cm planedit" id="pe-${r.id}" data-id="${r.id}" style="min-height:150px">${esc(planDrafts[r.id] != null ? planDrafts[r.id] : steps.join("\n"))}</textarea>
+       <div class="sm muted">One step per line.</div>
+       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="btn primary" type="button" data-plansave="${r.id}">Save action plan</button><button class="btn" type="button" data-plancancel="${r.id}">Cancel</button>${edited ? `<button class="btn" type="button" data-planreset="${r.id}">Reset to suggested plan</button>` : ""}</div>`
+    : `<ol>${steps.map(a => `<li>${esc(a)}</li>`).join("")}</ol>
+       <div class="sm muted" style="margin-top:4px">${edited ? `Edited by ${esc(lastEdit(r.id, "plan") || who(t.updatedBy))}` : "Suggested plan"}${db && canWrite ? ` · <button type="button" class="copy" data-planedit="${r.id}">Edit action plan</button>` : ""}</div>`;
   const contacts = r.kind === "event" && (r.contact_phone || r.contact_email)
     ? `<div class="kv"><b>Organiser contact (from HKCEC listing):</b> ${esc(r.organiser)}${r.contact_phone ? ` · <span>${esc(r.contact_phone)}</span>` : ""}${r.contact_email ? ` · <span>${esc(r.contact_email)}</span> <button class="copy" type="button" data-copy="${esc(r.contact_email)}">Copy</button>` : ""}</div>` : "";
   const links = [...(r.kind === "event" ? [{label:"Add to my Office 365 calendar", url:o365Link(r)}] : []), ...(r.links || []), ...(r.organiser_url ? [{label:"Organiser website", url:r.organiser_url}] : [])];
   return `<tr class="planrow"><td colspan="${cols}"><div class="plangrid">
-    <div><h4>Next steps</h4><ol>${r.actions.map(a => `<li>${esc(a)}</li>`).join("")}</ol></div>
+    <div><h4>Next steps</h4>${stepsHtml}</div>
     <div>
       ${r.who ? `<div class="kv"><b>Who to meet:</b> ${esc(r.who)}</div>` : ""}
       ${contacts}
@@ -593,6 +659,16 @@ function planRow(r, cols){
     </div></div></td></tr>`;
 }
 const openCmts = new Set();
+let editCmt = null;
+async function cmtAction(action, cid, text){
+  if (!me){ dbNotice("Choose your name next to the passcode box first."); return; }
+  try {
+    const res = await api({ action, cid, text, by: me });
+    if (res.ok){ editCmt = null; delete drafts["ce-" + cid]; if (document.activeElement) document.activeElement.blur(); pendingRes = null; apply(res); toast(action === "comment_edit" ? "Comment updated." : "Comment deleted.", true); }
+    else if (res.error === "bad_action") dbNotice("This can't be saved yet: the team sheet's Apps Script needs the latest update (see setup notes).");
+    else dbNotice("The change was not saved (" + res.error + ").");
+  } catch(e){ dbNotice("The change was not saved. Check your connection and try again."); }
+}
 function lastComment(r){
   const c = (comments[r.id] || [])[0];
   return c ? `<div class="cmtlast">${esc(c.text.length > 140 ? c.text.slice(0, 140) + "…" : c.text)}<div class="by">${esc(who(c.by))} · ${esc(fmtTs(c.at))}</div></div>` : "";
@@ -603,7 +679,10 @@ function cmtRow(r, cols){
   const list = comments[r.id] || [];
   return `<tr class="planrow"><td colspan="${cols}"><div class="plangrid" style="grid-template-columns:minmax(0,1fr)">
     <div><h4>Comments · ${esc(itemTitle(r))}</h4>
-      ${list.length ? `<ul class="cmtlist">${list.map(c => `<li><span class="by">${esc(who(c.by))} · ${esc(fmtTs(c.at))}</span>${esc(c.text)}</li>`).join("")}</ul>` : `<p class="muted sm">No comments yet.</p>`}
+      ${list.length ? `<ul class="cmtlist">${list.map(c => editCmt === c.cid
+        ? `<li><textarea class="cm" id="ce-${esc(c.cid)}" data-id="ce-${esc(c.cid)}">${esc(drafts["ce-" + c.cid] != null ? drafts["ce-" + c.cid] : c.text)}</textarea>
+             <div style="display:flex;gap:8px;margin-top:6px"><button class="btn primary" type="button" data-cmtupdate="${esc(c.cid)}">Save</button><button class="btn" type="button" data-cmtcancel="1">Cancel</button></div></li>`
+        : `<li><span class="by">${esc(who(c.by))} · ${esc(fmtTs(c.at))}${c.editedAt ? ` · edited by ${esc(who(c.editedBy))}, ${esc(fmtTs(c.editedAt))}` : ""}${canWrite && c.cid ? ` · <button type="button" class="copy" data-cmtedit="${esc(c.cid)}">Edit</button><button type="button" class="copy" data-cmtdel="${esc(c.cid)}">Delete</button>` : ""}</span>${esc(c.text)}</li>`).join("")}</ul>` : `<p class="muted sm">No comments yet.</p>`}
       <div class="cmtform"><textarea class="cm" id="cm-${r.id}" data-id="${r.id}" placeholder="Add an update, e.g. called facilities manager, site visit booked for Tuesday…" ${canWrite ? "" : "disabled"}>${esc(drafts[r.id] || "")}</textarea>
       <button class="btn" type="button" data-cmtsave="${r.id}" ${canWrite ? "" : "disabled"}>Save comment</button>
       <span class="sm muted">Saved with today's date and your name${me ? ` (${esc(me)})` : ""}.</span></div>
@@ -654,8 +733,20 @@ function prRow(p){
     <td data-label="Sources" class="sm">${srcCell(p)}</td>
   </tr>${planRow(p, 8)}${cmtRow(p, 8)}`;
 }
+const editParty = new Set(), partyDrafts = {};
+function partyCell(t){
+  const team = trk(t.id).party, role = t.deal === "Sale" ? "buyer" : "tenant";
+  if (editParty.has(t.id)) return `<div class="cmtform" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px">
+      <input class="partyedit" id="pt-${t.id}" data-id="${t.id}" value="${esc(partyDrafts[t.id] != null ? partyDrafts[t.id] : (team || t.party || ""))}" placeholder="Name of the ${role}" style="height:32px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:0 8px;min-width:0;flex:1 1 180px">
+      <button class="btn primary" type="button" data-partysave="${t.id}" style="height:32px">Save</button><button class="btn" type="button" data-partycancel="${t.id}" style="height:32px">Cancel</button>
+      ${team ? `<button class="btn" type="button" data-partyclear="${t.id}" style="height:32px">Remove</button>` : ""}</div>`;
+  const editBtn = db && canWrite ? ` <button type="button" class="copy" data-partyedit="${t.id}">${team || t.party ? "Edit name" : `Add ${role} name`}</button>` : "";
+  if (team) return `<span class="name">${esc(team)}</span> <span class="sm muted">(added by ${esc(lastEdit(t.id, "party") || "the team")})</span>${editBtn}`;
+  if (t.party) return `<span class="name">${esc(t.party)}</span>${t.party_zh ? ` <span class="sm muted" lang="zh-Hant">${esc(t.party_zh)}</span>` : ""}${t.party_source ? ` <span class="sm muted">(${esc(t.party_source)})</span>` : ""}${editBtn}`;
+  return `<span class="muted">${t.deal === "Sale" ? "Buyer" : "Tenant"} not named in public records</span>${editBtn}`;
+}
 function txRow(t){
-  const party = t.party ? `<span class="name">${esc(t.party)}</span>${t.party_zh ? ` <span class="sm muted" lang="zh-Hant">${esc(t.party_zh)}</span>` : ""}${t.party_source ? ` <span class="sm muted">(${esc(t.party_source)})</span>` : ""}` : `<span class="muted">${t.deal === "Sale" ? "Buyer" : "Tenant"} not named in public records</span>`;
+  const party = partyCell(t);
   return `<tr class="${eff(t)}">
     <td data-label="Priority">${prioCell(t)}</td>
     <td data-label="Date">${esc(fmtD(t.date))}</td>
@@ -666,18 +757,30 @@ function txRow(t){
     <td data-label="Source" class="sm">${srcCell(t)}</td>
   </tr>${planRow(t, 7)}${cmtRow(t, 7)}`;
 }
+function newsRow(n){
+  const size = [n.size_txt, n.value_txt].filter(Boolean).join(" · ");
+  return `<tr class="${eff(n)}">
+    <td data-label="Priority">${prioCell(n)}</td>
+    <td data-label="Reported">${esc(fmtD(n.date))}${n.first_reported !== n.date ? `<div class="sm muted">first ${esc(fmtD(n.first_reported))}</div>` : ""}</td>
+    <td class="main">${n.company ? `<div class="name">${esc(n.company)}${n.company_zh ? ` <span class="muted sm">${esc(n.company_zh)}</span>` : ""}</div>` : ""}<div class="sub2">${esc(n.headline)}</div>${n.headline_zh ? `<div class="sm muted" lang="zh-Hant">Original: ${esc(n.headline_zh)}</div>` : ""}${planBtn(n)}</td>
+    <td data-label="Category" class="tags"><span class="tag">${esc(n.category)}</span>${size ? `<div class="sm">${esc(size)}</div>` : ""}</td>
+    <td data-label="Building / area">${n.building ? `<div>${esc(n.building)}</div>` : ""}<div class="sm muted">${esc(n.area)}</div></td>
+    <td data-label="Sector" class="tags">${n.sectors.slice(0,2).map(s => `<span class="tag">${esc(s)}</span>`).join("")}</td>
+    <td data-label="Owner & status">${ownerCell(n)}</td>
+    <td data-label="Sources" class="sm">${srcCell(n)}</td>
+  </tr>${planRow(n, 8)}${cmtRow(n, 8)}`;
+}
 function card(r){
   const t = trk(r.id);
-  const title = r.kind === "event" ? r.name : r.kind === "transaction" ? r.line
-    : (r.headline.toLowerCase().includes(r.company.split(" ")[0].toLowerCase()) ? r.headline : `${r.company}: ${r.headline}`);
+  const title = itemTitle(r);
   const sub = r.kind === "event" ? `${range(r)} · ${r.venue || r.area}`
     : r.kind === "transaction" ? `${fmtD(r.date)} · ${r.district || r.area} · ${r.usage}`
     : `${fmtD(r.date)} · ${[r.building, r.area].filter(Boolean).join(", ")}`;
-  const kindLabel = r.kind === "event" ? "Event" : r.kind === "transaction" ? `Transaction · ${r.deal}` : r.types.join(" · ");
+  const kindLabel = r.kind === "event" ? "Event" : r.kind === "transaction" ? `Transaction · ${r.deal}` : r.kind === "property" ? r.types.join(" · ") : `${TLABEL[r.kind]} · ${r.category}`;
   return `<div class="card">
     <div class="sm"><span class="badge HIGH">HIGH</span> ${t.priority ? `<span class="muted">team set</span>` : ""} ${r.is_new ? `<span class="badge new">NEW</span>` : ""} <span class="muted">${esc(kindLabel)} · ${esc(r.sector)}</span></div>
     <div class="t">${esc(title)}</div><div class="d">${esc(sub)}</div>
-    <div class="a"><b>Next step:</b> ${esc(r.actions[0])}</div>
+    <div class="a"><b>Next step:</b> ${esc(planSteps(r)[0] || "")}</div>
     <div class="f"><span>${t.pic ? `PIC: <b>${esc(t.pic)}</b>` : `<span class="muted">No PIC yet</span>`}${t.status ? ` · ${esc(t.status)}` : ""}</span>
       <a href="${esc(r.sources[0].url)}" target="_blank" rel="noopener">${esc(r.sources[0].name)}</a></div>
   </div>`;
@@ -685,6 +788,7 @@ function card(r){
 
 // ---------- render ----------
 let current = { ev:[], pr:[], tx:[] }, cardsAll = false;
+TIDS.forEach(t => current[t] = []);
 function renderTables(){
   const ev = EV.filter(pass), pr = PR.filter(pass), tx = TX.filter(pass);
   current = { ev: sortRows(ev, sortState.ev), pr: sortRows(pr, sortState.pr), tx: sortRows(tx, sortState.tx) };
@@ -695,8 +799,15 @@ function renderTables(){
     const rows = current.tx.filter(t => t.group === g);
     return rows.length ? `<tr class="grp"><td colspan="7">${esc(g)} <span class="muted sm">(${rows.length})</span></td></tr>` + rows.map(txRow).join("") : "";
   }).join("") || `<tr><td colspan="7" class="muted">No transactions match these filters.</td></tr>`;
+  const nv = {};
+  TIDS.forEach(t => {
+    nv[t] = THEMES[t].filter(pass); current[t] = sortRows(nv[t], sortState[t]);
+    const tb = document.querySelector(`#t-${t} tbody`);
+    if (tb) tb.innerHTML = current[t].map(newsRow).join("") || `<tr><td colspan="8" class="muted">No items match these filters.</td></tr>`;
+    const c = document.getElementById("n-" + t); if (c) c.textContent = `(${nv[t].length})`;
+  });
   $("#evN").textContent = `(${ev.length})`; $("#prN").textContent = `(${pr.length})`; $("#txN").textContent = `(${tx.length})`;
-  const hi = [...ev, ...pr, ...tx].filter(r => eff(r) === "HIGH").sort((a,b) => b.score - a.score);
+  const hi = [...ev, ...pr, ...TIDS.flatMap(t => nv[t]), ...tx].filter(r => eff(r) === "HIGH").sort((a,b) => b.score - a.score);
   const shown = cardsAll ? hi : hi.slice(0, 12);
   $("#hiCount").textContent = hi.length ? `${hi.length} high-priority in current view` : "";
   $("#cards").innerHTML = shown.map(card).join("") || `<div class="empty">No high-priority leads match these filters.</div>`;
@@ -705,7 +816,7 @@ function renderTables(){
   const active = Object.values(tracker).filter(t => ACTIVE.includes(t.status)).length;
   const won = Object.values(tracker).filter(t => t.status === "Won").length;
   $("#kpis").innerHTML = [
-    [ev.length, "Events in view"], [pr.length, "Office move-ins in view"], [tx.length, "Transactions in view"],
+    [ev.length, "Industry events"], [pr.length, "Office move-ins"], ...TIDS.map(t => [nv[t].length, TLABEL[t]]), [tx.length, "Transactions"],
     [hi.length, "High-priority leads", "hi"], [`${assigned}/${ALL.length}`, "Live items with a PIC"],
     [active, "In progress (contacting to negotiating)"], [won, "Won", "ok"],
   ].map(([v,l,c]) => `<div class="kpi ${c || ""}"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
@@ -716,7 +827,7 @@ function renderPipeline(){
     .filter(t => (!sel.pic.size || (pics(t.pic).length ? pics(t.pic) : ["__none"]).some(p => sel.pic.has(p))) && (!sel.status.size || sel.status.has(t.status || "__none")))
     .sort((a,b) => (a.pic || "~").localeCompare(b.pic || "~") || String(b.updatedAt).localeCompare(String(a.updatedAt)));
   $("#plN").textContent = `(${rows.length})`;
-  const kind = k => k === "event" ? "Event" : k === "transaction" ? "Transaction" : "Office move-in";
+  const kind = kindName;
   $("#tPl tbody").innerHTML = rows.map(t => `<tr>
       <td data-label="PIC" class="name">${esc(t.pic || "—")}</td><td data-label="Status">${esc(t.status || "—")}</td>
       <td data-label="Priority">${t.priority ? esc(LNAME[t.priority] || t.priority) : (BYID[t.id] ? `<span class="muted">${LNAME[BYID[t.id].level]} (system)</span>` : "—")}</td>
@@ -727,12 +838,46 @@ function renderPipeline(){
       <td data-label="In current feed" class="sm">${BYID[t.id] ? "Yes" : `<span class="muted">Aged out</span>`}</td></tr>`).join("")
     || `<tr><td colspan="8" class="muted">${db ? "Nothing assigned yet. Set a priority or PIC on any item to start the pipeline." : "Enter the team passcode above to see the pipeline."}</td></tr>`;
   const fname = f => f === "pic" ? "PIC" : f === "priority" ? "priority" : "status";
-  $("#log").innerHTML = log.map(l => l.field === "comment"
+  $("#log").innerHTML = log.map(l => ["plan","party","comment edited","comment deleted"].includes(l.field)
+    ? `<li><time>${esc(fmtTs(l.at))}</time><span><b>${esc(who(l.by))}</b> ${({plan: l.to ? "edited the action plan" : "reset the action plan", party: l.to ? `set the buyer/tenant to "${esc(l.to)}"` : "removed the buyer/tenant name", "comment edited": "edited a comment", "comment deleted": "deleted a comment"})[l.field]} on <span class="muted">${esc(l.title)}</span></span></li>`
+    : l.field === "comment"
     ? `<li><time>${esc(fmtTs(l.at))}</time><span><b>${esc(who(l.by))}</b> commented "${esc(l.to)}" on <span class="muted">${esc(l.title)}</span></span></li>`
     : `<li><time>${esc(fmtTs(l.at))}</time><span><b>${esc(who(l.by))}</b> set ${fname(l.field)} to <b>${esc(LNAME[l.to] || l.to || "none")}</b>${l.from ? ` (was ${esc(LNAME[l.from] || l.from)})` : ""} on <span class="muted">${esc(l.title)}</span></span></li>`).join("")
     || `<li class="muted">No changes recorded yet.</li>`;
 }
 function renderAll(){ renderTables(); renderPipeline(); }
+async function srcAction(body, okMsg){
+  if (!me){ dbNotice("Choose your name next to the passcode box first."); return false; }
+  try {
+    const res = await api(Object.assign({ by: me }, body));
+    if (res.ok){ apply(res); toast(okMsg, true); return true; }
+    if (res.error === "bad_action") dbNotice("Sources can't be saved yet: the team sheet's Apps Script needs the latest update (see setup notes).");
+    else if (res.error === "bad_url") dbNotice("That doesn't look like a web address. Paste a full link starting with https://");
+    else dbNotice("The source was not saved (" + res.error + ").");
+  } catch(e){ dbNotice("The source was not saved. Check your connection and try again."); }
+  return false;
+}
+function renderSources(){
+  const box = $("#srcList"); if (!box) return;
+  const form = $("#srcForm"); if (form) form.hidden = !(db && canWrite);
+  if (!db){ box.innerHTML = `<p class="muted sm">Enter the team passcode above to see and add sources.</p>`; return; }
+  const scans = Object.fromEntries((DATA.user_sources || []).map(h => [h.sid, h]));
+  box.innerHTML = userSources.length ? `<div class="tw"><table class="rt"><thead><tr><th class="ns">Source</th><th class="ns">Added by</th><th class="ns">Last scan</th><th class="ns">Added to the dashboard</th><th class="ns"></th></tr></thead><tbody>${userSources.map(u => {
+      const h = scans[u.id], added = h && h.added ? Object.entries(h.added).map(([k, v]) => `${v} × ${esc(k)}`).join(", ") : "";
+      return `<tr><td class="main"><a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.domain || u.url)}</a>${u.note ? `<div class="sm muted">${esc(u.note)}</div>` : ""}<div class="sm muted" style="overflow-wrap:anywhere">${esc(u.url)}</div></td>
+        <td data-label="Added by" class="sm">${esc(who(u.addedBy))}<br><span class="muted">${esc(fmtTs(u.addedAt))}</span></td>
+        <td data-label="Last scan" class="sm">${h ? (h.ok ? `<span class="ver ok">Scanned ${esc(fmtTs(DATA.generated))}</span><div class="muted">${h.count} headlines / events read</div>` : `<span class="ver warn">Could not be read</span><div class="muted">${esc(h.error)}</div>`) : `<span class="muted">Waiting for the next refresh</span>`}</td>
+        <td data-label="Added to the dashboard" class="sm">${h ? (added || `<span class="muted">Nothing relevant found yet</span>`) : "—"}</td>
+        <td class="sm">${canWrite ? `<button type="button" class="copy" data-srcdel="${esc(u.id)}">Remove</button>` : ""}</td></tr>`; }).join("")}</tbody></table></div>`
+    : `<p class="muted sm">No sources added yet.</p>`;
+}
+document.addEventListener("submit", async e => {
+  if (e.target.id !== "srcForm") return;
+  e.preventDefault();
+  const url = $("#srcUrl").value.trim(), note = $("#srcNote").value.trim();
+  if (!/^https?:\/\/\S{4,}$/.test(url)){ dbNotice("Paste a full web address starting with https://"); return; }
+  if (await srcAction({ action:"source_add", url, note }, "Source added. It will be scanned at the next refresh.")){ $("#srcUrl").value = ""; $("#srcNote").value = ""; }
+});
 
 document.addEventListener("change", e => {
   if (e.target.matches && e.target.matches(".picchk")){
@@ -745,7 +890,7 @@ document.addEventListener("change", e => {
   if (s.dataset.f === "pic") assignPic(s.dataset.id, v);
   else setField(s.dataset.id, s.dataset.f, v);
 });
-document.addEventListener("click", e => {
+document.addEventListener("click", async e => {
   const pp = e.target.closest ? e.target.closest("[data-picpop]") : null;
   if (pp){ const id = pp.dataset.picpop; if (openPicPop === id){ openPicPop = null; delete picDraft[id]; } else { openPicPop = id; picDraft[id] = new Set(pics(trk(id).pic)); } renderTables(); return; }
   const pc = e.target.closest ? e.target.closest("[data-picclear]") : null;
@@ -757,6 +902,33 @@ document.addEventListener("click", e => {
     if (value !== (trk(id).pic || "")) assignPic(id, value);
     return;
   }
+  const q = sel => e.target.closest ? e.target.closest(sel) : null;
+  let b;
+  if ((b = q("[data-planedit]"))){ const id = b.dataset.planedit; editPlans.add(id); renderTables(); const ta = document.getElementById("pe-" + id); if (ta) ta.focus(); return; }
+  if ((b = q("[data-plancancel]"))){ const id = b.dataset.plancancel; editPlans.delete(id); delete planDrafts[id]; renderTables(); return; }
+  if ((b = q("[data-plansave]"))){ const id = b.dataset.plansave, el = document.getElementById("pe-" + id);
+    const text = (el ? el.value : (planDrafts[id] || "")).split("\n").map(x => x.trim()).filter(Boolean).join("\n");
+    editPlans.delete(id); delete planDrafts[id]; if (el) el.blur(); pendingRes = null;
+    const suggested = (BYID[id] ? BYID[id].actions : []).join("\n");
+    setField(id, "plan", text === suggested ? "" : text); return; }
+  if ((b = q("[data-planreset]"))){ const id = b.dataset.planreset;
+    const ok = await ask("Reset the action plan?", "<p>This replaces the edited plan with the suggested one. The change is recorded in the history.</p>", [{label:"Cancel", value:"no"}, {label:"Reset plan", value:"yes", primary:true}]);
+    if (ok === "yes"){ editPlans.delete(id); delete planDrafts[id]; setField(id, "plan", ""); } return; }
+  if ((b = q("[data-partyedit]"))){ const id = b.dataset.partyedit; editParty.add(id); renderTables(); const i = document.getElementById("pt-" + id); if (i) i.focus(); return; }
+  if ((b = q("[data-partycancel]"))){ const id = b.dataset.partycancel; editParty.delete(id); delete partyDrafts[id]; renderTables(); return; }
+  if ((b = q("[data-partysave]"))){ const id = b.dataset.partysave, el = document.getElementById("pt-" + id), v = (el ? el.value : "").trim();
+    editParty.delete(id); delete partyDrafts[id]; if (el) el.blur(); pendingRes = null;
+    const orig = BYID[id] ? BYID[id].party : ""; setField(id, "party", v === orig ? "" : v); return; }
+  if ((b = q("[data-partyclear]"))){ const id = b.dataset.partyclear; editParty.delete(id); delete partyDrafts[id]; setField(id, "party", ""); return; }
+  if ((b = q("[data-cmtedit]"))){ editCmt = b.dataset.cmtedit; renderTables(); const ta = document.getElementById("ce-" + editCmt); if (ta) ta.focus(); return; }
+  if ((b = q("[data-cmtcancel]"))){ if (editCmt) delete drafts["ce-" + editCmt]; editCmt = null; renderTables(); return; }
+  if ((b = q("[data-cmtupdate]"))){ const cid = b.dataset.cmtupdate, el = document.getElementById("ce-" + cid), v = (el ? el.value : "").trim(); if (v) cmtAction("comment_edit", cid, v); return; }
+  if ((b = q("[data-cmtdel]"))){ const cid = b.dataset.cmtdel;
+    const ok = await ask("Delete this comment?", "<p>The comment will be removed from the dashboard. The deletion is recorded in the change history.</p>", [{label:"Cancel", value:"no"}, {label:"Delete comment", value:"yes", primary:true}]);
+    if (ok === "yes") cmtAction("comment_delete", cid); return; }
+  if ((b = q("[data-srcdel]"))){ const sid = b.dataset.srcdel;
+    const ok = await ask("Remove this source?", "<p>The website will no longer be scanned. Items it already added stay until they age out.</p>", [{label:"Cancel", value:"no"}, {label:"Remove source", value:"yes", primary:true}]);
+    if (ok === "yes") srcAction({ action:"source_remove", sid }, "Source removed."); return; }
   const pb = e.target.closest ? e.target.closest("[data-plan]") : null;
   if (pb){ const id = pb.dataset.plan; openPlans.has(id) ? openPlans.delete(id) : openPlans.add(id); renderTables(); return; }
   const cb = e.target.closest ? e.target.closest("[data-cmt]") : null;
@@ -805,15 +977,17 @@ function trackCols(r){
 }
 const TRACK_HEAD = ["PIC","Status","Latest comment","Comment by / date","No. of comments"];
 function sheetRows(t){
+  if (TLABEL[t]) return [["Priority","Score","Reported","Organisation","Headline","Original headline (Chinese)","Category","Building","Area","Size / value","Sectors","Verification","Action plan",...TRACK_HEAD,"Source"],
+    ...current[t].map(n => [LNAME[eff(n)],n.score,n.date,n.company,n.headline,n.headline_zh || "",n.category,n.building,n.area,[n.size_txt,n.value_txt].filter(Boolean).join(" "),n.sectors.join("; "),n.verification,planSteps(n).map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(n),n.sources[0].url])];
   if (t === "ev") return [["Priority","Score","Start","End","Event","Organiser","Organiser phone","Organiser email","Venue","Area","Sectors","Access","Why go","Who to meet","Pitch","Action plan",...TRACK_HEAD,"Source"],
-    ...current.ev.map(e => [LNAME[eff(e)],e.score,e.start,e.end,e.name,e.organiser,e.contact_phone,e.contact_email,e.venue,e.area,e.sectors.join("; "),e.access,e.lead_types.join("; "),e.who,e.pitch,e.actions.map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(e),e.sources[0].url])];
+    ...current.ev.map(e => [LNAME[eff(e)],e.score,e.start,e.end,e.name,e.organiser,e.contact_phone,e.contact_email,e.venue,e.area,e.sectors.join("; "),e.access,e.lead_types.join("; "),e.who,e.pitch,planSteps(e).map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(e),e.sources[0].url])];
   if (t === "pr") return [["Priority","Score","Reported","Company","Headline","Original headline (Chinese)","Move","Building","Area","Grade","Size","Sectors","Landlord","Verification","Who to meet","Pitch","Action plan",...TRACK_HEAD,"Source"],
-    ...current.pr.map(p => [LNAME[eff(p)],p.score,p.date,p.company,p.headline,p.headline_zh || "",p.types.join("; "),p.building,p.area,p.grade,[p.size_txt,p.floors_txt].filter(Boolean).join(" "),p.sectors.join("; "),(p.landlords||[]).join("; "),p.verification,p.who,p.pitch,p.actions.map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(p),p.sources[0].url])];
+    ...current.pr.map(p => [LNAME[eff(p)],p.score,p.date,p.company,p.headline,p.headline_zh || "",p.types.join("; "),p.building,p.area,p.grade,[p.size_txt,p.floors_txt].filter(Boolean).join(" "),p.sectors.join("; "),(p.landlords||[]).join("; "),p.verification,p.who,p.pitch,planSteps(p).map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(p),p.sources[0].url])];
   return [["Region","Priority","Score","Date","Buyer / tenant","Buyer / tenant (Chinese)","Named by","Premises","Building (Chinese)","Deal","Price / rent","Area","@ per sq ft","District","Usage","Record type","Verification","Action plan",...TRACK_HEAD,"Source"],
-    ...current.tx.map(x => [x.group,LNAME[eff(x)],x.score,x.date,x.party || "Not named in public records",x.party_zh || "",x.party_source || "",x.premises,x.building_zh,x.deal,x.price_txt,x.area_txt,x.psf,x.district,x.usage,x.record_source,x.verification,x.actions.map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(x),x.sources[0].url])];
+    ...current.tx.map(x => [x.group,LNAME[eff(x)],x.score,x.date,partyOf(x) || "Not named in public records",x.party_zh || "",x.party_source || "",x.premises,x.building_zh,x.deal,x.price_txt,x.area_txt,x.psf,x.district,x.usage,x.record_source,x.verification,planSteps(x).map((a,i) => `${i+1}. ${a}`).join("\n"),...trackCols(x),x.sources[0].url])];
 }
 function pipelineRows(){
-  const kind = k => k === "event" ? "Event" : k === "transaction" ? "Transaction" : "Office move-in";
+  const kind = kindName;
   const rows = Object.entries(tracker).map(([id,t]) => Object.assign({id}, t)).filter(t => t.pic || t.status || t.priority || (comments[t.id] || []).length);
   return [["PIC","Status","Priority (team)","Item","Type","Item date","Latest comment","Comment by / date","Last update","Updated by","Link"],
     ...rows.map(t => { const c = (comments[t.id] || [])[0];
@@ -835,10 +1009,10 @@ document.querySelectorAll(".xls").forEach(b => b.onclick = async () => {
   b.disabled = true; b.textContent = "Preparing…";
   try {
     const X = await loadXLSX(), wb = X.utils.book_new();
-    const names = { ev:"Industry events", pr:"Office move-ins", tx:"Transactions" };
-    (t === "all" ? ["ev","pr","tx"] : [t]).forEach(k => addSheet(X, wb, names[k], sheetRows(k)));
+    const names = Object.assign({ ev:"Industry events", pr:"Office move-ins", tx:"Transactions" }, Object.fromEntries(TIDS.map(k => [k, TLABEL[k].replace(/[&\/\\?*\[\]:]/g, "and").slice(0, 31)])));
+    (t === "all" ? ["ev","pr",...TIDS,"tx"] : [t]).forEach(k => addSheet(X, wb, names[k], sheetRows(k)));
     if (t === "all" && db){ addSheet(X, wb, "Pipeline", pipelineRows()); addSheet(X, wb, "Comments", commentRows()); }
-    const name = t === "all" ? "all" : ({ev:"events",pr:"office-move-ins",tx:"transactions"})[t];
+    const name = t === "all" ? "all" : (({ev:"events",pr:"office-move-ins",tx:"transactions"})[t] || t);
     X.writeFile(wb, `hk-commercial-intelligence-${name}-${new Date().toISOString().slice(0,10)}.xlsx`);
   } catch(e){ dbNotice("The Excel file could not be created. Check your connection and try again."); }
   finally { b.disabled = false; b.textContent = label; }
@@ -847,6 +1021,7 @@ document.querySelectorAll(".xls").forEach(b => b.onclick = async () => {
 buildFilters();
 showTab(store.get("hkci.tab") || "ev");
 renderAll();
+renderSources();
 initDb();
 </script>
 </body>

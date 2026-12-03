@@ -18,7 +18,7 @@ import webbrowser
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 
-from intel import analyze, events, hkex, learn, property as prop, render, transactions, translate  # noqa: E402
+from intel import analyze, events, hkex, learn, property as prop, render, themes, transactions, translate, usersources  # noqa: E402
 from intel.taxonomy import AREA_NAMES, SECTOR_NAMES  # noqa: E402
 
 DATA = os.path.join(ROOT, "data")
@@ -63,15 +63,11 @@ def main():
     raw_tx, h3 = collect(transactions.SOURCES, "Transactions")
     raw_fx, h4 = collect([("HKEXnews filings (named buyers / tenants)", hkex.filings)], "Transactions")
     h3 = h3 + h4
+    print("Fetching topic news (AI infrastructure & property, logistics, luxury stores, security)…")
+    raw_th, h5 = collect(themes.sources(60), "Topic news")
+    h3 = h3 + h5
 
-    ev = analyze.build_events(raw_ev, today)
-    pr = analyze.build_property(raw_pr, today, args.days)
-    tx = analyze.build_transactions(raw_tx, raw_pr, today, filings=raw_fx)
-    analyze.add_features(ev + pr + tx)
-    translate.apply(ev, pr, tx)   # Chinese -> English, originals kept as *_zh
-
-    # learn from the team's priority changes (needs the Sheet passcode, e.g. a GitHub secret)
-    learning = {"overrides": 0, "features": [], "status": "not configured"}
+    # team sheet: learning data + sources added by users
     config = {}
     try:
         with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
@@ -79,11 +75,55 @@ def main():
     except (OSError, ValueError):
         pass
     passcode = os.environ.get("SHEET_PASSCODE", "")
+    sheet = None
     if passcode and config.get("sheets_url"):
         try:
-            rows = learn.fetch_overrides(config["sheets_url"], passcode)
+            sheet = learn.fetch_state(config["sheets_url"], passcode)
+        except Exception as e:
+            print(f"Team sheet unavailable: {e}")
+    user_srcs = [x for x in ((sheet or {}).get("sources") or []) if x.get("url", "").startswith("http")]
+    user_news, user_events, user_health, user_urls = [], [], [], {}
+    for src in user_srcs:
+        try:
+            n_items, n_events, err = usersources.scan(src)
+        except Exception as e:
+            n_items, n_events, err = [], [], repr(e)[:150]
+        user_news += n_items
+        user_events += n_events
+        user_urls[src["id"]] = {x["url"] for x in n_items} | {x["url"] for x in n_events}
+        user_health.append({"group": "User-added sources", "name": src["url"], "ok": not err, "count": len(n_items) + len(n_events),
+                            "error": err, "sid": src["id"], "addedBy": src.get("addedBy", ""), "addedAt": src.get("addedAt", "")})
+        print(f"  {'✓' if not err else '✗'} User source {src['url']}: {len(n_items)} headlines, {len(n_events)} events {err}")
+    raw_ev = raw_ev + user_events
+    raw_pr = raw_pr + user_news
+
+    ev = analyze.build_events(raw_ev, today)
+    pr = analyze.build_property(raw_pr, today, args.days)
+    tx = analyze.build_transactions(raw_tx, raw_pr, today, filings=raw_fx)
+    th = {tid: themes.build(tid, raw_th + raw_pr, today) for tid in themes.THEMES}
+    for recs in th.values():
+        for r in recs:
+            if r["company"]:
+                r["links"] = analyze._links(r["company"])
+    news = [r for recs in th.values() for r in recs]
+    analyze.add_features(ev + pr + tx + news)
+    for h in user_health:   # what each user-added source contributed
+        urls = user_urls.get(h["sid"], set())
+        tabs = {}
+        for r in ev + pr + tx + news:
+            if any(s.get("url") in urls for s in r.get("sources", [])):
+                label = {"event": "Industry events", "property": "Office move-ins", "transaction": "Transactions"}.get(r["kind"]) or r.get("theme_label", r["kind"])
+                tabs[label] = tabs.get(label, 0) + 1
+        h["added"] = tabs
+    translate.apply(ev, pr + news, tx)   # Chinese -> English, originals kept as *_zh
+
+    # learn from the team's priority changes (needs the Sheet passcode, e.g. a GitHub secret)
+    learning = {"overrides": 0, "features": [], "status": "not configured"}
+    if sheet:
+        try:
+            rows = learn.fetch_overrides(config["sheets_url"], passcode, sheet)
             stats = learn.fit(rows)
-            learn.apply(ev + pr + tx, stats)
+            learn.apply(ev + pr + tx + news, stats)
             learning = dict(learn.summary(stats, len(rows)), status="ok")
             print(f"Learning: {len(rows)} priority changes, {len(stats)} features with enough examples")
         except Exception as e:  # never block the refresh on learning
@@ -115,7 +155,7 @@ def main():
         history = {}
     first_run = not history
     stamp = now.isoformat(timespec="seconds")
-    for rec in ev + pr + tx:
+    for rec in ev + pr + tx + news:
         rec["first_seen"] = history.setdefault(rec["id"], stamp)
         rec["is_new"] = (not first_run) and rec["first_seen"] == stamp
     with open(hist_path, "w", encoding="utf-8") as f:
@@ -126,8 +166,11 @@ def main():
         "events": sorted(ev, key=lambda e: (e["start"], -e["score"])),
         "property": sorted(pr, key=lambda p: p["date"], reverse=True),
         "transactions": sorted(tx, key=lambda t: (t["group"], t["date"]), reverse=True),
+        "themes": {tid: sorted(recs, key=lambda r: r["date"], reverse=True) for tid, recs in th.items()},
+        "theme_labels": {tid: t["label"] for tid, t in themes.THEMES.items()},
+        "user_sources": user_health,
         "learning": learning,
-        "health": h1 + h2 + h3, "sectors": SECTOR_NAMES, "areas": AREA_NAMES,
+        "health": h1 + h2 + h3 + [{k: v for k, v in h.items() if k != "added"} for h in user_health], "sectors": SECTOR_NAMES, "areas": AREA_NAMES,
     }
     with open(os.path.join(DATA, "latest.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
@@ -138,9 +181,9 @@ def main():
     out = render.write(payload, os.path.join(ROOT, "dashboard.html"))
     if args.public:
         out = render.write(payload, os.path.join(ROOT, "docs", "index.html"), "public.html", config)
-    hi = sum(1 for r in ev + pr + tx if r["level"] == "HIGH")
+    hi = sum(1 for r in ev + pr + tx + news if r["level"] == "HIGH")
     bad = [h["name"] for h in h1 + h2 + h3 if not h["ok"]]
-    print(f"\nDone in {time.time() - t0:.0f}s: {len(ev)} events, {len(pr)} office move-ins, {len(tx)} transactions, {hi} HIGH.")
+    print(f"\nDone in {time.time() - t0:.0f}s: {len(ev)} events, {len(pr)} office move-ins, {len(tx)} transactions, " + ", ".join(f"{len(v)} {k}" for k, v in th.items()) + f", {hi} HIGH.")
     if bad:
         print("Sources unavailable this run: " + "; ".join(bad))
     print("Dashboard: " + out)

@@ -22,9 +22,12 @@ HK_PUB = re.compile(r"scmp|south china morning|standard|hket|經濟|明報|hk01|
                     r"文匯|大公|dotdot|點新聞|now 新聞|有線|am730|晴報|news\.gov\.hk|info\.gov\.hk|hong kong free press|"
                     r"地產站|hong kong business|thevalue|etnet|經濟通|橙新聞|巴士的報|香港商報|the witness|集誌社|商台|881903", re.I)
 HK_STRICT = re.compile(r"Hong Kong|香港|本港|九龍|新界|港島|Kowloon|New Territories|Lantau", re.I)
+ABROAD = re.compile(r"\bU\.?S\.?\b|\bAmerican\b|美國|美股|Florida|Tampa|Melbourne|Sydney|Shanghai|上海|Beijing|Shenzhen|"
+                    r"SoftBank|OpenAI|Nvidia|英偉達|法國|France|滬|- 國際", re.I)
 OPENS_ELSEWHERE = re.compile(r"\bopens? (?:in|at) ([A-Z][a-z]+(?: [A-Z][a-z]+)?)")
 NOISE = re.compile(r"stocks? |hang seng index|\bHSI\b|bull-bear|visual insights|estimates|forecast|survey|\bloan\b(?! .*data cent)|"
-                   r"urges|policy address|施政報告|立法會|議員|恒指|港股|牛熊|^(?:opinion|editorial)|社評|評論|\bshares? (?:rise|fall|jump|slump)|股價|\bstocks?\b|earnings|業績|"
+                   r"urges|policy address|施政報告|立法會|議員|恒指|港股|牛熊|指數|快訊|roundup|this week in|寰海明察|"
+                   r"工人|受傷|意外|死亡|injur|accident|季息|薪酬|人才|人物誌|火災|棚架|\bfire\b|^(?:opinion|editorial)|社評|評論|\bshares? (?:rise|fall|jump|slump)|股價|\bstocks?\b|earnings|業績|"
                    r"^(?:how|why|what|could|can|is|are|will)\b|\?\s*$|搬屋吉日|horoscope|星座", re.I)
 
 
@@ -103,6 +106,7 @@ THEMES = {
         "require": _rx(r"new|opens?|opening|launch|acquir|buys?|lease|leasing|develop|construct|complet|expan|tender|site|"
                        r"落成|開幕|啟用|購入|買入|租用|承租|發展|興建|擴充|招標|中標|重建|新"),
         "exclude": _rx(r"\bshares?\b|股價|業績|earnings|finance deal|financing|payment|debt|suicide|charcoal|自殺|燒炭|"
+                       r"(?<!全)單位|明星|藝人|入市|住宅|伙|\bflats?\b|低層戶|高層戶|呎價|"
                        r"singapore|shenzhen|mainland(?!.*hong kong)"),
         "sector": "Logistics & Supply Chain",
         "who": "Operations director and security / loss-prevention manager of the logistics operator; developer / landlord asset manager",
@@ -127,7 +131,9 @@ THEMES = {
         "require": _rx(r"open|launch|relocat|renovat|refurbish|reopen|new (?:store|boutique|flagship)|lease|move|expan|"
                        r"開幕|開業|進駐|遷|翻新|重開|開設|新店|租用|承租|擴充|首間|全新"),
         "exclude": _rx(r"\bclos(?:e|es|ing|ure)\b|結業|撤出|執笠|退租|\bshares?\b|股價|業績|online only|singapore|macau|澳門|深圳|上海|"
-                       r"federated hermes|supermarket|超市|asset manag|philippines|clark\b|manila|office\b(?! .*(?:store|boutique))"),
+                       r"federated hermes|supermarket|超市|asset manag|philippines|clark\b|manila|office\b(?! .*(?:store|boutique))|"
+                       r"hotel|resort|酒店|快訊|roundup|this week|shanghai|劇場|theatre|總部|headquarter|寫字樓|限量|limited edition|系列|collection"),
+        "store": _rx(r"store|boutique|flagship|\bshop|outlet|maison|店|舖|旗艦|專門店"),
         "brand": _rx(BRANDS),
         "sector": "Luxury & HNW Goods",
         "who": "Brand retail / store operations director, regional loss-prevention head, the mall's security & operations manager",
@@ -148,22 +154,26 @@ THEMES = {
         "queries_zh": ["工程合約 批出 香港", "閉路電視 OR 人臉識別 OR 天眼 香港", "劫案 OR 爆竊 OR 盜竊 金舖 OR 珠寶 OR 貨倉", "保安員 OR 保安業 香港 新規 OR 許可證",
                        "私隱專員 閉路電視 OR 資料", "關鍵基礎設施 條例"],
         "subcats": [
-            ("Construction contract award", _rx(r"contract (?:award|win|won)|awarded .{0,40}contract|main contractor|wins? .{0,30}contract|"
-                                                r"批出.{0,10}合約|工程合約|奪.{0,6}合約|中標.{0,10}工程|承建"), 3),
+            ("Construction contract award", _rx(r"contract (?:award|win|won)|awarded .{0,40}contract|wins? .{0,30}contract|secures? .{0,30}contract|"
+                                                r"批出.{0,15}(?:合約|工程)|獲批.{0,10}合約|奪.{0,6}合約|中標.{0,10}工程|工程.{0,6}中標"), 3),
             ("CCTV / AI / facial recognition", _rx(r"\bcctv\b|surveillance|facial recognition|video analytics|camera|smart lamppost|"
                                                    r"閉路電視|人臉識別|面部識別|天眼|監控鏡頭|智慧燈柱"), 2),
             ("Security incident", _rx(r"robbery|robbed|burglar|break-in|theft|stolen|intrud|heist|ram-raid|cargo theft|outage|"
                                       r"劫案|打劫|搶劫|爆竊|盜竊|偷竊|失竊|入屋|闖入|遇襲|行劫"), 2),
-            ("Legislation / licensing / privacy", _rx(r"legislat|ordinance|\blaw\b|licen[cs]|regulat|privacy|personal data|pcpd|sgsia|"
-                                                      r"security and guarding|critical infrastructure|guideline|"
-                                                      r"條例|立法|法例|許可證|規管|私隱|個人資料|保安及護衛|關鍵基礎設施|指引"), 3),
+            ("Legislation / licensing / privacy", _rx(r"(?=.*(?:security (?:guard|industry|company|personnel)|guarding|\bcctv\b|surveillance|"
+                                                      r"facial recognition|privacy|personal data|pcpd|sgsia|critical infrastructure|"
+                                                      r"保安|護衛|閉路電視|人臉識別|私隱|個人資料|關鍵基礎設施))"
+                                                      r"(?=.*(?:legislat|ordinance|\blaw\b|licen[cs]|regulat|guideline|code of practice|amend|"
+                                                      r"條例|立法|法例|許可證|規管|指引|修訂|守則))"), 3),
         ],
         "require": None,
         "exclude": _rx(r"national security|國安|nsl|article 23|二十三條|cyber ?attack(?! .*cctv)|\bshares?\b|股價|"
                        r"\bSFC\b|證監會|type \d+ licen|virtual asset|stablecoin|crypto|虛擬資產|穩定幣|san tin technopole|"
                        r"singapore|mainland|taiwan|台灣|澳門|macau|\bus\b|u\.s\.|\buk\b|europe"),
-        "commercial_target": _rx(r"shop|store|jewel|watch|gold|bank|money|office|mall|warehouse|cargo|site|data cent|factory|"
-                                 r"company|restaurant|hotel|casino|金舖|珠寶|鐘錶|店|商場|銀行|找換|寫字樓|貨倉|貨物|工地|地盤|廠|公司|酒店|數據中心"),
+        "commercial_target": _rx(r"\bshop|\bstore|jewel+ery (?:shop|store)|watch (?:shop|store)|\bbank\b|money changer|office|mall|warehouse|"
+                                 r"cargo|construction site|data cent|factory|restaurant|hotel|金舖|珠寶店|珠寶行|錶行|名店|商舖|店舖|商場|銀行|"
+                                 r"找換店|寫字樓|貨倉|貨物|工地|地盤|工廠|酒店|數據中心|周生生|周大福|六福|謝瑞麟"),
+        "residential": _rx(r"\bflat\b|\bhome\b|house|residence|villa|家中|住宅|獨立屋|村屋|單位|屋苑|花園|邨"),
         "high_value": _rx(r"jewel|watch|gold|bank|data cent|cargo|warehouse|luxury|金舖|珠寶|鐘錶|錶行|銀行|數據中心|貨倉|名店"),
         "sector": "Security & Safety",
         "who": "Account managers, security consultants and the clients most exposed to the topic",
@@ -240,6 +250,10 @@ def build(theme_id, raw_items, today, days=60):
             continue
         if NON_HK.search(title) and not HK_STRICT.search(title) and not area_for(title):
             continue
+        if r["lang"] == "en" and not (HK_STRICT.search(title) or area_for(title) or r.get("official")):
+            continue   # English headlines must say they are about Hong Kong
+        if ABROAD.search(title) and not re.search(r"(?:in|to|at) (?:Hong Kong|HK)|在港|香港(?:設|開|建|擴)", title):
+            continue
         m_else = OPENS_ELSEWHERE.search(title)
         if m_else and not (HK_STRICT.search(m_else.group(1)) or area_for(m_else.group(1))):
             continue
@@ -248,19 +262,21 @@ def build(theme_id, raw_items, today, days=60):
         hits = [(name, pts) for name, rx, pts in t["subcats"] if rx.search(title)]
         if not hits:
             continue
-        if theme_id == "luxury" and not (t["brand"].search(title) or re.search(r"luxury|奢侈|名牌|名店", title, re.I)):
+        if theme_id == "luxury" and not ((t["brand"].search(title) or re.search(r"luxury|奢侈|名牌|名店", title, re.I)) and t["store"].search(title)):
             continue
         sub, base = max(hits, key=lambda h: h[1])
-        if theme_id == "security" and sub == "Security incident" and not t["commercial_target"].search(title):
+        if theme_id == "security" and sub == "Security incident" and (not t["commercial_target"].search(title) or t["residential"].search(title)):
             continue   # thefts from homes etc.: not a lead for commercial security
         known = [c for c, _, landlord in companies_in(title) if not landlord]
         company = known[0] if known else _company(title, r["lang"], [])
-        if company and (company[-1] in ".,:;!?" or company[0].islower() or len(company) > 40):
+        if company and (company[-1] in ".,:;!?" or company[0].islower() or len(company) > 40 or
+                        re.search(r"品牌|奢侈|集團$|公司$|^(?:On|The|A)$", company)):
             company = ""
         building, b_area = building_for(title)
         value, value_txt = _value(title)
         size, size_txt = _size(title)
-        items.append({"title": title, "url": r["url"], "date": r["date"], "publisher": r["publisher"] or r.get("feed", ""),
+        ents = {c for c, _, _ in companies_in(title)} | ({company} if company else set())
+        items.append({"ents": ents, "title": title, "url": r["url"], "date": r["date"], "publisher": r["publisher"] or r.get("feed", ""),
                       "lang": r["lang"], "sub": sub, "base": base, "company": company, "building": building or "",
                       "area": b_area or area_for(title) or AREA_UNSTATED, "value": value, "value_txt": value_txt,
                       "size": size, "size_txt": size_txt, "user_source": r.get("user_source", "")})
@@ -273,8 +289,11 @@ def build(theme_id, raw_items, today, days=60):
             if abs((h["date"] - it["date"]).days) > 14 or h["sub"] != it["sub"]:
                 continue
             same_co = it["company"] and it["company"].lower() == h["company"].lower()
+            same_ent = bool(it["ents"] & h["ents"]) and (it["area"] == h["area"] or AREA_UNSTATED in (it["area"], h["area"]))
+            same_value = it["value"] and h["value"] and abs(it["value"] - h["value"]) <= 0.05 * max(it["value"], h["value"])
+            same_place = it["area"] == h["area"] != AREA_UNSTATED and (it["size"] and it["size"] == h["size"])
             similar = difflib.SequenceMatcher(None, h["title"].lower(), it["title"].lower()).ratio() > 0.55
-            if same_co or similar:
+            if same_co or same_ent or same_value or same_place or similar:
                 g.append(it)
                 break
         else:

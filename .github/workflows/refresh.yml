@@ -5,6 +5,7 @@ on:
     - cron: "30 22,1,4,7,10 * * *"   # 06:30, 09:30, 12:30, 15:30 and 18:30 Hong Kong time
   workflow_dispatch:         # "Run workflow" button for a manual refresh
   push:
+    branches: [main]
     paths: ["config.json", "templates/**", "intel/**", "run.py"]
 
 permissions:

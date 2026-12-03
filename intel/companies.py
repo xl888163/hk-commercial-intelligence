@@ -94,7 +94,7 @@ COMPANIES = [
     ("Henderson Land", "Facility Management & Real Estate", ["Henderson Land", "恒基", "恒地"], True),
     ("New World Development", "Facility Management & Real Estate", ["New World Development", "NWD", "新世界"], True),
     ("Sino Land", "Facility Management & Real Estate", ["Sino Land", "信和"], True),
-    ("Kerry Properties", "Facility Management & Real Estate", ["Kerry Properties", "嘉里建設"], True),
+    ("Kerry Properties", "Facility Management & Real Estate", ["Kerry Properties", "嘉里建設", "嘉里"], True),
     ("Hang Lung", "Facility Management & Real Estate", ["Hang Lung", "恒隆"], True),
     ("Link REIT", "Facility Management & Real Estate", ["Link REIT", "領展"], True),
     ("Great Eagle", "Facility Management & Real Estate", ["Great Eagle", "鷹君"], True),

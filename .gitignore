@@ -2,3 +2,4 @@ __pycache__/
 data/snapshots/
 /dashboard.html
 .DS_Store
+data/raw_themes.json

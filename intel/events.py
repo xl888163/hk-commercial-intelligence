@@ -123,6 +123,34 @@ def asiaworld_expo():
 
 
 def investhk():
+    """InvestHK (HKSAR Government) business events; falls back to the events page."""
+    try:
+        return _investhk_api()
+    except Exception:
+        return _investhk_page()
+
+
+def _investhk_page():
+    url = "https://www.investhk.gov.hk/en/events/"
+    h = fetch(url)
+    out = []
+    for m in re.finditer(r'(\d{2})\.(\d{2})\.(\d{4})(?:\s*-\s*(\d{2})\.(\d{2})\.(\d{4}))?(.{0,600}?)href="(/en/events/[a-z0-9\-]+/)"', h, re.S):
+        d1, m1, y1, d2, m2, y2, mid, href = m.groups()
+        block = h[m.start():m.start() + 1500]
+        lines = [clean(x) for x in re.split(r"<[^>]+>", block)]
+        lines = [x for x in lines if len(x) > 6 and not re.search(r"GMT|\d\s*(?:am|pm)|^\d{2}\.\d{2}\.\d{4}|^Events?$", x, re.I)]
+        name = lines[0] if lines else href.strip("/").split("/")[-1].replace("-", " ").title()
+        start = dt.date(int(y1), int(m1), int(d1))
+        end = dt.date(int(y2), int(m2), int(d2)) if d2 else start
+        out.append({"name": name, "start": start, "end": end, "venue": "", "organiser": "", "access": "Not stated in listing",
+                    "audience": "Business / investors (InvestHK listing)", "category": "Business event",
+                    "url": "https://www.investhk.gov.hk" + href, "source": "InvestHK events (HKSAR Gov)", "source_url": url, "official": True})
+    if not out:
+        raise RuntimeError("InvestHK events page could not be read")
+    return out
+
+
+def _investhk_api():
     """InvestHK (HKSAR Government) business events API."""
     api = "https://www2.investhk.gov.hk/api/en/events"
     hdr = {"Origin": "https://www.investhk.gov.hk", "Referer": "https://www.investhk.gov.hk/en/events/"}

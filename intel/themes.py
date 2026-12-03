@@ -21,7 +21,10 @@ from .taxonomy import AREA_UNSTATED, HK, NON_HK, area_for, building_for, sectors
 HK_PUB = re.compile(r"scmp|south china morning|standard|hket|經濟|明報|hk01|香港01|on\.cc|東網|星島|信報|hkej|rthk|tvb|頭條|"
                     r"文匯|大公|dotdot|點新聞|now 新聞|有線|am730|晴報|news\.gov\.hk|info\.gov\.hk|hong kong free press|"
                     r"地產站|hong kong business|thevalue|etnet|經濟通|橙新聞|巴士的報|香港商報|the witness|集誌社|商台|881903", re.I)
-NOISE = re.compile(r"^(?:opinion|editorial)|社評|評論|\bshares? (?:rise|fall|jump|slump)|股價|\bstocks?\b|earnings|業績|"
+HK_STRICT = re.compile(r"Hong Kong|香港|本港|九龍|新界|港島|Kowloon|New Territories|Lantau", re.I)
+OPENS_ELSEWHERE = re.compile(r"\bopens? (?:in|at) ([A-Z][a-z]+(?: [A-Z][a-z]+)?)")
+NOISE = re.compile(r"stocks? |hang seng index|\bHSI\b|bull-bear|visual insights|estimates|forecast|survey|\bloan\b(?! .*data cent)|"
+                   r"urges|policy address|施政報告|立法會|議員|恒指|港股|牛熊|^(?:opinion|editorial)|社評|評論|\bshares? (?:rise|fall|jump|slump)|股價|\bstocks?\b|earnings|業績|"
                    r"^(?:how|why|what|could|can|is|are|will)\b|\?\s*$|搬屋吉日|horoscope|星座", re.I)
 
 
@@ -33,7 +36,7 @@ def _rx(s):
     return re.compile(s, re.I)
 
 
-BRANDS = (r"louis vuitton|\blv\b|chanel|herm[eè]s|\bdior\b|gucci|prada|cartier|tiffany|bulgari|bvlgari|van cleef|rolex|patek|"
+BRANDS = (r"louis vuitton|\blv\b|(?<!federated )chanel|herm[eè]s|\bdior\b|gucci|prada|cartier|tiffany|bulgari|bvlgari|van cleef|rolex|patek|"
           r"\bomega\b|burberry|fendi|celine|loewe|balenciaga|saint laurent|\bysl\b|bottega|valentino|givenchy|moncler|graff|"
           r"chopard|piaget|audemars|richard mille|harry winston|de beers|montblanc|zegna|brunello|loro piana|miu miu|"
           r"chow tai fook|chow sang sang|luk fook|emperor watch|vacheron|jaeger|iwc|breitling|tag heuer|hublot|longines|"
@@ -52,14 +55,18 @@ THEMES = {
         "subcats": [
             ("Data centre / AI infrastructure", _rx(r"data[- ]?cent(?:er|re)|colocation|hyperscal|AI (?:computing|supercomput|cloud)|"
                                                    r"computing (?:centre|center|hub)|cloud region|server farm|數據中心|資料中心|算力|超算|智算"), 5),
-            ("Major development / new building", _rx(r"land sale|\bsite\b|tender|\bplots?\b|redevelop|development|topping[- ]out|completion|"
-                                                    r"new (?:tower|building)|地皮|用地|賣地|中標|批出|重建|發展項目|落成|平頂|動工|商業項目|新地標"), 3),
-            ("Major infrastructure", _rx(r"northern metropolis|airport|three-runway|\bMTR\b|railway|rail link|stadium|sports park|"
+            ("Major development / new building", _rx(r"land sale|land tender|\bsites? (?:sold|awarded|tender)|tender (?:award|result)|wins? .{0,30}site|"
+                                                    r"redevelopment|topping[- ]out|groundbreaking|(?:construction|works) (?:start|begin|commence)|"
+                                                    r"complet(?:ed|ion) of .{0,40}(?:tower|building|project)|地皮|賣地|中標|批出|重建|落成|平頂|動工|奪地|投地"), 3),
+            ("Major infrastructure", _rx(r"(?:northern metropolis|airport|three-runway|\bMTR\b|railway|rail link|stadium|sports park|"
                                          r"\bport\b|bridge|tunnel|san tin|hung shui kiu|lok ma chau|kai tak|北部都會區|新田|洪水橋|"
-                                         r"機場|三跑|港鐵|鐵路|體育園|大橋|隧道|啟德"), 3),
+                                         r"機場|三跑|港鐵|鐵路|體育園|大橋|隧道|啟德).{0,80}(?:contract|tender|award|construction|works|"
+                                         r"commenc|groundbreak|complet|open(?:s|ing)|launch|expression of interest|招標|批出|合約|動工|施工|竣工|落成|啟用|開通|意向書)|"
+                                         r"(?:contract|tender|award|construction|works|招標|批出|合約|動工|施工).{0,80}(?:northern metropolis|airport|"
+                                         r"three-runway|\bMTR\b|railway|stadium|san tin|hung shui kiu|北部都會區|新田|洪水橋|機場|港鐵|鐵路)"), 3),
         ],
         "exclude": _rx(r"\bflats?\b|home ?buyers?|mortgage|樓盤|新盤|按揭|示範單位|呎價.{0,6}住宅|二手|租金指數|"
-                       r"singapore|malaysia|johor|japan|korea|australia|outage(?! .*hong kong)"),
+                       r"singapore|malaysia|johor|japan|korea|australia|shanghai|beijing|shenzhen|guangzhou|mainland cloud|outage(?! .*hong kong)"),
         "sector": "Infrastructure & Construction",
         "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
         "plans": {
@@ -88,12 +95,15 @@ THEMES = {
                        '"Hong Kong" industrial building development OR redevelopment'],
         "queries_zh": ["物流中心 香港 新", "倉庫 OR 貨倉 香港 租用 OR 購入 OR 落成", "冷庫 OR 冷鏈 香港", "物流園 OR 物流樞紐 香港", "工廈 重建 OR 發展 香港"],
         "subcats": [
-            ("Logistics / industrial development", _rx(r"warehous|logistic|cold (?:storage|chain)|fulfil+ment|distribution cent|cargo|"
-                                                       r"industrial building|godown|物流|倉庫|貨倉|冷庫|冷鏈|工廈|貨運|配送中心|物流園"), 4),
+            ("Logistics / industrial development", _rx(r"warehouses?\b(?!-)|logistics (?:centre|center|hub|park|facility|campus|building)|"
+                                                       r"cold (?:storage|store)|fulfil+ment (?:centre|center)|distribution (?:centre|center)|"
+                                                       r"cargo (?:terminal|centre|center|facility)|industrial building|godown|"
+                                                       r"物流中心|物流園|物流樞紐|倉庫|貨倉|冷庫|工廈|配送中心|貨運站|貨運中心"), 4),
         ],
         "require": _rx(r"new|opens?|opening|launch|acquir|buys?|lease|leasing|develop|construct|complet|expan|tender|site|"
                        r"落成|開幕|啟用|購入|買入|租用|承租|發展|興建|擴充|招標|中標|重建|新"),
-        "exclude": _rx(r"\bshares?\b|股價|業績|earnings|singapore|shenzhen|mainland(?!.*hong kong)"),
+        "exclude": _rx(r"\bshares?\b|股價|業績|earnings|finance deal|financing|payment|debt|suicide|charcoal|自殺|燒炭|"
+                       r"singapore|shenzhen|mainland(?!.*hong kong)"),
         "sector": "Logistics & Supply Chain",
         "who": "Operations director and security / loss-prevention manager of the logistics operator; developer / landlord asset manager",
         "plans": {
@@ -116,7 +126,8 @@ THEMES = {
         ],
         "require": _rx(r"open|launch|relocat|renovat|refurbish|reopen|new (?:store|boutique|flagship)|lease|move|expan|"
                        r"開幕|開業|進駐|遷|翻新|重開|開設|新店|租用|承租|擴充|首間|全新"),
-        "exclude": _rx(r"\bclos(?:e|es|ing|ure)\b|結業|撤出|執笠|退租|\bshares?\b|股價|業績|online only|singapore|macau|澳門|深圳|上海"),
+        "exclude": _rx(r"\bclos(?:e|es|ing|ure)\b|結業|撤出|執笠|退租|\bshares?\b|股價|業績|online only|singapore|macau|澳門|深圳|上海|"
+                       r"federated hermes|supermarket|超市|asset manag|philippines|clark\b|manila|office\b(?! .*(?:store|boutique))"),
         "brand": _rx(BRANDS),
         "sector": "Luxury & HNW Goods",
         "who": "Brand retail / store operations director, regional loss-prevention head, the mall's security & operations manager",
@@ -149,7 +160,10 @@ THEMES = {
         ],
         "require": None,
         "exclude": _rx(r"national security|國安|nsl|article 23|二十三條|cyber ?attack(?! .*cctv)|\bshares?\b|股價|"
-                       r"singapore|mainland|taiwan|台灣|澳門|macau|us |u\.s\.|uk |europe"),
+                       r"\bSFC\b|證監會|type \d+ licen|virtual asset|stablecoin|crypto|虛擬資產|穩定幣|san tin technopole|"
+                       r"singapore|mainland|taiwan|台灣|澳門|macau|\bus\b|u\.s\.|\buk\b|europe"),
+        "commercial_target": _rx(r"shop|store|jewel|watch|gold|bank|money|office|mall|warehouse|cargo|site|data cent|factory|"
+                                 r"company|restaurant|hotel|casino|金舖|珠寶|鐘錶|店|商場|銀行|找換|寫字樓|貨倉|貨物|工地|地盤|廠|公司|酒店|數據中心"),
         "high_value": _rx(r"jewel|watch|gold|bank|data cent|cargo|warehouse|luxury|金舖|珠寶|鐘錶|錶行|銀行|數據中心|貨倉|名店"),
         "sector": "Security & Safety",
         "who": "Account managers, security consultants and the clients most exposed to the topic",
@@ -222,7 +236,12 @@ def build(theme_id, raw_items, today, days=60):
             continue
         if NON_HK.search(title) and not HK.search(title) and not area_for(title):
             continue
-        if not (HK.search(title) or area_for(title) or HK_PUB.search(f"{r['publisher']} {r.get('publisher_url', '')}") or r.get("official")):
+        if not (HK_STRICT.search(title) or area_for(title) or HK_PUB.search(f"{r['publisher']} {r.get('publisher_url', '')}") or r.get("official")):
+            continue
+        if NON_HK.search(title) and not HK_STRICT.search(title) and not area_for(title):
+            continue
+        m_else = OPENS_ELSEWHERE.search(title)
+        if m_else and not (HK_STRICT.search(m_else.group(1)) or area_for(m_else.group(1))):
             continue
         if t.get("require") is not None and not t["require"].search(title):
             continue
@@ -232,8 +251,12 @@ def build(theme_id, raw_items, today, days=60):
         if theme_id == "luxury" and not (t["brand"].search(title) or re.search(r"luxury|奢侈|名牌|名店", title, re.I)):
             continue
         sub, base = max(hits, key=lambda h: h[1])
+        if theme_id == "security" and sub == "Security incident" and not t["commercial_target"].search(title):
+            continue   # thefts from homes etc.: not a lead for commercial security
         known = [c for c, _, landlord in companies_in(title) if not landlord]
         company = known[0] if known else _company(title, r["lang"], [])
+        if company and (company[-1] in ".,:;!?" or company[0].islower() or len(company) > 40):
+            company = ""
         building, b_area = building_for(title)
         value, value_txt = _value(title)
         size, size_txt = _size(title)
@@ -285,6 +308,8 @@ def build(theme_id, raw_items, today, days=60):
             add(2, "High-value target (jewellery, bank, warehouse, data centre…)")
         if len(pubs) >= 2: add(1, f"Reported by {len(pubs)} outlets")
         level = "HIGH" if score >= t["high"] else "MEDIUM" if score >= t["med"] else "LOW"
+        if level == "LOW":
+            continue   # keep these tabs to items worth acting on
         secs = [t["sector"]] + [s for s in sectors_for(joined) if s not in ("Other", t["sector"])][:2]
         out.append({
             "id": _id(theme_id, re.sub(r"\W", "", p["title"].lower())[:80], p["date"]), "kind": theme_id,

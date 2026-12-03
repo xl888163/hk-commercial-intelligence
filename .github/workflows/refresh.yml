@@ -30,6 +30,12 @@ jobs:
           SHEET_PASSCODE: ${{ secrets.SHEET_PASSCODE }}   # lets the refresh learn from priority changes
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: Claude translation (else free MyMemory)
         run: python run.py --no-open --public --no-snapshot
+      - name: Keep raw headlines for tuning (7 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-themes
+          path: data/raw_themes.json
+          retention-days: 7
       - name: Save the refreshed site
         run: |
           git config user.name "dashboard-bot"

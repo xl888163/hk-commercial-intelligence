@@ -100,6 +100,8 @@ def main():
     ev = analyze.build_events(raw_ev, today)
     pr = analyze.build_property(raw_pr, today, args.days)
     tx = analyze.build_transactions(raw_tx, raw_pr, today, filings=raw_fx)
+    with open(os.path.join(DATA, "raw_themes.json"), "w", encoding="utf-8") as f:   # for offline tuning (not committed)
+        json.dump([dict(x, date=x["date"].isoformat() if x.get("date") else None) for x in raw_th + raw_pr], f, ensure_ascii=False)
     th = {tid: themes.build(tid, raw_th + raw_pr, today) for tid in themes.THEMES}
     for recs in th.values():
         for r in recs:

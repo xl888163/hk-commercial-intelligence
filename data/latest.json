@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:59:13+08:00",
+ "generated": "2026-12-09T14:53:25+08:00",
  "property_days": 90,
  "events": [
   {
@@ -897,6 +897,95 @@
    "is_new": false
   },
   {
+   "id": "1181d36c878b",
+   "kind": "property",
+   "headline": "E.SUN Bank moves into West Kowloon IGC, occupying 75,000 square feet of floor space at a rental rate of approximately $45 per square foot.",
+   "date": "2026-11-24",
+   "first_reported": "2026-11-23",
+   "month": "2026-11",
+   "company": "E.SUN Commercial Bank",
+   "types": [
+    "Relocation",
+    "Lease / pre-lease",
+    "Expansion"
+   ],
+   "type": "Relocation",
+   "building": "IGC",
+   "landlords": [],
+   "area": "Tsim Sha Tsui / West Kowloon",
+   "grade": "Grade A building (named)",
+   "sectors": [
+    "Finance & Professional Services"
+   ],
+   "sector": "Finance & Professional Services",
+   "size": 75000,
+   "size_txt": "7.5萬呎",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "zh",
+   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
+   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "actions": [
+    "Find E.SUN Commercial Bank's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at IGC for the fit-out timeline and contractor.",
+    "Expansion: offer to extend and unify their CCTV and access control across the new floors.",
+    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=%E7%8E%89%E5%B1%B1%E9%8A%80%E8%A1%8C%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=%E7%8E%89%E5%B1%B1%E9%8A%80%E8%A1%8C%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo 財經",
+     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZi1uZWt0Zzh0ajQ1b0E4VVo4bnp5R1NRZlBrSEpLWmhqVURwZ1l5U1h0LVB6WjltY1llWVZMcTJ6SVFJUHA1aGg5VDNDMFR6WUFzb0ZCTlRmWFJGdlZLakExSzl0em5fOTBNX0NLSW1Id1JBemV3aXZMYnZTZ0p1Z0JIRXAxN09RN1dRai1FakNOd1dydUFEa1BsTUpLU21sNHdaQTZncEd4VVNZQUVDWEF5bzRBTE4ySW5yam12NTdpZ1ROQ0ZpYjNrVHBIVENfS3lMNmdmaG8wT3V6SlMxUnJMbWlKM3hPSlZDQ0JWOUhOdFRTdTJ0WFdFVlFjanhFMGZUb0lYQjdONGhpRzNkYW9DM1dXYzBDcmJocElEbUdteEdDaEttUmtTS215d0dnT25tZzhXNA?oc=5",
+     "title": "E.SUN Bank moves into West Kowloon IGC, occupying 75,000 square feet of floor space at a rental rate of approximately $45 per square foot.",
+     "date": "2026-11-23"
+    },
+    {
+     "name": "地產站",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeDNBX1pXSUQ4SFVJV0pBdWh0c3pON1JVbklXZ3ZEOEpldjhZSGhyRVo4M2VoMHpBVUVBMFREXzN4S0hZNlQ4OWhQSWFHblpKLTJpeHRTNEZmM3M5eGNnQnhBOVpsTVdLaGpLVnhyUkFLWkU3cmlQYkJGbUZHd05YYy1Pa0NmZ09HS0wxcEZZem1vLTUxZkRRY2V6Smxjc09fSmlWOXdVaE5SSlFadndBRXRGd3d2UmVBLV9xeEUtcUM1SGJLREQzWXJQYVJ3MHpQblJEYmRiZFBpUnZRS0NIX3pBaWRfZ3NtRzZYQ2Z3T0JwbTJ5WmZoOS00ZDdqeFRIbUR1V2xCTGNIekVXQ1Z0V0xQSW5MSnV4dzZ0alFUNnJkU2x6T3UzckZ3NGk?oc=5",
+     "title": "E.SUN Bank Leases 75,000 Square Feet on an Entire Floor of IGC in West Kowloon for Upgrade and Expansion | Hong Kong Economic Times",
+     "date": "2026-11-24"
+    }
+   ],
+   "verification": "Corroborated by 2 outlets",
+   "score": 12,
+   "level": "HIGH",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "Move-in: new premises need security systems (+2)",
+    "Expansion: extra floors to secure (+2)",
+    "Grade A building: IGC (+2)",
+    "Large space (75,000 sq ft) (+3)",
+    "High-security tenant (finance / legal / luxury / data) (+2)",
+    "Reported by 2 outlets (+1)"
+   ],
+   "features": [
+    "area:Tsim Sha Tsui / West Kowloon",
+    "grade:Grade A building (named)",
+    "kind:property",
+    "move:Expansion",
+    "move:Lease / pre-lease",
+    "move:Relocation",
+    "sector:Finance & Professional Services"
+   ],
+   "company_zh": "玉山銀行",
+   "headline_zh": "玉山銀行進駐西九IGC 涉7.5萬呎樓面 呎租約45元",
+   "first_seen": "2026-11-24T14:11:49+08:00",
+   "is_new": false
+  },
+  {
    "id": "c2c1423f0734",
    "kind": "property",
    "headline": "Asian infrastructure bank to set up office in HK",
@@ -1364,25 +1453,26 @@
   {
    "id": "6787ffaf76ab",
    "kind": "property",
-   "headline": "The first phase of UBS Hong Kong's new headquarters, \"UBS Center\" in West Kowloon, has been inaugurated, featuring the largest trading floor in Asia-Pacific.",
+   "headline": "UBS Moves into Its New Headquarters at Hong Kong's West Kowloon Cultural District, with the First Phase of the 500,000-Square-Foot UBS Center Now Operational",
    "date": "2026-11-06",
    "first_reported": "2026-11-06",
    "month": "2026-11",
    "company": "UBS",
    "types": [
-    "New HQ"
+    "New HQ",
+    "Relocation"
    ],
    "type": "New HQ",
-   "building": "",
+   "building": "IGC",
    "landlords": [],
    "area": "Tsim Sha Tsui / West Kowloon",
-   "grade": "Prime office district",
+   "grade": "Grade A building (named)",
    "sectors": [
     "Finance & Professional Services"
    ],
    "sector": "Finance & Professional Services",
-   "size": null,
-   "size_txt": "",
+   "size": 500000,
+   "size_txt": "50萬呎",
    "floors": null,
    "floors_txt": "",
    "lang": "zh",
@@ -1390,7 +1480,7 @@
    "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
    "actions": [
     "Find UBS's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at Tsim Sha Tsui / West Kowloon for the fit-out timeline and contractor.",
+    "Call the building management office at IGC for the fit-out timeline and contractor.",
     "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
     "Update Status here after each contact so the team can see progress."
@@ -1407,33 +1497,43 @@
    ],
    "sources": [
     {
+     "name": "明報財經網",
+     "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPbWZoSTR0OFJvYko0Rko0UkctMjVMeDljdm1Ia2RlV0xDbl9TRnVBbUR5cUF1cTlVLWVLVHAtTkdpMlNaQ2pDRXZ3Q3YwZllXYl9hYnlDREhiWDVlUXV6STdCdzI5V2tTbHgyZzJDaTI5XzRDWm9wSHFzUmRlaFVyRVkyTlktWHpwUTNtUWVzZWdTUjd5c3d6TklQaU9oMm8zNWxOMVRfdklHUkMxMnZ3eDJfSmkyMUpTSzRhejAtS25LZThabllnSkJlcldRZ0NxTGtrazRhMmpUckl2ZlBsbE1PQUFnemlYbm5ZX2l2bXpCQ1JvS2F5T2tnZmpsSTFPODF0MHhLSnQ3UC1MOWd6UmFIX2JGMDB0MEltaDROVVlHcWt2VGtSVl9QSUh2R0ltT2Q5VVVSQU9nUnQ4NGROZmcwU1FDOExac243SWNNVkRMUUdFRVczY18xX3B0M2c2NzNHYVNyaXBHZ1cyZ3hIUm9iX0VzMjFIZS02Rm10SjlXM0dZMzNpNlZB?oc=5",
+     "title": "UBS Moves into Its New Headquarters at Hong Kong's West Kowloon Cultural District, with the First Phase of the 500,000-Square-Foot UBS Center Now Operational",
+     "date": "2026-11-06"
+    },
+    {
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOTGJUNTJFVC0yRmVIYmNnSGpXV1lta0hhaDlSbmNZMW83VlVQTWFXUXRscW9DT3h2bW9uZmxiUEtJcDd5UV9DQXAxSllqaFJvYkFIaFpJVUlDSUEzV1docG4xdHZkR1cwakFTUE5mMTlHZEtFSEloMng0VS1PQzBWNTNNSXVaY3M3TWNaRy0ybFhqb1J5ZURNMXNXSjQ5a3NOdG1nLXBWT2VESURBV29SX1BXTVFHSVRoMUlVT2QwSFY5bThzWmw5S1dQcmc2d2QyTlZmWWxXSzdpS3gzUU5PRWxIZGRZSjVKWl9Pakk0R1RoRm1oNGhLZjgzMFZFQk45OFF1SmlnS2dVNXdLTk9XMUhlWTV0bmJtNkREYV9JZW01RUtRYzM0UjVoRkQ1ajNYR1EtVUVhckQzZDh1bDE5WkI1VldOS1E4YnFLNHJhalNNcndaemJYWGd4ZGVBNUF4VWV6cENNR2dsTG5FVm02ZDlydVMzSVo0SkNROURLdWtuN2NjOTVoNE5CcW9sSmp5eXk5bm92eVo2bmlxam9FS3pFMDh5ME16czhNUTRtZTJ1b1VRTDg2aExBVE9pQQ?oc=5",
      "title": "The first phase of UBS Hong Kong's new headquarters, \"UBS Center\" in West Kowloon, has been inaugurated, featuring the largest trading floor in Asia-Pacific.",
      "date": "2026-11-06"
     }
    ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
+   "verification": "Corroborated by 2 outlets",
+   "score": 12,
+   "level": "HIGH",
    "thresholds": [
     8,
     5
    ],
    "reasons": [
     "New headquarters fit-out (+3)",
-    "Prime office district: Tsim Sha Tsui / West Kowloon (+1)",
+    "Move-in: new premises need security systems (+2)",
+    "Grade A building: IGC (+2)",
+    "Large space (500,000 sq ft) (+3)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Team feedback on similar items: -0.3 level on average across 17 re-ratings (-1)"
+    "Reported by 2 outlets (+1)",
+    "Team feedback on similar items: -0.3 level on average across 24 re-ratings (-1)"
    ],
    "features": [
     "area:Tsim Sha Tsui / West Kowloon",
-    "grade:Prime office district",
+    "grade:Grade A building (named)",
     "kind:property",
     "move:New HQ",
+    "move:Relocation",
     "sector:Finance & Professional Services"
    ],
-   "headline_zh": "瑞銀香港新總部西九「瑞銀中心」首階段啟用 設亞太最大交易大堂",
+   "headline_zh": "瑞銀進駐西九環球匯新總部 50萬呎瑞銀中心首階段啟用",
    "first_seen": "2026-11-07T07:03:44+08:00",
    "is_new": false
   },
@@ -1515,9 +1615,9 @@
   {
    "id": "8bb1d6a95696",
    "kind": "property",
-   "headline": "Tech giant Huawei reportedly negotiating to lease two floors at the West Kowloon IGC! Covering approximately 70,000 square feet of floor space, with a rent of around HK$40 per square foot.",
+   "headline": "West Kowloon Landmark | New World Development's IGC reportedly leased two floors totaling 70,000 square feet to Huawei, with an estimated monthly rent of HK$2.8 million.",
    "date": "2026-11-05",
-   "first_reported": "2026-11-04",
+   "first_reported": "2026-11-03",
    "month": "2026-11",
    "company": "Huawei",
    "types": [
@@ -1526,7 +1626,9 @@
    ],
    "type": "Lease / pre-lease",
    "building": "IGC",
-   "landlords": [],
+   "landlords": [
+    "Sun Hung Kai Properties"
+   ],
    "area": "Tsim Sha Tsui / West Kowloon",
    "grade": "Grade A building (named)",
    "sectors": [
@@ -1542,7 +1644,7 @@
    "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
    "actions": [
     "Find Huawei's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at IGC for the fit-out timeline and contractor.",
+    "Call Sun Hung Kai Properties leasing / building management at IGC for the fit-out timeline, contractor and consultant.",
     "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
     "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
     "Update Status here after each contact so the team can see progress."
@@ -1558,6 +1660,12 @@
     }
    ],
    "sources": [
+    {
+     "name": "Yahoo 財經",
+     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNT284elIwM19vemdGYUt0eGM1REJURkp6WXFmcWdEX1RpWF9iRGZfQ0xLNHp2THJ3Tk4xYjlLLWwtU1JxYjNCX25UOS1DMlBObVBsM1dfTFZBOTZXdnhXbDdISlNMMXI1aUpjb0pLbFFwMDdtdy1jMEZqR2RrYzBzVFVKUnJGRTN5YmZmdVdaeks4eGNoWU1oRzhkTnpqbkMxdTJTWU9xLWg4WXZkWVo3elBydHpVLVdlakFSay1sNjZNZnZFRmJoS1E0SGw0UVRROV9McWx5YWNrSXRic01LbXkzOWlaNm9mMEdQYzV0OHZqTE4wRWpXandUcEFFLUJuWDhYWGhSS0ppWjFUU1J2djVOeUdCdVUyWG5nbTA4aFg5b1FiYkxLYmcxY1BmLTRXWW5HNE5yWFQ1YUdGVHVlV052OHFiU2wwNzRTVnFUbUxDZUZiNFp5QlUydkdZeGk2Wmo1ZEQ1RnFabTkyZHUtXzJOMXBTM21QWXV5QlpmNV9wZTBDeHR0LXpyUl9iZkt4a2NlNGZR?oc=5",
+     "title": "West Kowloon Landmark | New World Development's IGC reportedly leased two floors totaling 70,000 square feet to Huawei, with an estimated monthly rent of HK$2.8 million.",
+     "date": "2026-11-03"
+    },
     {
      "name": "香港01",
      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQT1ctNmpxX3pPZGhQTFEyT2MzNjFrcXR0WEdkUU05WW1VRlNXUGtuSkQycGh3QVE2VVhSckR2b3ZOQTJrX2JiLWVCOEE1LThlWTd0MzNqcTgzWnZSQ1lFM2IyN09MVGkwNjBHZ3JGaEdnUkhkREdjRlVFdEV2c1A2UjBPQ0pudDg3VUQ0ZFJ5Ulg2MFlnVDdtaGtQR3hmTEJ6ZDZoWUxYeVduUUlXWktwUTRTekpqTmVBejczQ1NHV0JHamR2ZlZudWMyQVozdEJuR3RrTXFtQnZ4TGV4U1BjdkNQNWx2REN1TGFlUHNOUU1mMU5TOWVGdDdzMUpTY0VTODJsWV9JZzFqRXNKUGNZZE1yNTllUWYzTHFSREV1VzBLTDN0Um5ZcUhreWlIajZ1Y24xeXJFd05lczJOWVE2cWp6d0dad3FTaGpRNlNvYnkxeDFEdWlRV1h5X0RuM2I2STl4WEdlQXdvc05OUzZMakhYelZOTmwxQnVEbUw2SEtUWlBlUTkxZ3JLZVZuc0YxTVQ2VVJ6dw?oc=5",
@@ -1596,7 +1704,7 @@
     "move:New HQ",
     "sector:AI & Technology"
    ],
-   "headline_zh": "科技巨頭「華為」傳洽租西九IGC兩層！涉約7萬呎樓面 呎租約40蚊",
+   "headline_zh": "西九地標｜新地IGC傳獲華為承租兩層樓面共7萬方呎 料月租280萬元",
    "first_seen": "2026-11-05T07:07:10+08:00",
    "is_new": false
   },
@@ -2807,19 +2915,13 @@
      "date": "2026-09-17"
     },
     {
-     "name": "橙新聞",
-     "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQ3RMckZvTXZlcVFxOWlXa1FacHVpYW5TMERuSGJIcC02OGdaQU5yS29feHpqZE1Cd1RLb1dhU0ZoM3c2dlF2TFpmMHpDcmF3Z1FqZW1YRzlnTmVyMWJPNWNScFl0V1pHd05aclB3WmtVdk5GZWlpb25udTU0QV9yV3hPXzYtbHpDNjNNaU9ScGVsQ19qSlNrY1pUSHVBYkVxOV8xSEVkQXhqQTV6dElTOElmZVcwRlMtbkMtemh6Z2hLb0I4M3ZETVBZdG12M25rZzBpc09wVXJnRjBER3dTbEVkNzJxQUdwMUVIdnFJWEJBWWZLWlU0U3RGMlBiM1dVVnp4RVFvNExxWmNYVGRmZmtySDhOekJRN2Fob0t3TU5kVmNIYUVZVVZxR2pvVEJqcGhzZGVjRHNBbHBFWHIwREFWOVVmX1dsRnM1TFVPUGZZLVcxVF9hckh6SnRIUXFNRkVTNmdTVjZHZUk?oc=5",
-     "title": "U.S. Quantitative Trading Giant Leases Nearly 52,000 Square Feet Across Three Floors in Cheung Kong Center Phase II",
-     "date": "2026-09-17"
-    },
-    {
      "name": "香港經濟日報HKET",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPejYxMnFaSEItLW93SWtzYUlrM1VrdTAtYWlsT1NuTVNac2JtUVNqcTJVYTExRXJVWk11WElOd09MdmZxUTBwV2wxMmpDd1RNbjVlWjQzQXBOMFBxWDgtcTJKc3ppek9IUmxSeGl0NktmZTc2dHNyNnNsT0RBNTJYZERhUXpUQTlMR3kwV2Q4ZENQOGZsU25NalN2QlI0Sk5NeUttMGMwSkdGZGp2UFRTTnNXdWpHR2V2Q3NZZXpPYWEyTEEzR2FRbkh2SHVsT21GU1JqU1JnT1hzYTdpYkcyckJxaFBrVTNyQVQ4alQtSTY3Sm9uLTFV?oc=5",
      "title": "U.S.-based quantitative trading giant SIG leases nearly 52,000 square feet across three floors in Yangtze River Center Phase 2, with an expected rent of 100 per square foot, for both an upgrade and expansion.",
      "date": "2026-09-18"
     }
    ],
-   "verification": "Corroborated by 4 outlets",
+   "verification": "Corroborated by 3 outlets",
    "score": 13,
    "level": "HIGH",
    "thresholds": [
@@ -2833,7 +2935,7 @@
     "Large space (52,000 sq ft) (+3)",
     "3 floors (+1)",
     "High-security tenant (finance / legal / luxury / data) (+2)",
-    "Reported by 4 outlets (+1)"
+    "Reported by 3 outlets (+1)"
    ],
    "features": [
     "area:Central / Sheung Wan",
@@ -2933,6 +3035,87 @@
   }
  ],
  "transactions": [
+  {
+   "id": "589938eebb5b",
+   "kind": "transaction",
+   "date": "2026-12-09",
+   "month": "2026-12",
+   "group": "Location to confirm",
+   "deal": "Sale",
+   "usage": "Commercial / industrial",
+   "district": "",
+   "building": "",
+   "building_zh": "",
+   "floor": "",
+   "unit": "",
+   "area_sqft": null,
+   "area_txt": "",
+   "price": null,
+   "price_txt": "Not stated",
+   "psf": "",
+   "record_source": "News",
+   "party": "Samsung",
+   "party_source": "per news report",
+   "premises": "See headline",
+   "line": "Samsung - Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+   "area": "Hong Kong (district not stated)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
+   "actions": [
+    "Buyer named in news: Samsung. Find their facilities / admin lead (links below).",
+    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
+    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=Samsung%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=Samsung%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
+     "title": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+     "date": "2026-12-09"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Deal reported in news (+2)",
+    "Buyer / tenant named in a news report (+2)",
+    "Team feedback on similar items: +0.3 level on average across 8 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "deal:Sale",
+    "kind:transaction",
+    "party:named",
+    "record:News",
+    "region:Location to confirm",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Commercial / industrial"
+   ],
+   "line_zh": "Samsung - Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling",
+   "first_seen": "2026-12-09T14:53:25+08:00",
+   "is_new": true
+  },
   {
    "id": "386fc1923064",
    "kind": "transaction",
@@ -3092,7 +3275,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ec903e8ce056",
@@ -3178,7 +3361,7 @@
     "usage:Office / commercial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "46d721b07032",
@@ -3265,7 +3448,7 @@
     "usage:Office / commercial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e341096bc6d3",
@@ -3642,7 +3825,7 @@
    ],
    "sources": [
     {
-     "name": "EdgeProp Singapore",
+     "name": "EdgeProp.sg",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaTBaa3A5SHNtR3M5OVo0ZDlJemRaeDhGaU9Xc0htQzJMVnNkRUk2RWtjLUVmZEtWUTFJQUV2ZXNlQWtNZDlDd0lYWDd4ckRLWUtfdnNsY0RueTdsOG1BNnZKLUJtd0RNeHFMVzV6MXozbl9rQmFjLUtSX1ZDdElCbDFlMUtMOXVfdzA4S19NaVMyaS1URFpiNlpoLVdWeWM?oc=5",
      "title": "Thakral buys office space at Hong Kong's Billion Centre for $12.64 mil",
      "date": "2026-12-01"
@@ -5155,7 +5338,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9a069e5af225",
@@ -5253,7 +5436,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d307349b031b",
@@ -8108,7 +8291,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9f082b3c818e",
@@ -8598,7 +8781,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca2fa3175c45",
@@ -11847,90 +12030,6 @@
    "is_new": false
   },
   {
-   "id": "50628b38882e",
-   "kind": "transaction",
-   "date": "2026-10-09",
-   "month": "2026-10",
-   "group": "Kowloon / N.T.",
-   "deal": "Sale",
-   "usage": "Office",
-   "district": "--",
-   "building": "Harbourfront Landmark",
-   "building_zh": "海名軒",
-   "floor": "03-06/F",
-   "unit": "WF",
-   "area_sqft": 73481,
-   "area_txt": "73,481 ft² approx",
-   "price": 323000000.0,
-   "price_txt": "HK$323.0M",
-   "psf": "@4,396",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "03-06/F Unit WF, Harbourfront Landmark",
-   "line": "Buyer not named - 03-06/F Unit WF, Harbourfront Landmark (Bought for HK$323.0M)",
-   "area": "Hung Hom / Kowloon City",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Get the buyer's name from a Land Registry search (IRIS Online, small fee) on Harbourfront Landmark 03-06/F WF.",
-    "Owner-occupiers usually refurbish before moving in, and investors often re-tender FM and security: find out which applies.",
-    "Contact Harbourfront Landmark's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/harbourfront-landmark/detail/3001211/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/harbourfront-landmark/detail/3001211/",
-     "title": "",
-     "date": "2026-10-09"
-    }
-   ],
-   "verification": "Register record",
-   "score": 10,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Large purchase (HK$323.0M) (+4)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Harbourfront Landmark (+2)",
-    "Whole floor(s) or several floors (+1)",
-    "Land Registry record: exact unit known (+1)",
-    "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Hung Hom / Kowloon City",
-    "deal:Sale",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:xl",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-31T06:58:41+08:00",
-   "is_new": false
-  },
-  {
    "id": "37d43a11e562",
    "kind": "transaction",
    "date": "2026-09-13",
@@ -12095,7 +12194,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a95f5d0fc044",
@@ -12176,7 +12275,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f6289639d08a",
@@ -12258,7 +12357,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a6675c58225d",
@@ -12340,7 +12439,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bc1396ab82fe",
@@ -12422,7 +12521,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "98f05e00ef91",
@@ -12503,7 +12602,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "fa24163670e6",
@@ -12585,7 +12684,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dcba4de6b838",
@@ -12666,7 +12765,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bf3f4395d05b",
@@ -12747,7 +12846,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "37cd33e21a38",
@@ -14632,7 +14731,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1e27faa14715",
@@ -14793,7 +14892,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-09T05:59:13+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9694ef3d27ba",
@@ -18882,88 +18981,6 @@
    "is_new": false
   },
   {
-   "id": "a31ab4224eec",
-   "kind": "transaction",
-   "date": "2026-10-23",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Sale",
-   "usage": "Commercial / industrial",
-   "district": "",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "Not stated",
-   "psf": "",
-   "record_source": "News",
-   "party": "Aaron Kwok",
-   "party_source": "per news report",
-   "premises": "See headline",
-   "line": "Aaron Kwok - Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
-   "area": "Island East (North Point / Quarry Bay / Taikoo)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
-   "actions": [
-    "Buyer named in news: Aaron Kwok. Find their facilities / admin lead (links below).",
-    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
-    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Yahoo 財經",
-     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNTzBVdFZNckZaR1FwLWpKZnF4UGo0XzRPeTVzbkVqTWtjdHN6Z0VlbjVBZmxyZGxPZVZ2aXRkdXY0WEtnQUNBZXpHNWJBOUMyQlBEdk9QWHEycDFnQUtDV3I4R2dnaElCd1hSeVB2UTB6QUV6QVNwa2p1TUd1ZVE5WHl2cm0tY1NzZmJseE84Y0NfSHNLNU1pYUJJUEdrSVdVNUhhQ1k4dDVyUWJITGwtQlFTbVJHOEdTaml4ZGlBbzhSdFIzZzNTQmYyS3hwLXRMVHdjcldsTFFKNWdicDVReHkyeVBYejUxLWdaRkpCMVJzZG5mSHJ0MnpweEdKS3ZfbUxyS3hiQUw2UXFVWVkyZFBFOGRDbEpUYklCWV83c0xGZlJ3V1NuU3o0SWNqYmR0S0N5ekFfekRNUVVwc1pNU0xxNHpwR2pfM0lKTVhDSHF0RWNjYjF0MHhCZzlHaHRiU1Fvb1o1ZjNTcWJmWGNYOUR4Y1NSN0c2ekQ5bm5wZDduNXQ1RTVKYTRaYUJjVnhZTmRlOFdKS3NMYXdkVUxyQVNpbXJ3MldIODdLS242ZmEteU1rUmVhSmh3?oc=5",
-     "title": "Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
-     "date": "2026-10-23"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Deal reported in news (+2)",
-    "Buyer / tenant named in a news report (+2)",
-    "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Island East (North Point / Quarry Bay / Taikoo)",
-    "deal:Sale",
-    "kind:transaction",
-    "party:named",
-    "record:News",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Commercial / industrial"
-   ],
-   "party_zh": "郭富城",
-   "line_zh": "郭富城 - 明星入市｜郭富城628萬購柴灣工廈 比較隔籬張智霖3年前買入單位平4成",
-   "first_seen": "2026-10-29T06:59:33+08:00",
-   "is_new": false
-  },
-  {
    "id": "d09952872a99",
    "kind": "transaction",
    "date": "2026-10-22",
@@ -19210,6 +19227,88 @@
     "usage:Office"
    ],
    "first_seen": "2026-11-04T07:08:20+08:00",
+   "is_new": false
+  },
+  {
+   "id": "866bd3b953fa",
+   "kind": "transaction",
+   "date": "2026-10-22",
+   "month": "2026-10",
+   "group": "HK Island",
+   "deal": "Sale",
+   "usage": "Commercial / industrial",
+   "district": "",
+   "building": "",
+   "building_zh": "",
+   "floor": "",
+   "unit": "",
+   "area_sqft": null,
+   "area_txt": "",
+   "price": null,
+   "price_txt": "Not stated",
+   "psf": "",
+   "record_source": "News",
+   "party": "Aaron Kwok",
+   "party_source": "per news report",
+   "premises": "See headline",
+   "line": "Aaron Kwok - Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
+   "area": "Island East (North Point / Quarry Bay / Taikoo)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "who": "",
+   "pitch": "CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing",
+   "actions": [
+    "Buyer named in news: Aaron Kwok. Find their facilities / admin lead (links below).",
+    "Confirm the floor / unit from the article, then contact the building management office for the fit-out timeline.",
+    "Pitch: CCTV, access control and intruder alarm for the premises, guarding, SOC remote viewing.",
+    "Update Status here after each contact."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=%E9%83%AD%E5%AF%8C%E5%9F%8E%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo 財經",
+     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNTzBVdFZNckZaR1FwLWpKZnF4UGo0XzRPeTVzbkVqTWtjdHN6Z0VlbjVBZmxyZGxPZVZ2aXRkdXY0WEtnQUNBZXpHNWJBOUMyQlBEdk9QWHEycDFnQUtDV3I4R2dnaElCd1hSeVB2UTB6QUV6QVNwa2p1TUd1ZVE5WHl2cm0tY1NzZmJseE84Y0NfSHNLNU1pYUJJUEdrSVdVNUhhQ1k4dDVyUWJITGwtQlFTbVJHOEdTaml4ZGlBbzhSdFIzZzNTQmYyS3hwLXRMVHdjcldsTFFKNWdicDVReHkyeVBYejUxLWdaRkpCMVJzZG5mSHJ0MnpweEdKS3ZfbUxyS3hiQUw2UXFVWVkyZFBFOGRDbEpUYklCWV83c0xGZlJ3V1NuU3o0SWNqYmR0S0N5ekFfekRNUVVwc1pNU0xxNHpwR2pfM0lKTVhDSHF0RWNjYjF0MHhCZzlHaHRiU1Fvb1o1ZjNTcWJmWGNYOUR4Y1NSN0c2ekQ5bm5wZDduNXQ1RTVKYTRaYUJjVnhZTmRlOFdKS3NMYXdkVUxyQVNpbXJ3MldIODdLS242ZmEteU1rUmVhSmh3?oc=5",
+     "title": "Celebrity Real Estate｜Aaron Kwok purchases an industrial building in Chai Wan for HK$6.28 million, 40% cheaper than the unit bought by Julian Cheung next door three years ago",
+     "date": "2026-10-22"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Deal reported in news (+2)",
+    "Buyer / tenant named in a news report (+2)",
+    "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
+   ],
+   "features": [
+    "area:Island East (North Point / Quarry Bay / Taikoo)",
+    "deal:Sale",
+    "kind:transaction",
+    "party:named",
+    "record:News",
+    "region:HK Island",
+    "sector:Facility Management & Real Estate",
+    "size:m",
+    "usage:Commercial / industrial"
+   ],
+   "party_zh": "郭富城",
+   "line_zh": "郭富城 - 明星入市｜郭富城628萬購柴灣工廈 比較隔籬張智霖3年前買入單位平4成",
+   "first_seen": "2026-10-31T06:58:41+08:00",
    "is_new": false
   },
   {
@@ -19715,89 +19814,6 @@
    "is_new": false
   },
   {
-   "id": "a658e59c8b1f",
-   "kind": "transaction",
-   "date": "2026-10-09",
-   "month": "2026-10",
-   "group": "HK Island",
-   "deal": "Sale",
-   "usage": "Office",
-   "district": "Admiralty",
-   "building": "Lippo Centre, Tower 2",
-   "building_zh": "力寶中心2座",
-   "floor": "19/F",
-   "unit": "09",
-   "area_sqft": 2947,
-   "area_txt": "2,947 ft² approx",
-   "price": 46560000.0,
-   "price_txt": "HK$46.6M",
-   "psf": "@15,800",
-   "record_source": "Land Search",
-   "party": "",
-   "party_source": "",
-   "premises": "19/F Unit 09, Lippo Centre, Tower 2",
-   "line": "Buyer not named - 19/F Unit 09, Lippo Centre, Tower 2 (Bought for HK$46.6M)",
-   "area": "Admiralty",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Get the buyer's name from a Land Registry search (IRIS Online, small fee) on Lippo Centre, Tower 2 19/F 09.",
-    "Owner-occupiers usually refurbish before moving in, and investors often re-tender FM and security: find out which applies.",
-    "Contact Lippo Centre, Tower 2's building management office for the fit-out / handover timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the new premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "Land Registry search (IRIS)",
-     "url": "https://www.iris.gov.hk/"
-    },
-    {
-     "label": "Centaline record",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-admiralty-lippo-centre-tower-2/detail/1240400030/"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Centaline register (Land Search)",
-     "url": "https://oir.centanet.com/en/transaction/all/office/hk-island-admiralty-lippo-centre-tower-2/detail/1240400030/",
-     "title": "",
-     "date": "2026-10-09"
-    }
-   ],
-   "verification": "Register record",
-   "score": 7,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Purchase HK$46.6M (+2)",
-    "Office premises: fit-out and access control (+1)",
-    "Grade A / landmark building: Lippo Centre, Tower 2 (+2)",
-    "Land Registry record: exact unit known (+1)",
-    "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Admiralty",
-    "deal:Sale",
-    "kind:transaction",
-    "party:unnamed",
-    "record:Land Search",
-    "region:HK Island",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office"
-   ],
-   "first_seen": "2026-10-24T06:53:13+08:00",
-   "is_new": false
-  },
-  {
    "id": "5ff829283c59",
    "kind": "transaction",
    "date": "2026-09-24",
@@ -19886,6 +19902,126 @@
  ],
  "themes": {
   "infra": [
+   {
+    "id": "3c1b23cda353",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Major development / new building",
+    "headline": "\"Ganglou\": China Merchants Shekou Wins Bid for the Hetao Shenzhen-Hong Kong Science and Technology Innovation Zone Project in the Northern Metropolis, with a Total Investment of RMB 2.6 Billion",
+    "date": "2026-12-09",
+    "first_reported": "2026-12-09",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Northern Metropolis / NT North-West",
+    "size_txt": "",
+    "value_txt": "26億",
+    "sectors": [
+     "Infrastructure & Construction",
+     "AI & Technology",
+     "Finance & Professional Services"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the developer, main contractor and security / ELV consultant before the security package is tendered.",
+     "Offer construction-site guarding, mobile patrol and temporary CCTV with remote viewing now.",
+     "Track completion: future occupiers and the property manager are the next route in for building security.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPdFYyZlNRLVFUWkNreUtpRkw3NWlDLTVTc1dGQ2UwWjE5SjVZa2lHckU4WmhoU0VvOUgzUGpqbm1oeGVncEQybVVzSm5FNHJ4TWlZMmxTXzI3Q3g4dUxzLTRaT0E3YlVSenBybG50Znk?oc=5",
+      "title": "\"Ganglou\": China Merchants Shekou Wins Bid for the Hetao Shenzhen-Hong Kong Science and Technology Innovation Zone Project in the Northern Metropolis, with a Total Investment of RMB 2.6 Billion",
+      "date": "2026-12-09",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Major development / new building (+3)",
+     "Large value (26億) (+2)",
+     "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Northern Metropolis / NT North-West",
+     "category:Major development / new building",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "《港樓》招商蛇口中標北部都會區河套港深創科園項目 總投資26億元",
+    "first_seen": "2026-12-09T14:53:25+08:00",
+    "is_new": true
+   },
+   {
+    "id": "e9c9987a00e9",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Major infrastructure",
+    "headline": "China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy",
+    "date": "2026-12-09",
+    "first_reported": "2026-12-09",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Northern Metropolis / NT North-West",
+    "size_txt": "",
+    "value_txt": "HK$2.6 billion",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Finance & Professional Services"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the government / MTR / Airport Authority project owner, main contractors and consultants.",
+     "Watch the tender schedule for security and ELV packages; register interest with the main contractors.",
+     "Offer construction-phase guarding, patrol and temporary CCTV; position for the operational security contract.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQeTJ2WHhUWF9UbWNCOTI3b2QyeDlwQzFLd0VrUFRtczZZcjhRR3hBd1ZHY2JKNGhPd05YamFyUkNybUQyMFFtSDZxc3JYUTI5OVN2Ylcwa3hLX1F6RUxNcU1QaU9rZms1OU1oVmx2QzFsY0M5RTFreHV5NVAya1c3a1Fqc1VQTDZPbFBUUmVtaFRvWUc5bTN6S3cwWGpHcDlxS1NfQWNNbW11VWo3Z2VwRGJuNnV4WnUtQVROOWE0LVhIdWRJUDNQc05tLUNxV1dYa2t0WHFxaXBrQTc1REEzb1ItTHBGRUFQUVUyMVdxNTQwTXU1RnNiWEdaU2x6cjZhUG81Z1VCaWd5ZzZ5TG1zTEpJZVB1c1A5OFBIQThPLWhUWlJoM2NsUGdRbFhGcGQ1elBabEpNdw?oc=5",
+      "title": "China Merchants Shekou wins tender for HSITP in Northern Metropolis, with total investment of HK$2.6 billion, further advancing its “Rooted in Hong Kong” strategy",
+      "date": "2026-12-09",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Major infrastructure (+3)",
+     "Large value (HK$2.6 billion) (+2)",
+     "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Northern Metropolis / NT North-West",
+     "category:Major infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "first_seen": "2026-12-09T14:53:25+08:00",
+    "is_new": true
+   },
    {
     "id": "cb97310d2e20",
     "kind": "infra",
@@ -20067,11 +20203,11 @@
     "is_new": false
    },
    {
-    "id": "f9274e8b7800",
+    "id": "eaeb6d062144",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
     "category": "Data centre / AI infrastructure",
-    "headline": "China Telecom Opens Hong Kong AI Data Center: 100 MW Planned, Chips and Tenants Undisclosed",
+    "headline": "China Telecom opens a Hong Kong AI data center to sell model tokens abroad",
     "date": "2026-12-08",
     "first_reported": "2026-12-08",
     "month": "2026-12",
@@ -20106,6 +20242,13 @@
     ],
     "sources": [
      {
+      "name": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGppbWtqU000c0c0d2Y5cTdaRFpNMTBwMG51dFAwVlk4YlhkZzA1LXF6MjcwcDJYY2RNMk5WSE4yZkVaTWNYSUpzcUZrOEdPYU5UOHZTczlabjF2OEd3bEE1SkhiSXJkeDJoelBFTTlTTktKRDJXU0RxMHRXQzQyTTI2LWp4bjNrcGhyUTBXT013RUZuakhBYUpBeG9NRGxVTnc5Yg?oc=5",
+      "title": "China Telecom opens a Hong Kong AI data center to sell model tokens abroad",
+      "date": "2026-12-08",
+      "user_source": ""
+     },
+     {
       "name": "Tech Times",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMjUweVJxSk1tQm05V1dEM1JEWjFNTjBHdEFRaURyeHJPcEVLcWRfZ25wSDVKV19lQ3RiQ2JDdHRrbFM4SmE3dTZNek44eFBQOHdSU21FRHZfYzNuYlNfb3g4UENySW1tQXhQYlplQkVReTBQdno2eVpiUlp2a0RTOTdYTGJzb2VoeGJ1ejV4c1Z6MVE4SHRJY0hmYjhETk8ybEU0SU9mNUFjbmVVR2NCRjFRRFA2RVNxUzNLeFRveXhwVlE4WlQ5bnhFRDZTbEg3TzRaNmhUUQ?oc=5",
       "title": "China Telecom Opens Hong Kong AI Data Center: 100 MW Planned, Chips and Tenants Undisclosed",
@@ -20113,8 +20256,8 @@
       "user_source": ""
      }
     ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 8,
+    "verification": "Corroborated by 2 outlets",
+    "score": 9,
     "level": "HIGH",
     "thresholds": [
      6,
@@ -20123,6 +20266,7 @@
     "reasons": [
      "AI infrastructure & property: Data centre / AI infrastructure (+5)",
      "Named organisation: China Telecom (+2)",
+     "Reported by 2 outlets (+1)",
      "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
     ],
     "features": [
@@ -20132,7 +20276,7 @@
      "named:yes",
      "sector:Infrastructure & Construction"
     ],
-    "first_seen": "2026-12-09T05:59:13+08:00",
+    "first_seen": "2026-12-09T14:53:25+08:00",
     "is_new": true
    },
    {
@@ -20192,7 +20336,7 @@
     ],
     "headline_zh": "【科創獻港力】理大「液冷」散熱落地 數據中心綠智可期 王鑽開產業路上反覆打磨 推動前沿技術量產商業應用",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "f77e200f4f39",
@@ -20322,7 +20466,7 @@
     ],
     "headline_zh": "河套六幅用地批出五企總投資逾220億首三年創造7600個職位- 港聞",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "899730c88cb3",
@@ -20487,65 +20631,6 @@
      "sector:Infrastructure & Construction"
     ],
     "first_seen": "2026-12-07T23:52:41+08:00",
-    "is_new": false
-   },
-   {
-    "id": "91ac67ab42e7",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "China Telecom - Hong Kong AI Data Center Unveiled; CY Leung Says It Demonstrates SOE Responsibility; Sun Dong Says Mkt Demand for Computing Power Robust",
-    "date": "2026-12-07",
-    "first_reported": "2026-12-07",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "Data Centre",
-     "AI & Technology"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaXlLYXQzMno4UkJEcVBIcndzdHNpT0JHd3dVZy1OX2FId3dtbTZMMWd3NmhmQllTVThkdUlhVDVGV094UkZzYnhsajZqbDFnaGx0RTU5R0IzZWNjbHZZQUd6a2ozVFpiTzBITC1XRmdYM21ldzAtYUZWRWZZeUcweHJzSTRFZw?oc=5",
-      "title": "China Telecom - Hong Kong AI Data Center Unveiled; CY Leung Says It Demonstrates SOE Responsibility; Sun Dong Says Mkt Demand for Computing Power Robust",
-      "date": "2026-12-07",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "first_seen": "2026-12-08T15:46:37+08:00",
     "is_new": false
    },
    {
@@ -20879,7 +20964,7 @@
     "sources": [
      {
       "name": "etnet 經濟通",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUFJkWGowWDUyajdFZkRoS0oyT2xEeEVyYm9feWR1eUpId2NKeExLVkxLXzFVZUo3dTVCdy1QeTUxTGxKWVBsYk1MbnFSbU9mcE9oTm82UUFwWEtfUHhLQnZXZmxDX3RjajdPZDhuMGxYYmhOVXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDZEdDdmTEQtVzJULVMzdm55U3FmWGtGMTAzSTFId3AxRXpoYmRoWU1BMFZPRTNLUlVpaUsxR2dpTmVoWHRZaWkyUU0yT1g3UnRvZlMxeVg0amNhbUZTaTJFTk1Ucy1iYjhTTWlSOERLNUc0NUJOeUN4b0k1MVFoOE9CeVNBbTZZRjR4Sy02dVNFSXlFR3lSRVR1dVBhNUh3WFpZQmtFV2laVk9PYlE?oc=5",
       "title": "Hong Kong AI Computing Center Opens: China Telecom's Liu Ying States It Will Provide Ample Computing Power for Tasks Such as Training Large Models at the University of Hong Kong",
       "date": "2026-12-07",
       "user_source": ""
@@ -21090,64 +21175,6 @@
     ],
     "headline_zh": "香港北都沙嶺數據園區明年中陸續釋放算力",
     "first_seen": "2026-12-07T23:52:41+08:00",
-    "is_new": false
-   },
-   {
-    "id": "bcceb2fe8a64",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "Providing a computing power foundation for training large AI models, etc.",
-    "date": "2026-12-07",
-    "first_reported": "2026-12-07",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PY1c5eV9mcFFndUtybklzaXJEUUtCakt3cUJqWjR1U2VtTWw5aXYzX3J3anlBMUg0ZVU5cG1oTHA5bUhkeDJqcjFLa1FEcVpZQ0ZnUjdRT3NNMFhKQ2JObkY1LTMtV3ZIVWgtU21kQ3JVd2RhT0hJ?oc=5",
-      "title": "Providing a computing power foundation for training large AI models, etc.",
-      "date": "2026-12-07",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "為AI大模型訓練等提供算力底座",
-    "first_seen": "2026-12-08T15:46:37+08:00",
     "is_new": false
    },
    {
@@ -21456,64 +21483,6 @@
     "is_new": false
    },
    {
-    "id": "14cf09b2033c",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "The 2026 Qianhai Investment Promotion Conference Focuses on Cross-Border Data and New Opportunities for Overseas Computing Power - Greater Bay Area Enterprises",
-    "date": "2026-12-04",
-    "first_reported": "2026-12-04",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZkswT2s2cGZMWVFxY0ZIUm5DblkwVFN6ZV9SM0JoSG5JQVNlSW9mNExXY3EybnpPc1hKcE1TMjVPU3NvU3FoZGc1ZkxCZmJfSnkxY2FxZFZJSmcxd3RtUjJVNm8xdW43TlBKNF82T1JBTE10c2Nj?oc=5",
-      "title": "The 2026 Qianhai Investment Promotion Conference Focuses on Cross-Border Data and New Opportunities for Overseas Computing Power - Greater Bay Area Enterprises",
-      "date": "2026-12-04",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "2026前海招商大會舉行聚焦數據跨境、算力出海新機遇- 灣區企業",
-    "first_seen": "2026-12-05T11:42:41+08:00",
-    "is_new": false
-   },
-   {
     "id": "ebac0c0893e3",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -21698,6 +21667,64 @@
     "is_new": false
    },
    {
+    "id": "fe7fd44e3114",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "Five-Year Plan | Sun Dong: Hong Kong's computing power to increase 36-fold, six measures to boost AI development, and attract foreign capital to drive new industrialization",
+    "date": "2026-11-30",
+    "first_reported": "2026-11-30",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMiswxBVV95cUxQU0lfUmhURGp0TTBweFRJMXM0TUsxaGwwelBNanpONTRwdi1OanhpRk53ZzVDY2IwalV4TnFRalNmRS1KelhVR25TVDZ6bXpRdzV6ZXk3cGZZWld3M1BhOFF4eDZWX2VfUW1WUDJoOHZkVldENmluZUZNT0p0am9HTER4QmZocFZpNTJPTWZUN081RnpkT1Mzdi1ZMHM0V0xQS19aRExrWGMtSlNyOGxBWWY0RFdBMnRteGtBeG1VV0ZQc2RNVVhfeVB5T04zdkZxVVE5N1FLNlpCLUNNajhOeC16VThFNGVFOGVHOF82NzRSQ1JVWDZuc29VbWdyYkNDRUxXSWhYV1p3THJ1QzlndUJ4VDUyaDNtYXp5andUbGZ2YXlOVDJITzRiT2pLMDFMUHVnRC1nVFBDVE41MzlLQXlZbTlHVnYyS3lBeWh4UDhuTW5ieEU0WkFlczMtQno3amlsb1lDbkM2SE9rYzB5b2dlUjhBOENZSFZHUDJwZkhkVFhaNHZ3YUE4czk5Q05zOC10azJIbE1KdUh2ZlJRQThKODh4TjFZOTVvdlRORkRENXJzZmN2WTRPNnlzSFlqMEQtQkM1aDlwc0t5N2pYWHZqTWhOR3c2aVNqVng4Mk1HZEN5bHBYWVVjT05QemI4ZGU2LWc4Z1BiUUVSQ0RzbThmcWktekxZSEc3bDBTTDJiNnZsUjVXYTNpTHp5dWlXSTRRWTVENWJuTUhZdWV6cEVVMVhYdllDZW02dmttcFluZ3piWXlJaUt5cHNjdHFydm1zVUtybGhLRGowVHR0MVNmZlU3R1ZtNmxWanhBTW85dzB0MW5lMzRlaFFKSk00R3hHNmhPT1RmQjJIMVhuWFpxbGVIOFVTa1U3a2lMR3hRS2JuWUVHZlV4MjQ0b0ZubF9JdzRxS3k4OFMxQXZfblE0WGhNNGp3TnJDTkg5ZGlYeVFmdzZWZ0NtZnREekl0U1NJdjJPOFNVOWdVQU1qaHM1WTN6cEUxbUFHUE45dUs2aWFsakpaVVhpRHJwVVFhZC1UeXNqV1VubGNEWlU1ajBKbkhBRXZqakFqTlJscGR1NUJBMDdFNkJFdjRfLW5WM3FPUFZMTmRPOXVJanZUMU51ODBneGVXbnJkOGpqNHF2enREckhka3hUZnJ4WUI4eEpyS0VTOFFkTGZ0cUROak9mWHRNYkFBY0ZsWlduSE55Y09jLTRqNkN3bmUtcVVxRUp3dnBaOHVDRDlQWExnZk1ybndUUEJITVJ4SDFwMFNoWl9GZkxZOVFWUm14UHhWa3pSNzhEbWZaT2ExNWF3NFh3N2VUbXI5cU41U245ajVld2xvRlo3em9YSF9Rb2xVdHJNbjBYdER2clFzU0YxX1BUbHQydVV2aU05ZkhHd3pHaWIxbF9tMFZRYU9OYmZEdlVZY3ZnX21sdjc3NTFRbTBNanRmdlQ1NVkwQVpZWlphMUk2aWFCazIxeUF5VHNTTXpfU2U3TXBydmJJRjRHUmpFRnRPdVdqOUVCbFlub09Edi1iNnE2WHBiQ2duRnc3X0VJaEdLTnZmdklva2Fqb1l2RnB0bXNkQ2FWZjI5U3hoR1pGOXJaMkFtNzRkanVGX3YyZjNobHhERy0xdzN5eG1DaUVYcmhneHVKcnRkaE45R3A0N2x0YUtZVVFKNDZIckNhbnU2Ukpxa2hNLVJCck1IeHZRcGJLaFJiNW9pcFlXU1FHRHBVU3hjUFJseGtjXzlLTGdmbkpIcU16UFZZbHdDVy10d1pKaGZVOFBMUDEtWXUxWUJrbFFKZG9FZE1OUjdqclBiNWJPSEE3eE9rNVF2THNxSkVBQzhyYXUwUjc3Rjc2aUk2UnJ6WjdsZVN5T0ZJUDNzdTMxZ0V1b3ZIMEYwZzUzSkdZZU42SUNTNk9YZ2FReTVaNkpkbnozT2lFVHhLcUNqR1FqN0pKTG43czlTWFlaTzFBUXZLUlQ5QnQzX1BsbGQ5YWN2S2p4cE1tNWpDdWprbmlmSjFiN0tDUFUyRmFtajhsNk9WNlJVWUxNMFIwQnlPcjZkYnVSYXY4WDJ5RWRhU1I4dDg1TnktQ3R2SEd0eDNkZXowM1JLcldsTGM?oc=5",
+      "title": "Five-Year Plan | Sun Dong: Hong Kong's computing power to increase 36-fold, six measures to boost AI development, and attract foreign capital to drive new industrialization",
+      "date": "2026-11-30",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "五年規劃｜孫東 : 港算力大增36倍 六措施提升AI發展 吸引外來資金力推新型工業化",
+    "first_seen": "2026-12-06T11:21:28+08:00",
+    "is_new": false
+   },
+   {
     "id": "095644d50dbc",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -21728,7 +21755,7 @@
     "links": [],
     "sources": [
      {
-      "name": "地產站",
+      "name": "香港經濟日報HKET",
       "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPVktObkJWV0l1ZC00TWpzWlp3cUY2OWxMSHIzS25fU1BYR09IWFAyUEc5YkhTVVJld0YwaVpPeHVfWkVmdFREMTRkRFhoUUNRV1dDQjgwYmNnM2tyMmkxWGRrOG9TcXlIZm0tTE5GemJpMUc2RDNxdmt4UnVuTFVqRVhVSV9rODZSZDFtdlhYalNXVElPUVZHQTNNZnViZ1VCRWFHNzR4dG9UNFh1ZUtBczBkaE5qSXh5VWdHUmdzLWRicGx1OVVfbXRQeWpkcnhXT05NX0dnWnpXZFdTMW9QUjUyRDdSWW9oZDhreEw1THVnYXZqU202TUhpYWNObXV1eVhfYThQRTdLd25OYzVlZUtickcyUUlYdHp4WG5wczl6MXc5SDVMXzNaa3ZLaExVRmpMUGxxREE0T1dBekw0ZU9YYWl6d2J0VnlPWmNGdmZWVVR6WFRrbGwwaTFMOVhUeFZXN3ZlTHo1X2tEdlVtVG9DVW4zLTctVVcwQjdZTldHNzQwZk95XzdMTW15ZEhLa21FWXZNSTFSMEc4ckk4dGtrZHJXVDFKTDUtTEE1b2JhQlpyQkRkSW8xZw?oc=5",
       "title": "Investment Strategy | Sebastien Barrau: AI Giants and Financial Sector Recovery – Significant Increase in Data Center Occupancy Rates",
       "date": "2026-11-30",
@@ -21822,7 +21849,7 @@
     "theme_label": "AI infrastructure & property",
     "category": "Major development / new building",
     "headline": "Wheelock's Tung Chung East Commercial Project \"Heartland\" to be Completed in the First Quarter of 2028, with a Total Floor Area Exceeding 1.26 Million Square Feet",
-    "date": "2026-11-25",
+    "date": "2026-11-24",
     "first_reported": "2026-11-24",
     "month": "2026-11",
     "company": "",
@@ -21857,16 +21884,9 @@
       "title": "The Tung Chung East Integrated Commercial Project by Wheelock Properties is named \"XIN•HUI\" and encompasses 1.26 million square feet of floor area. It is scheduled for completion in the first quarter of 2028.",
       "date": "2026-11-24",
       "user_source": ""
-     },
-     {
-      "name": "明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNVU1ZQ2ZmNm5Lb1BVaHJxbjRxYl9La1k1UnprZng2elJLbXc3VmprTkp0NEtkZkNRc0VMaFRRWC1XdWo1Nk9HalA1Snl5WEVVa3BaNGs2bDlxa2lXNFZ1UVZTWHV2SWxGVDNWOVptX1BUaWRSUUpSbFJQQ3VwWmdhLVBDcHRwMnlEeHNtSEYwS3lqSU9oc2lab21YSkVMVXlvS3RCZmQ2U3dOYlNmU2Q4blRmVGNDN19LSi1Jb1pTWmJfWEw4QzgwcF9iVGhlYkVILS1jWGg3UnMzZTZJUUttWGJsVktpQkplcUMtek1XNkRGR3pzLUlaaWRqQnRMYl82UnZwWmNNRFVFbkwxNGNZbXk0UnU0ZERyN3BHRmVwTUstRW83N3RhU2hMTUFIWGJVUGZ1V2RmSG15QUVaZWVLbzBhSjRnTkw5T2ZlQUE4SmtmTjdaazgtM2FXR1NwOXRMWnozU2RVV1dKS1JmY3k5ZHo1bzY2NDZGRVRIZ3I1TEdpdmtuSG1ac2ZSWVk?oc=5",
-      "title": "Wheelock's Tung Chung Commercial Project \"Heartland\" to be Completed in the First Quarter of 2028, Covering 1.26 Million Square Feet",
-      "date": "2026-11-25",
-      "user_source": ""
      }
     ],
-    "verification": "Corroborated by 3 outlets",
+    "verification": "Corroborated by 2 outlets",
     "score": 6,
     "level": "HIGH",
     "thresholds": [
@@ -21876,7 +21896,7 @@
     "reasons": [
      "AI infrastructure & property: Major development / new building (+3)",
      "Large space (1,260,000 sq ft) (+2)",
-     "Reported by 3 outlets (+1)"
+     "Reported by 2 outlets (+1)"
     ],
     "features": [
      "area:Lantau / Airport",
@@ -21888,6 +21908,65 @@
     "headline_zh": "華懋東涌東商業項目「心 • 匯」2028年首季落成 總樓面逾126萬呎",
     "first_seen": "2026-12-03T12:05:08+08:00",
     "is_new": false
+   },
+   {
+    "id": "ad29ae780d82",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "Wheelock's 1.26 million-square-foot commercial project is expected to be completed in 2028! With nearly 40% of the floor area dedicated to data centers, will Tung Chung become a new commercial hub?",
+    "date": "2026-11-24",
+    "first_reported": "2026-11-24",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Lantau / Airport",
+    "size_txt": "126萬呎",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Data Centre"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPZ3oybElRYmY5RkZEdFNGbFQzel9TYjFUbjNKUmJXQzNvNTd3eS1zR3ktLWZXZS1NU1k1Y1ctTWVkTUNYdk5QTGZBbUJUWUNZM24zVzlNLVpJZXVZaDVvNDBSQk5HUU5xS0t3VkJXMGQtb3hOVTNpQllTeXhGYnJ4SHBJby03RlU1b0tWZ3E2akNEeV9oakZUaHN5NU92YmI4MWtnT0Y0LXZlUVkzZ1gyTnZUb0VIYUxsb0FCMFhWSThobE4yV095ZVVZVTZkVklWNDVSVTBiemUyTWxFSGpqeXh6Nk1Ed050d19PYXdDVzVMaDBaREUxclg5MXIxNmM1ZTBKR1Vtb01QNkZjSzRrNURGOGVmOHlVR0dUTjZjNnNPQVVaR2hkbHp4MWFJWWFJMDVkcXdtWW5hQWJlcU9JczdZakFuWVVldk00RmZzbWx4MHFQUUNSMFY1Rkg5ZTBKS1pVSGZRVVAybXFJaGh2S0gxZFAzQ0lPWERBTnkzUkNDNnF0UVh5VEhpaFl6MFhfOGQ1c3BHczljd3l5eWdPQlNwMjFvQmhtaEJKNUJ5YXRjUTNNZDNfYVp4d3NRSzFVNzZWVnVJNDRQQVFpYVJXN2d1NA?oc=5",
+      "title": "Wheelock's 1.26 million-square-foot commercial project is expected to be completed in 2028! With nearly 40% of the floor area dedicated to data centers, will Tung Chung become a new commercial hub?",
+      "date": "2026-11-24",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 7,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Large space (1,260,000 sq ft) (+2)"
+    ],
+    "features": [
+     "area:Lantau / Airport",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "華懋126萬呎商業項目料2028年落成！近4成樓面作數據中心 東涌將成新商業重鎮？",
+    "first_seen": "2026-12-09T14:53:25+08:00",
+    "is_new": true
    },
    {
     "id": "ded54d2563a5",
@@ -22008,7 +22087,7 @@
      },
      {
       "name": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxONXJHbGxLeFc2T3hLQUFBTXpER3p1VjF0RTl3THlneHhpUU5OMnRDa1pmUHNOOWtvYkg4LWlMcmtXaE5WcWRoeHA5clZhUHVwdV9OVXJua18telo3cWJuNnlpaTc3djBKNHdPX0xSU1FWcnV5dU1GMEE5QXRRLWFhdWRHVHVycEp4RlFSbXQ5WXVaNUhucGFab0xmSlZWeks5VVgyamFndlBNbUlBYURZaGRwd2Q2QjYxTkJrVk8yY2pjaGtTWUJfYmhLU2M4OGphV29HdF9kQjR4a3FtRnNlbHpUMmZRaEhHWm1Gd2wxUGZKQVphTm96Ynd5b3pGRFFUaW5RTEtDNkZnYjFlck1KT2J1NFlKNFlsaVU5T1pWODFBU2NndkY3YTJRcEs3dzVaWnV6dXIzNS1VWURDb2Y3cGxUcWZHWVU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSFZ0OGdqTlR4bE03ajRJZE4yTUh4dE1UZWpKLWhoS1Jta2s4TWM4TzQ0clpWd1UycWR5ZDl4d0VlNGdsZy1Ma180OVktQXo3dXMyWm5JWjFCQlF5TElJYjhzWHFJRVhQSjlFZXNfTWRuaTV5cHlOMlJaZFNuWVVlYUExRXNyTlVrZHMyelZsaW5MRlJ1M1JEZDF0S2xOY3BaNnpManY1UHdRQ1NJX0ZXT1JBT3kyWXVwN2dIVlhhMEt1WkZ2clR0a0Q0Z3paeDhMT2E3YzJkRVdIUzV1TFNjS21TTG5SUVh6bzhheEo5QkdaWnlLSUZNTkdSVHJxUjhybno5WjlJYkNIOHludzlMSTcyZTM0MGl6Tk5tclU0SXBIdmZtbkRLM0ZmTXBKYzE4UVByOVdKdzJuMS1wVlRr?oc=5",
       "title": "Alibaba Cloud's Hong Kong customer base surpasses 65,000, with plans to expand its data center in Hong Kong.",
       "date": "2026-11-17",
       "user_source": ""
@@ -22340,65 +22419,6 @@
     ],
     "headline_zh": "阿里雲計劃在港增建數據中心",
     "first_seen": "2026-12-03T12:05:08+08:00",
-    "is_new": false
-   },
-   {
-    "id": "992142952ffa",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "U.S. Closes Southeast Asia Loophole for AI Chips. China Accuses U.S. of Deviating from Consensus. Washington's New Move to Strengthen Export Controls Aims to Prevent Access to High-End Computing Power via Overseas Data Centers.",
-    "date": "2026-11-18",
-    "first_reported": "2026-11-18",
-    "month": "2026-11",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "Data Centre"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxQYzcyOXM5djBGYmxSSVRwOWdTZXJ0My1EdVM1eHpPMXgzbVdUNVJwMG03REVYZ2oxU01tLWRTNTBtZmx0Tzd6Ui1ST2RlLU4xY19NWlltSXBWaFVsZzhKNEwtUnlUcXNqT3U3WHA0TG5aZTV2ODdhRm9ac0RDR3pHWm9iY1YtbC1STENITDhsNnA3dkRvZFRvcHlJcTh0b202LVpKa3M1QVgwYzFKazh3c0ZkTHJWRF9aeW05ZURMX0FnVzczRl9fczZmRHVlNXc4RllBNlRpUDd3ZFJqeC03SWJiekUwX1U4TDZ5VXVWdDczcWxtdHJHRF9CY1NRZEprZC1hZGthbFJxTGtZbDdDVENhUUV1T1JSUnlfUl9jelA4V055WkZ6YUQ1aVhiZElSZWxQSHlKbGh6dzA3SUk2R015ZUNON3FwOVRKZWxKNGEzQWNJcVAtclI5NldPVW5hLXJFa2pqNVo2cGk1Snhpb1RmV0RSQjIyX21yUDU1eFpxLU9vQl9naU1INTlCanQwSVhidUNmS0J3cUlEX2pENVVyMkg1V1ZkY21kN2cySXlyMjNtV3BvYlhQT2txajRfX21IV191ZTM5NXdISHI3MjdZaklUOUdHS0FWZjJPdGh1YkZaYUxmbE9nSFAxY3hSY2d2UFJ4dmRjcjdCWHNBeGhqUHdqa3Q3VUozS3RRVXlMWEN5TjU3NUR3WEtxLXp4UnpmUW55N3dvRkZNb252LVhCLVNtTF9lUnNMRUlnTUhiWUI5YVZyNmhRLV81Q1lhbDdFRFNIWEhNUXEzYlJOa2V3LWZ6ZFJaWFE?oc=5",
-      "title": "U.S. Closes Southeast Asia Loophole for AI Chips. China Accuses U.S. of Deviating from Consensus. Washington's New Move to Strengthen Export Controls Aims to Prevent Access to High-End Computing Power via Overseas Data Centers.",
-      "date": "2026-11-18",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "美堵AI晶片東南亞漏洞 華斥背離共識 華府新招加強出口管制 阻借道海外數據中心獲高階算力",
-    "first_seen": "2026-12-05T11:42:41+08:00",
     "is_new": false
    },
    {
@@ -22855,6 +22875,67 @@
     "is_new": false
    },
    {
+    "id": "bb6f7de99701",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Major infrastructure",
+    "headline": "Northern Link｜Government Adopts Rail-Plus-Property Model; Full Line to Open by 2034 at the Latest, with a Budget of 86.2 Billion",
+    "date": "2026-11-10",
+    "first_reported": "2026-11-10",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "862億",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Education & Government",
+     "Facility Management & Real Estate"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the government / MTR / Airport Authority project owner, main contractors and consultants.",
+     "Watch the tender schedule for security and ELV packages; register interest with the main contractors.",
+     "Offer construction-phase guarding, patrol and temporary CCTV; position for the operational security contract.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPRlhUUHVseGRkQ2lTMEVuWTZ2d3NkLVVoNTc5YnF3T0t4LUJ4VmNzeVkzeTlxcFNwT1lCdUVFVnBDY1ZwRXdLcktuNVRva0lIdW1NYU9CZkM2WU1obE5PSmN3Q2hxX1RwQUhCRlJreGRIY2VQY216LUJBc1hIUTZxbVYxay0yZTVubGRieUpERXBHcV9NOWxKTkNUZDNla1ZyaVRiM3hweWpwY3ZwT0VNblB3WU9YRlhaaTZYcVV6U0o1enJWRElMVVFqVEpReGhWUWhpLThsZ3g0WEJ0R3FDeERvZTZqM0wybW83Y2NMYi1BRWxhazdYckNWc0VIY05xVXBjSlVsVEs2cDNhZC1wOHlpaU1kSTdMWjhiRWFCbXpNZUpqRHk5VjhMNlg3WU9rZ3hVYW1TRzNXMmhYRkhnSUprVE9UYVlHS2RwUkllcmE5NS1KYWV5MUVqdVhjYUZMTmNtV2ZBTUR4T29HSmNBeDlWTU05Y2dDU00ycWtpZ003OXFFdXlQeGM4TjZaTjJnUGlvVVllcw?oc=5",
+      "title": "Northern Link｜Government Adopts Rail-Plus-Property Model; Full Line to Open by 2034 at the Latest, with a Budget of 86.2 Billion",
+      "date": "2026-11-10",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Major infrastructure (+3)",
+     "Large value (862億) (+2)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Major infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "北環線｜政府採鐵路加物業模式 最遲2034年全線開通 預算862億",
+    "first_seen": "2026-12-03T12:19:46+08:00",
+    "is_new": false
+   },
+   {
     "id": "0f9d7d2f71ff",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -22915,11 +22996,11 @@
     "is_new": false
    },
    {
-    "id": "bb6f7de99701",
+    "id": "d4b296b0b8b7",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
-    "category": "Major infrastructure",
-    "headline": "Northern Link｜Government Adopts Rail-Plus-Property Model; Full Line to Open by 2034 at the Latest, with a Budget of 86.2 Billion",
+    "category": "Data centre / AI infrastructure",
+    "headline": "Gazing at the Sea and Discussing the Way | The Current State of China's Artificial Intelligence Data Center Construction - A Discussion",
     "date": "2026-11-10",
     "first_reported": "2026-11-10",
     "month": "2026-11",
@@ -22927,27 +23008,27 @@
     "building": "",
     "area": "Hong Kong (district not stated)",
     "size_txt": "",
-    "value_txt": "862億",
+    "value_txt": "",
     "sectors": [
      "Infrastructure & Construction",
-     "Education & Government",
-     "Facility Management & Real Estate"
+     "Data Centre",
+     "AI & Technology"
     ],
     "sector": "Infrastructure & Construction",
     "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
     "pitch": "",
     "actions": [
-     "Identify the government / MTR / Airport Authority project owner, main contractors and consultants.",
-     "Watch the tender schedule for security and ELV packages; register interest with the main contractors.",
-     "Offer construction-phase guarding, patrol and temporary CCTV; position for the operational security contract.",
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
      "Update Status after each contact."
     ],
     "links": [],
     "sources": [
      {
-      "name": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPRlhUUHVseGRkQ2lTMEVuWTZ2d3NkLVVoNTc5YnF3T0t4LUJ4VmNzeVkzeTlxcFNwT1lCdUVFVnBDY1ZwRXdLcktuNVRva0lIdW1NYU9CZkM2WU1obE5PSmN3Q2hxX1RwQUhCRlJreGRIY2VQY216LUJBc1hIUTZxbVYxay0yZTVubGRieUpERXBHcV9NOWxKTkNUZDNla1ZyaVRiM3hweWpwY3ZwT0VNblB3WU9YRlhaaTZYcVV6U0o1enJWRElMVVFqVEpReGhWUWhpLThsZ3g0WEJ0R3FDeERvZTZqM0wybW83Y2NMYi1BRWxhazdYckNWc0VIY05xVXBjSlVsVEs2cDNhZC1wOHlpaU1kSTdMWjhiRWFCbXpNZUpqRHk5VjhMNlg3WU9rZ3hVYW1TRzNXMmhYRkhnSUprVE9UYVlHS2RwUkllcmE5NS1KYWV5MUVqdVhjYUZMTmNtV2ZBTUR4T29HSmNBeDlWTU05Y2dDU00ycWtpZ003OXFFdXlQeGM4TjZaTjJnUGlvVVllcw?oc=5",
-      "title": "Northern Link｜Government Adopts Rail-Plus-Property Model; Full Line to Open by 2034 at the Latest, with a Budget of 86.2 Billion",
+      "name": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FbHotUmM4UkZhY25fN2JNMWs3a3RPN2xTamYyZ1ZtU1pEanBKWXZZbERqaklNNzk3d2JKTU9hblIxXzI2YnAyVDhUNExuSjRPenExM2FrSzVFaDBVNlBXb2laQXRDa1I4U2xCS0FXYlRnSHBTTDZJ?oc=5",
+      "title": "Gazing at the Sea and Discussing the Way | The Current State of China's Artificial Intelligence Data Center Construction - A Discussion",
       "date": "2026-11-10",
       "user_source": ""
      }
@@ -22960,19 +23041,18 @@
      4
     ],
     "reasons": [
-     "AI infrastructure & property: Major infrastructure (+3)",
-     "Large value (862億) (+2)",
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
      "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
     ],
     "features": [
      "area:Hong Kong (district not stated)",
-     "category:Major infrastructure",
+     "category:Data centre / AI infrastructure",
      "kind:infra",
      "named:no",
      "sector:Infrastructure & Construction"
     ],
-    "headline_zh": "北環線｜政府採鐵路加物業模式 最遲2034年全線開通 預算862億",
-    "first_seen": "2026-12-03T12:19:46+08:00",
+    "headline_zh": "觀海論道｜中國人工智能數據中心建設現況- 來論",
+    "first_seen": "2026-12-05T11:42:41+08:00",
     "is_new": false
    },
    {
@@ -23209,6 +23289,65 @@
     ],
     "headline_zh": "輝達H200傳60萬顆滯留香港 中國AI算力需求卡在進口許可",
     "first_seen": "2026-12-03T12:19:46+08:00",
+    "is_new": false
+   },
+   {
+    "id": "8545929a3f96",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Major development / new building",
+    "headline": "Kerry Wins Bid for Fo Guang Street Residential Site for Over HK$4.3 Billion, 34% Higher Than the Second-Highest Bid",
+    "date": "2026-11-06",
+    "first_reported": "2026-11-06",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "43億",
+    "sectors": [
+     "Infrastructure & Construction"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the developer, main contractor and security / ELV consultant before the security package is tendered.",
+     "Offer construction-site guarding, mobile patrol and temporary CCTV with remote viewing now.",
+     "Track completion: future occupiers and the property manager are the next route in for building security.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "明報財經網",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxON3haenNGb2xzZWhKejdyaUMzUFZraE4wenlEWjNhQ0xPTkFQV0VaV3JnNzhPSHhuVHBIVnV5WlYzQk4zWEhBQWhvb29TZVMtV1YybmhLM25rV0Nmc19yOFBrTGVFOUlGVkxmc1RXVUpvS1YyYWJ1NWRnTzE4N0xyMnFYVE5YVWw1bkkzNWRuVVpoZFpjR0RvbjZOU1dXcVQ3UFk4Z09Nb0xhdE5KcDJmTzg0b3NqNkxMTXh5NW9tSHdyMkt2dDZ4eVV0dGR4dmR6VkNUcUcxR2JtRnJOaHB3RWFlQ0h4ZndpV2pLMFlHYzJqT0R0V3hkd0YxbmtVNGRjMkVXdS1kVWF6WmVZUzQ1empPWEhwLW9idFM1Tkd5dHlpakU2V2Y2Zng0MEQ?oc=5",
+      "title": "Kerry Wins Bid for Fo Guang Street Residential Site for Over HK$4.3 Billion, 34% Higher Than the Second-Highest Bid",
+      "date": "2026-11-06",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Major development / new building (+3)",
+     "Large value (43億) (+2)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Major development / new building",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "嘉里逾43億中標佛光街住宅地 高次標34%",
+    "first_seen": "2026-12-07T23:52:41+08:00",
     "is_new": false
    },
    {
@@ -23979,72 +24118,6 @@
     "is_new": false
    },
    {
-    "id": "2c9e2f36b270",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Major development / new building",
-    "headline": "Land Sales Plan 丨 960 units in Shek Mun to be launched this quarter, with the annual supply already exceeding the target",
-    "date": "2026-10-15",
-    "first_reported": "2026-10-15",
-    "month": "2026-10",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the developer, main contractor and security / ELV consultant before the security package is tendered.",
-     "Offer construction-site guarding, mobile patrol and temporary CCTV with remote viewing now.",
-     "Track completion: future occupiers and the property manager are the next route in for building security.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSnJWRmo0SW9QWlFKWGNjU0NmdTRlQnB5dU5FVmVWSkxVZk93S1hSTGVwdllULU1qZi1UNlZNNFRsVFQ5ZnFwWUlHMmEwTmZvRXlKekpUTlE2aUFkT0J6RjlTZXFnZlpDLVJQdmk5bWlWUjExdnRMQWpSczJiNkxVM0ZSRnJtbnREZ2Z3b1U5MEUtZmNfRVlUVUVULS0zR0FBYVVubGpYSnJ4eUFZWGFVS2VDX1A2c3dMZTM3bnNJQm5KbkY4SHRfTlVvLThwZ2ozbkhDYVIzNmExajNVeUdRZERrUTQzSl9pWWNscXdHcEw1OW9GR0h2U0dJaU9MMFBSX3kwSFp2NE9Sb1FhcEh3OWlWTXFWeWJLcEt4NmF1OHdETGotOVBBQ25JRjZnOWR3SVpreHFnUENhdVpOUHFsa1gyMno5RW43d3U4RjRybjlEanpSM3hPWFN0RGNfbnc?oc=5",
-      "title": "Land Sales Plan 丨 960 units in Shek Mun to be launched this quarter, with the annual supply already exceeding the target",
-      "date": "2026-10-15",
-      "user_source": ""
-     },
-     {
-      "name": "橙新聞",
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPbHVlYndNNlJXWGRVcHJidFRDVzZ3dFJsejdVbTJNMG40QTh5NzJYaktSRWFPcS1iMG1LelBZX2RIOGo3NHJLX3JLU0Npa0gzeTdIVDlyNzNfeTU4dlZNT0dFbHd1S2tCSFBQZ040WVJKZGg2NmZZV0t5eWZmejkzd19qMjgwMEZmSGxYSTY0YUY3aVZMSGtXNTR5Rms2b0J0OGV4SjBJWG4wR0w0eW8tbzVvWHFfdjRHWm1rYV9IdHVXT092M2EybnJNck83eGxKV2lYT2x3WW9QdlZPclAwRER1LTduZFVTdkhMMzI1TkVmaVdhZWZTek9wbzNHUmlKMXZ1S0R0SXpKVHZqcWFoX0V2RTZEazNZTWx3c19SQmJfUjRWOS01clhuNDJiSmdVb0UwZGxBM0MzanJ2YWNZU3doSUdfUWd4QkJ2VW04eE0zRXJRM1B5bV9OTmRUQV9SR1p4MDdNRE0yVWZuY253cjRTVWVYc2ExM2tnOUJqNjd2dGJqRU1MR3FueFdPbFV4WkhBamZySjV1N3dN?oc=5",
-      "title": "Land Sales Plan 丨 This quarter's launch of the Shek Mun residential site involves 960 units. The supply for the first three quarters has already exceeded the full-year target.",
-      "date": "2026-10-15",
-      "user_source": ""
-     }
-    ],
-    "verification": "Corroborated by 2 outlets",
-    "score": 5,
-    "level": "MEDIUM",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Major development / new building (+3)",
-     "Reported by 2 outlets (+1)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Major development / new building",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "賣地計劃丨本季推石門地涉960伙 全年供應已超標",
-    "first_seen": "2026-12-07T23:52:41+08:00",
-    "is_new": false
-   },
-   {
     "id": "02a217e1f246",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -24416,7 +24489,7 @@
      "sector:Logistics & Supply Chain"
     ],
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "31585111aa2e",
@@ -24513,8 +24586,8 @@
     "links": [],
     "sources": [
      {
-      "name": "Kosmo Online",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObEc3dWNlcmREM1FfS1EtUm1qcU1CenBUYmJtTW44YU9Ddk85NXpoVjh2cHJwZkZ1N3dDZWVxN3VDQUNmSzl3LW5QMkJZZjRKSG9fSy03ejlhTnp6dWdvWGxCaFZadFRMa2lhemp2czZZNWotZDBkbEM1aXJ5N3JIRFZaLVB6MnJIRUt2ZklCUXRVRDlUZDRGX0wzbV9peEpXWlB3alNjQlpFUjdDNk9KX0hmaGJXLWNacy1kRHpxRW9rNUktRGpLcUlwdXo2Rzg0c3IzbEV2ZjhneTll?oc=5",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEY5MkJHcHN4NWNKRERxanlZT2p3RnYzWm9wYWdJeUxOQnE2SGVJdHJFQ25xbWo1bnZOMmJ5OWswMjdGMFlJc2IzTEFlQ0VyWFBWZWp6cWFscXdwamJ4QzhXbVFYSVdNNDFaaHZzX01vWFV6aTlxdVlkeEs2c3JWVTVpcUpWWndOall5R3FXVW1mYUhXME0xOHVXUFpCeHM?oc=5",
       "title": "Uni-China Group and Brookfield Celebrate Grand Opening of Jointly Invested TAHUHU Tsing Yi Logistics Centre",
       "date": "2026-12-07",
       "user_source": ""
@@ -24571,14 +24644,14 @@
     "sources": [
      {
       "name": "信報網站",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMUpwTXk4OGhrZkY3TEw1YWN1VnRKLWxPY0lzUldRWENJdjBMa2hZaHFyeFZlNTlnNHBCTFRtR3hJQ2w2NXhQRFU4Tm5KTjBDSDVnSDc1bVo2dXAtU1ZhZmVlQWtVYmhMTmI0QktJbHFjSFVObE16WUQ2Rno3dTBVZDRWbnVTZDJxTmtDUjdMNlVEQnpOdVNkelpmN1l4MFctTzZlMEtNOEVuUkxzRHdpOWdFOEJlRkNySEh3YTRuM3BtZHVRcUpKT2NVd0FVdTF1M09uYW1BU1hpZGJrRGZKMzNRUTdzRkc1eWhwd19NNGhLRElzSmZUTGdZeUF1MlpMdFp2TFhueU96alBqZTM0aHhLUFh2N013TGNtcXdXR0dWeFNIUk9fbkdOYWgxYUVXS3Jsd3FDTlhoZWR3dmtsZndTa3BmX3dzUnBpZi1JNU91SDVmZTJwbnNadVJWZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNa191aVhuN0JjaElqTlZkUkpod0FpMWVfN3V1b3R2WG9TUVF3Mjk2LUduYXY3aHFQWWRmTEdMTmZTVl9RbnI3bFdmWUU5eG01WWNZYmc4STRUYkRIYU0xNUVUM2JIUm5rckNsZlE1T041bUFQZm5LTUxaa2sxWGFjcjdXanN0TlBkdmF3eXpxeXcxVDh0QkdjdldRc0Q1ckRQNTZ2SmVvUDlBOFd4bWdHQUl1bkNSTmJnNk9ZVzE2Y3lqTVAyRkZwcEhwbFFIMUJuVWdodVVHRXk2Q0JLZWpzN2NPTlFyRVZLb0NXOWlfSUVGU01tUi1lZEJpdHdzUHlaS0l3NWkzNlVjN0J5N3B5N3FMRWJFekNhMzRFRDYxTDhyWnZFaHdJUms3YUo3ZVpTNG5IazN5Z1BOWXo3YlptZ2QyQmxTM19jQ0lWdlRNbmZIN2RSMkxUZjdxUTAwWlYtY2xHNmtR?oc=5",
       "title": "TAHUHU Tsing Yi Logistics Center Opens: Hong Kong's First 6S Standard Seamless Cold Chain Facility",
       "date": "2026-12-07",
       "user_source": ""
      },
      {
       "name": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEJKNVI1TVdfSDJSYTFyd2tkZlFEbHJxWUpaZmZFQm5ueFpXQ2l6MmVudkpsVEJ1eHBFdUlmR3RMeXhiU2xQMmtpbDdnM0UzMUVoWm14VFJleWdYeDBpOHJYbjI0ZUdJa2dOallDY19BbHV4a0t4dG5hT1RhYTBlQldhbl92QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdHdyS09naXZpT3ExV1pfU2NkcU5MNUlQczh5Y1l3UVBaWXoteGYxajN0MGtSQk5yQ2pYTGJBWS1lX1R6dG5UZ0ZCSGZ0OHJQc0E3cWs5dk4xNEgtMUZ4WThkYzk5MVNtWlhZRXZ0Uk5oaXpYTl9fZTJnbGNza25QMkptRzZqUQ?oc=5",
       "title": "The opening of the TAHUHU Tsing Yi Logistics Center, jointly invested in by Jiantai and Brookfield Asset Management, marks Hong Kong's first 6S-standard seamless cold chain facility.",
       "date": "2026-12-07",
       "user_source": ""
@@ -24610,6 +24683,64 @@
      "sector:Logistics & Supply Chain"
     ],
     "headline_zh": "TAHUHU青衣物流中心開幕 香港首個6S標準無縫冷鏈設施",
+    "first_seen": "2026-12-08T15:46:37+08:00",
+    "is_new": false
+   },
+   {
+    "id": "8f9bd490b96f",
+    "kind": "logistics",
+    "theme_label": "Logistics",
+    "category": "Logistics / industrial development",
+    "headline": "Centaly Property: The Northern Metropolis Development Drives Upward Potential, with Continued Acquisitions of Entire Industrial Buildings in the New Territories",
+    "date": "2026-12-07",
+    "first_reported": "2026-12-07",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Logistics & Supply Chain"
+    ],
+    "sector": "Logistics & Supply Chain",
+    "who": "Operations director and security / loss-prevention manager of the logistics operator; developer / landlord asset manager",
+    "pitch": "",
+    "actions": [
+     "Identify the operator or developer and when the facility opens or changes hands.",
+     "Contact operations / security management: yard and dock access control, perimeter CCTV and intruder alarms with SOC response.",
+     "Offer guarding and mobile patrol bundled with technology (integrated guarding + tech), plus cargo / supply-chain risk intelligence.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "大紀元時報香港",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaHVwdGhVRklYWUpxVmdLTGNXQ3ZyT3JOeXZPaVVWeF9zcUdWc01CWmhzYjVlVkVWeWoxX1hlX0RPTjl1TTZqZGNacTBkWnFOY3JEbGdaVkZPWWZwZ084?oc=5",
+      "title": "Centaly Property: The Northern Metropolis Development Drives Upward Potential, with Continued Acquisitions of Entire Industrial Buildings in the New Territories",
+      "date": "2026-12-07",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 5,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "Logistics: Logistics / industrial development (+4)",
+     "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Logistics / industrial development",
+     "kind:logistics",
+     "named:no",
+     "sector:Logistics & Supply Chain"
+    ],
+    "headline_zh": "中原：北都發展帶動升值潛力​​ 新界區全幢工廈續獲承接",
     "first_seen": "2026-12-08T15:46:37+08:00",
     "is_new": false
    },
@@ -25163,6 +25294,64 @@
     "is_new": false
    },
    {
+    "id": "ea566ea76cec",
+    "kind": "luxury",
+    "theme_label": "Luxury new stores",
+    "category": "Luxury store opening / relocation / refurbishment",
+    "headline": "7-Eleven leases Russell Street store, set to open as early as next month. The property, which previously housed a large store from the ground floor to the 3rd floor, was leased to a luxury brand 12 years ago.",
+    "date": "2026-11-19",
+    "first_reported": "2026-11-19",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Luxury & HNW Goods"
+    ],
+    "sector": "Luxury & HNW Goods",
+    "who": "Brand retail / store operations director, regional loss-prevention head, the mall's security & operations manager",
+    "pitch": "",
+    "actions": [
+     "Identify the brand's retail operations / loss-prevention lead and the landlord's mall security manager.",
+     "Get the fit-out and opening timeline: security design is fixed early in a store fit-out.",
+     "Pitch luxury retail protection: CCTV with analytics, access control, high-grade intruder alarms with SOC response, trained guarding and VIP / launch-event security.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "明報財經網",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQeEp0dEpoaGx5R0ROQU9uX3hrdWhaYnoyTTB5QlU4c3pYQ1FVZ094cER0bUt6X1JObEhHVHc4NThnZEI4TlU2YnptaUlCVGJFZGxZaTZzZTRkVTN6a0FURmVYUnQySmRDQm1lay05ZlMyY0wxeDlYQzlHYWxmZmJib1NqYTY2ekpqUHktdzdoOGM5SGlhd29XWnVYMEszelcyVU9pd01CcExTZE9aQmtiNlBsX2xLR1J5d1ZudnRndFpCQjJCdjU1Mi1Cd2g0aEpTV1pweElnaDd5RGpySEdONHYzMkhtN2NvZ1hybF9sQ2lZMF9UQzlwV3ZzYUoyQUhfS245ajh1TU5ndFE5V2lvUi01M2NITlZ4ZXByRmlGYVZDb2oxNE9vQ1lvVVo4TFhSQjgxZFl1M24xcTBDeEpBTFNMLXoxV09nWHR5bUFlS1QyWVI1V0xZb3U2S0FfMVZpWGl1eHg0ZFl2aHRpRWdoU05wa0QzWVNiM2xpUkl6ZTVSWE8tVWVUMmFYRERocUl0R0l4RWRBZDlqSzRlQ0dUQkRsa2ZtR3d0aGlDWE1yc3QyV3lSRloxMHNXZzdiTFVRY0JB?oc=5",
+      "title": "7-Eleven leases Russell Street store, set to open as early as next month. The property, which previously housed a large store from the ground floor to the 3rd floor, was leased to a luxury brand 12 years ago.",
+      "date": "2026-11-19",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 5,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "Luxury new stores: Luxury store opening / relocation / refurbishment (+4)",
+     "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Luxury store opening / relocation / refurbishment",
+     "kind:luxury",
+     "named:no",
+     "sector:Luxury & HNW Goods"
+    ],
+    "headline_zh": "7-11租羅素街舖最快下月開業曾為地下至3樓巨舖12年前租予奢侈品牌",
+    "first_seen": "2026-12-07T23:52:41+08:00",
+    "is_new": false
+   },
+   {
     "id": "172de1ae3cf4",
     "kind": "luxury",
     "theme_label": "Luxury new stores",
@@ -25268,6 +25457,13 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWljR3R3M3A0Um1HZl9WOXFtUGhtSjhXV2N4Y3pRNWlYQTBFeDJQUVdheWtxSHpCdjgxS044eHpvNzVQUF9aY2ppZFhCY3pHaXVudVhRRHJxcDU4OWp5TGI2M1N5S1czamVxUXhVLWdVM25XWURza0t1TldXZ0wxUmRuRzlOcWJQN0FzdFNqQzVaekk?oc=5",
       "title": "Emperor opens first Rolex flagship in Hong Kong",
       "date": "2026-11-10",
+      "user_source": ""
+     },
+     {
+      "name": "ELLE HK",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43eDZMU21ySkpMQldGWFM4LVNMS1hBQVl2eUU2R19zMG5mN0VkNXBuTFVkc1h5MDBoZEU2SHhfQ3FWWUR3bGpod1lpNmU1REFpTFBwa0VlVFZ6ampLcWJGNTJPQlRQQmxPTXJQT3B5dmxMTngtX21icTE4TQ?oc=5",
+      "title": "Nicholas Tse makes an appearance at the opening ceremony of the Rolex flagship store in Hong Kong! Who among Millennials hasn't bought Chrome Hearts from the \"Godfather of MK\"?",
+      "date": "2026-11-11",
       "user_source": ""
      },
      {
@@ -25614,7 +25810,7 @@
      "sector:Security & Safety"
     ],
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "50037c0c1259",
@@ -25700,7 +25896,7 @@
     ],
     "headline_zh": "資料外泄｜私隱專員公署發布使用社交媒體新指引 籲分享資料前三思",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "f421ef64d60e",
@@ -25757,7 +25953,7 @@
     ],
     "headline_zh": "私隱公署新指引應對資料外洩事故 籲留意平台用個人資料訓練AI",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "cee24cd253b2",
@@ -25814,7 +26010,64 @@
     ],
     "headline_zh": "私隱署推社媒指引 防AI盜用資料",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
+   },
+   {
+    "id": "f8ad21e3a622",
+    "kind": "security",
+    "theme_label": "Security industry news",
+    "category": "Legislation / licensing / privacy",
+    "headline": "Privacy Commissioner's guidelines call for caution in the use of social media and messaging apps amid rising cyberattack risks",
+    "date": "2026-12-08",
+    "first_reported": "2026-12-08",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Security & Safety"
+    ],
+    "sector": "Security & Safety",
+    "who": "Account managers, security consultants and the clients most exposed to the topic",
+    "pitch": "",
+    "actions": [
+     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
+     "Brief account managers and operations on the impact on Securitas services and client requirements.",
+     "Send affected clients a short advisory and offer a compliance review.",
+     "Update Status once shared."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxORUVHTmhZWWRDSC1uc3dPS04tZE0wUkRXdjlhMTJXNl9ua3Q4ZmhVTTE4QmxTNWZfRFV5UDVINXYyZlVyM2FUQ1pVcmFLQ1hib2xWTTg1X1VCMmNtNnFwYzhELU5faDFOUno5dmNTWmVoZWkwdE9YN3VvN0tscERsLUlMcDBiazI5TjVTdXBqUldKVVBXY2VCQlFLa2FON3VnMFR0amNUOTh0WjdGdGNGenNjSUpQSVpQQWQzOWFab2QtTEoxMEZ3X0c3ejZZNm1WelBncnhsVkZkTWo4T1VsdE9zTjRHS0xQbnR4QTYwcDkxLWg5ME4xcFhHTDFDNUc0ZXMxRU5fbl9SajU4WVdqOU8xdEpaOHNtbkN5OE9pSkNpWDFqT0MyNVF4WnlMSlJaTmoyTmlSTjF1NlQ4SW4wbXRqNTk1LVU2ZmNnN01YX3A?oc=5",
+      "title": "Privacy Commissioner's guidelines call for caution in the use of social media and messaging apps amid rising cyberattack risks",
+      "date": "2026-12-08",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 3,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     3
+    ],
+    "reasons": [
+     "Security industry news: Legislation / licensing / privacy (+3)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Legislation / licensing / privacy",
+     "kind:security",
+     "named:no",
+     "sector:Security & Safety"
+    ],
+    "headline_zh": "網攻風險增 私隱公署指引籲慎用社媒通訊軟件",
+    "first_seen": "2026-12-09T05:59:13+08:00",
+    "is_new": false
    },
    {
     "id": "9a04da2b68b3",
@@ -25872,64 +26125,7 @@
     ],
     "headline_zh": "私隱署推新版《社媒指引》 提醒私隱風險創科局夥專家研應對網攻- 港聞",
     "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
-   },
-   {
-    "id": "f8ad21e3a622",
-    "kind": "security",
-    "theme_label": "Security industry news",
-    "category": "Legislation / licensing / privacy",
-    "headline": "Privacy Commissioner's guidelines call for caution in the use of social media and messaging apps amid rising cyberattack risks",
-    "date": "2026-12-08",
-    "first_reported": "2026-12-08",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Security & Safety"
-    ],
-    "sector": "Security & Safety",
-    "who": "Account managers, security consultants and the clients most exposed to the topic",
-    "pitch": "",
-    "actions": [
-     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
-     "Brief account managers and operations on the impact on Securitas services and client requirements.",
-     "Send affected clients a short advisory and offer a compliance review.",
-     "Update Status once shared."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxORUVHTmhZWWRDSC1uc3dPS04tZE0wUkRXdjlhMTJXNl9ua3Q4ZmhVTTE4QmxTNWZfRFV5UDVINXYyZlVyM2FUQ1pVcmFLQ1hib2xWTTg1X1VCMmNtNnFwYzhELU5faDFOUno5dmNTWmVoZWkwdE9YN3VvN0tscERsLUlMcDBiazI5TjVTdXBqUldKVVBXY2VCQlFLa2FON3VnMFR0amNUOTh0WjdGdGNGenNjSUpQSVpQQWQzOWFab2QtTEoxMEZ3X0c3ejZZNm1WelBncnhsVkZkTWo4T1VsdE9zTjRHS0xQbnR4QTYwcDkxLWg5ME4xcFhHTDFDNUc0ZXMxRU5fbl9SajU4WVdqOU8xdEpaOHNtbkN5OE9pSkNpWDFqT0MyNVF4WnlMSlJaTmoyTmlSTjF1NlQ4SW4wbXRqNTk1LVU2ZmNnN01YX3A?oc=5",
-      "title": "Privacy Commissioner's guidelines call for caution in the use of social media and messaging apps amid rising cyberattack risks",
-      "date": "2026-12-08",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 3,
-    "level": "MEDIUM",
-    "thresholds": [
-     6,
-     3
-    ],
-    "reasons": [
-     "Security industry news: Legislation / licensing / privacy (+3)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Legislation / licensing / privacy",
-     "kind:security",
-     "named:no",
-     "sector:Security & Safety"
-    ],
-    "headline_zh": "網攻風險增 私隱公署指引籲慎用社媒通訊軟件",
-    "first_seen": "2026-12-09T05:59:13+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "24421e5732e0",
@@ -25992,6 +26188,63 @@
      "sector:Security & Safety"
     ],
     "headline_zh": "時事全方位｜修訂私隱條例(一)",
+    "first_seen": "2026-12-03T12:05:08+08:00",
+    "is_new": false
+   },
+   {
+    "id": "e1f98d2ded9f",
+    "kind": "security",
+    "theme_label": "Security industry news",
+    "category": "Legislation / licensing / privacy",
+    "headline": "Privacy Commissioner states that the cybersecurity of some large companies \"may not meet the standards.\" Proposed amendments to the Privacy Ordinance include mandatory reporting and administrative fines - Hong Kong News",
+    "date": "2026-12-01",
+    "first_reported": "2026-12-01",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Security & Safety"
+    ],
+    "sector": "Security & Safety",
+    "who": "Account managers, security consultants and the clients most exposed to the topic",
+    "pitch": "",
+    "actions": [
+     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
+     "Brief account managers and operations on the impact on Securitas services and client requirements.",
+     "Send affected clients a short advisory and offer a compliance review.",
+     "Update Status once shared."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "點新聞",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SXFtcjFseXZtX29kQ1FyMExoNEVxckNtdy00Q2YwaGJrcWNjTnVXY1hibU9jTHloZkk1cDZBZVpCVkhnTkp1Um9KOW5Zc1VQUEg5YkhUbEhicEIyakxxdGlHR1ZCNE9FUUw2dTlGQ3ZBdGlmX3kzM0F3?oc=5",
+      "title": "Privacy Commissioner states that the cybersecurity of some large companies \"may not meet the standards.\" Proposed amendments to the Privacy Ordinance include mandatory reporting and administrative fines - Hong Kong News",
+      "date": "2026-12-01",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 3,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     3
+    ],
+    "reasons": [
+     "Security industry news: Legislation / licensing / privacy (+3)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Legislation / licensing / privacy",
+     "kind:security",
+     "named:no",
+     "sector:Security & Safety"
+    ],
+    "headline_zh": "私隱專員批部分大企資安「未必合格」 私隱條例擬設強制通報及行政罰款- 港聞",
     "first_seen": "2026-12-03T12:05:08+08:00",
     "is_new": false
    },
@@ -26430,64 +26683,6 @@
     "is_new": false
    },
    {
-    "id": "dd5aed4f2815",
-    "kind": "security",
-    "theme_label": "Security industry news",
-    "category": "Legislation / licensing / privacy",
-    "headline": "【Emily】Smart Glasses Privacy Guidelines Urge Hospitals to Avoid Use in Changing Rooms",
-    "date": "2026-10-28",
-    "first_reported": "2026-10-28",
-    "month": "2026-10",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Security & Safety",
-     "Healthcare & Life Sciences"
-    ],
-    "sector": "Security & Safety",
-    "who": "Account managers, security consultants and the clients most exposed to the topic",
-    "pitch": "",
-    "actions": [
-     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
-     "Brief account managers and operations on the impact on Securitas services and client requirements.",
-     "Send affected clients a short advisory and offer a compliance review.",
-     "Update Status once shared."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNa0h3TlFKb1pGamhlZXd2RXBIS3JyblBKV0E0OTFxWUpteUxSYndxdGQyUjFzTXdSaWhCQVY3dFdscEU4WUlOMWhHS2dMbnJ6WDVrQUtGeGNBdS1hZlVCSThmcEZJRHJ3a1dsUEViNXo5c0JyUmxGd0NrNGdueWw5WnI4MzZORm5Ca21QemhlM200djI1X3E1NXV2c2ZhMEs4XzVFb0xnTjRyZDNQNFZVTlVyM3o0TUVHVFVIcms5ajEzcHN2OUdYQ0h4OFhiV0dkMzFoVi1YS2lHOUx1a2dMY2NIT1RyUmdHLXdIMFRZaGlObU1Fc2ZqcDJmLUxYOUNNMWlXMHVLcjRNQVhzMGpjNjRIZklNZDNpMXF1cm84Wl9heXFKdzljR2FuZVBWTWlyWU5nbTNwSFRRbzBfSFdTNUhIMXFvNHAtaVFNbWdyOVRzbnNBVDZ0VHZtNWZHZnVDZHFWV2JMNnlYanlQbmow?oc=5",
-      "title": "【Emily】Smart Glasses Privacy Guidelines Urge Hospitals to Avoid Use in Changing Rooms",
-      "date": "2026-10-28",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 3,
-    "level": "MEDIUM",
-    "thresholds": [
-     6,
-     3
-    ],
-    "reasons": [
-     "Security industry news: Legislation / licensing / privacy (+3)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Legislation / licensing / privacy",
-     "kind:security",
-     "named:no",
-     "sector:Security & Safety"
-    ],
-    "headline_zh": "【Emily】智能眼鏡私隱指引 籲醫院更衣室咪用",
-    "first_seen": "2026-12-03T12:25:38+08:00",
-    "is_new": false
-   },
-   {
     "id": "ddf477ac4ac2",
     "kind": "security",
     "theme_label": "Security industry news",
@@ -26884,7 +27079,7 @@
    "group": "Events",
    "name": "AmCham HK events",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "group": "Events",
@@ -26896,7 +27091,7 @@
    "group": "Events",
    "name": "BritCham HK events",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "group": "Events",
@@ -26957,13 +27152,13 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" leases floors tower",
    "ok": true,
-   "count": 50
+   "count": 48
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office \"moves to\" Central OR \"Island East\" OR \"Kowloon East\" OR \"West Kowloon\" OR Admiralty OR \"Quarry Bay\"",
    "ok": true,
-   "count": 47
+   "count": 45
   },
   {
    "group": "Property",
@@ -26975,19 +27170,19 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office lease \"sq ft\"",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office relocation",
    "ok": true,
-   "count": 69
+   "count": 70
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" relocates headquarters tower",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "group": "Property",
@@ -27017,7 +27212,7 @@
    "group": "Property",
    "name": "News search (EN): asianinvestor.net",
    "ok": true,
-   "count": 56
+   "count": 58
   },
   {
    "group": "Property",
@@ -27035,7 +27230,7 @@
    "group": "Property",
    "name": "News search (EN): campaignasia.com",
    "ok": true,
-   "count": 61
+   "count": 63
   },
   {
    "group": "Property",
@@ -27137,7 +27332,7 @@
    "group": "Property",
    "name": "News search (EN): therealdeal.com",
    "ok": true,
-   "count": 100
+   "count": 98
   },
   {
    "group": "Property",
@@ -27155,7 +27350,7 @@
    "group": "Property",
    "name": "News search (EN): w.media",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "group": "Property",
@@ -27185,7 +27380,7 @@
    "group": "Property",
    "name": "News search (中文): etnet.com.hk",
    "ok": true,
-   "count": 26
+   "count": 29
   },
   {
    "group": "Property",
@@ -27227,7 +27422,7 @@
    "group": "Property",
    "name": "News search (中文): now.com",
    "ok": true,
-   "count": 85
+   "count": 87
   },
   {
    "group": "Property",
@@ -27269,19 +27464,19 @@
    "group": "Property",
    "name": "News search (中文): 億購 商廈 OR 寫字樓 OR 工廈",
    "ok": true,
-   "count": 60
+   "count": 54
   },
   {
    "group": "Property",
    "name": "News search (中文): 商廈 樓層 成交 億",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "group": "Property",
    "name": "News search (中文): 寫字樓 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 72
+   "count": 73
   },
   {
    "group": "Property",
@@ -27293,7 +27488,7 @@
    "group": "Property",
    "name": "News search (中文): 承租 寫字樓 樓面 總部",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "group": "Property",
@@ -27317,7 +27512,7 @@
    "group": "Property",
    "name": "News search (中文): 註冊處資料顯示 買家 有限公司",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "group": "Property",
@@ -27341,7 +27536,7 @@
    "group": "Property",
    "name": "News search (中文): 香港 寫字樓 搬遷",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "group": "Property",
@@ -27359,7 +27554,7 @@
    "group": "Transactions",
    "name": "Centaline Commercial transaction register",
    "ok": true,
-   "count": 2367
+   "count": 2349
   },
   {
    "group": "Transactions",
@@ -27377,49 +27572,49 @@
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" \"data centre\" OR \"data center\"",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" AI computing centre OR supercomputing",
    "ok": true,
-   "count": 65
+   "count": 68
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" airport OR MTR OR stadium OR \"Kai Tak\" project c",
    "ok": true,
-   "count": 69
+   "count": 68
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" commercial development project site",
    "ok": true,
-   "count": 61
+   "count": 59
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" land sale site awarded OR tender",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" new building completion OR \"topping out\" tower",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 人工智能 算力中心 香港",
    "ok": true,
-   "count": 46
+   "count": 45
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 北部都會區 項目 發展",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "group": "Topic news",
@@ -27437,25 +27632,25 @@
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 新田科技城",
    "ok": true,
-   "count": 84
+   "count": 83
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 機管局 OR 港鐵 工程 項目",
    "ok": true,
-   "count": 64
+   "count": 65
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 賣地 商業 香港",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 重建 商業項目 香港",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "group": "Topic news",
@@ -27467,73 +27662,73 @@
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" cold storage OR \"cold chain\" facility",
    "ok": true,
-   "count": 50
+   "count": 45
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" industrial building development OR redevelopment",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" warehouse OR \"logistics centre\" OR \"logistics hu",
    "ok": true,
-   "count": 63
+   "count": 62
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 倉庫 OR 貨倉 香港 租用 OR 購入 OR 落成",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 冷庫 OR 冷鏈 香港",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 工廈 重建 OR 發展 香港",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 物流中心 香港 新",
    "ok": true,
-   "count": 68
+   "count": 70
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 物流園 OR 物流樞紐 香港",
    "ok": true,
-   "count": 40
+   "count": 41
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" boutique opens \"Canton Road\" OR Central OR \"Caus",
    "ok": true,
-   "count": 67
+   "count": 66
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" jewellery OR watch store opens",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" luxury flagship store opens OR reopens",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): luxury brand \"Hong Kong\" store relocate OR renovation OR ref",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "group": "Topic news",
@@ -27545,31 +27740,31 @@
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 名牌 旗艦店 開幕 香港",
    "ok": true,
-   "count": 67
+   "count": 69
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 奢侈品 店舖 進駐 廣東道 OR 中環 OR 銅鑼灣",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 旗艦店 翻新 OR 重開 香港",
    "ok": true,
-   "count": 25
+   "count": 28
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 珠寶 OR 鐘錶 新店 開幕 香港",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" \"critical infrastructure\" law OR ordinance",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "group": "Topic news",
@@ -27587,7 +27782,7 @@
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" privacy commissioner CCTV OR data",
    "ok": true,
-   "count": 72
+   "count": 71
   },
   {
    "group": "Topic news",
@@ -27611,13 +27806,13 @@
    "group": "Topic news",
    "name": "Security industry news search (中文): 劫案 OR 爆竊 OR 盜竊 金舖 OR 珠寶 OR 貨倉",
    "ok": true,
-   "count": 69
+   "count": 68
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 工程合約 批出 香港",
    "ok": true,
-   "count": 65
+   "count": 66
   },
   {
    "group": "Topic news",
@@ -27629,13 +27824,13 @@
    "group": "Topic news",
    "name": "Security industry news search (中文): 閉路電視 OR 人臉識別 OR 天眼 香港",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 關鍵基礎設施 條例",
    "ok": true,
-   "count": 52
+   "count": 46
   }
  ],
  "sectors": [

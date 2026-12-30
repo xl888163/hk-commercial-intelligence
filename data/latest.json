@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:51:21+08:00",
+ "generated": "2026-12-30T20:03:43+08:00",
  "property_days": 90,
  "events": [
   {
@@ -66,68 +66,272 @@
    "is_new": false
   },
   {
-   "id": "f4d7782fcede",
+   "id": "5e338f5dc65f",
    "kind": "event",
-   "name": "Navigating US National Security Controls in Cross-Border Deals: A Washington Perspective",
-   "start": "2027-01-14",
+   "name": "Hong Kong International Stationery and School Supplies Fair",
+   "start": "2027-01-11",
    "end": "2027-01-14",
    "month": "2027-01",
    "months": [
     "2027-01"
    ],
-   "time": "14 Jan 2027 | 04:30 PM - 05:30 PM",
-   "venue": "Davis Polk Hong Kong office",
-   "area": "Hong Kong (district not stated)",
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
    "sectors": [
-    "Security & Safety"
+    "Manufacturing & Consumer Goods",
+    "Education & Government"
    ],
-   "sector": "Security & Safety",
-   "access": "Chamber registration (member / guest)",
-   "audience": "Chamber members & guests",
-   "category": "Chamber event",
-   "organiser": "AmCham HK",
-   "organiser_url": "",
-   "contact_phone": "",
-   "contact_email": "",
+   "sector": "Education & Government",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "https://home.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
    "lead_types": [
-    "Prospect networking",
-    "Partner & market intel"
+    "Prospect networking"
    ],
-   "who": "Security system integrators & vendors (partners), end-user security managers visiting; competitors (market intel)",
-   "pitch": "Partner with integrators on guarding + technology bundles; scout new CCTV / access tech; meet end-user security managers",
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
    "actions": [
-    "Book through the chamber by 7 Jan 2027 (member rate if Securitas is a member).",
-    "Target in the room: Security system integrators & vendors (partners), end-user security managers visiting; competitors (market intel).",
-    "Pitch: Partner with integrators on guarding + technology bundles; scout new CCTV / access tech; meet end-user security managers.",
+    "Register as a trade visitor on the organiser's site by 4 Jan 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Campus estates & security offices, school administrators, public-facility managers. Book 3-5 meetings.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
     "Follow up within 3 working days after 14 Jan 2027 and log contacts here."
    ],
    "sources": [
     {
-     "name": "AmCham HK events",
-     "url": "https://amchamhk.glueup.com/event/203446"
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkstationeryfair/en"
     }
    ],
    "verification": "Official listing",
-   "score": 4,
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Education & Government (+2)",
+    "Several target sectors present (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Education & Government",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "19b33a15ef46",
+   "kind": "event",
+   "name": "HKTDC Hong Kong Baby Products Fair",
+   "start": "2027-01-11",
+   "end": "2027-01-14",
+   "month": "2027-01",
+   "months": [
+    "2027-01"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "Manufacturing & Consumer Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "https://home.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses",
+   "pitch": "Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 4 Jan 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses. Book 3-5 meetings.",
+    "Pitch: Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 14 Jan 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkbabyfair/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
    "level": "LOW",
    "thresholds": [
     7,
     5
    ],
    "reasons": [
-    "Buyers in a Securitas sector: Security & Safety (+5)",
-    "Team feedback on similar items: -0.4 level on average across 39 re-ratings (-1)"
+    "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
-    "access:Chamber registration (member / guest)",
-    "area:Hong Kong (district not stated)",
+    "access:Trade only",
+    "area:Wan Chai",
     "kind:event",
-    "lead:Partner & market intel",
     "lead:Prospect networking",
-    "sector:Security & Safety",
-    "venue:other"
+    "sector:Manufacturing & Consumer Goods",
+    "venue:major"
    ],
-   "first_seen": "2026-12-03T12:05:08+08:00",
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "8fafd65bb2d0",
+   "kind": "event",
+   "name": "HKTDC Hong Kong Toys & Games Fair",
+   "start": "2027-01-11",
+   "end": "2027-01-14",
+   "month": "2027-01",
+   "months": [
+    "2027-01"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "Manufacturing & Consumer Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "https://home.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses",
+   "pitch": "Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 4 Jan 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses. Book 3-5 meetings.",
+    "Pitch: Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 14 Jan 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hktoyfair/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Manufacturing & Consumer Goods",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "a3d73a0f0552",
+   "kind": "event",
+   "name": "Education & Careers Expo",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "month": "2027-01",
+   "months": [
+    "2027-01"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Education & Government"
+   ],
+   "sector": "Education & Government",
+   "access": "Not stated in listing",
+   "audience": "Business / investors (InvestHK listing)",
+   "category": "Business event",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
+   "actions": [
+    "Register / plan attendance by 14 Jan 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Campus estates & security offices, school administrators, public-facility managers. Book 3-5 meetings.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
+    "Follow up within 3 working days after 24 Jan 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "InvestHK events (HKSAR Gov)",
+     "url": "https://www.investhk.gov.hk/en/events/education-careers-expo-2027/"
+    },
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkeducationexpo/en"
+    }
+   ],
+   "verification": "Official listing · 2 sources",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Education & Government (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Not stated in listing",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Education & Government",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-15T06:51:41+08:00",
    "is_new": false
   },
   {
@@ -141,19 +345,20 @@
     "2027-01"
    ],
    "time": "",
-   "venue": "",
-   "area": "Hong Kong (district not stated)",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
    "sectors": [
-    "Finance & Professional Services"
+    "Finance & Professional Services",
+    "Education & Government"
    ],
    "sector": "Finance & Professional Services",
-   "access": "Not stated in listing",
-   "audience": "Business / investors (InvestHK listing)",
-   "category": "Business event",
-   "organiser": "",
-   "organiser_url": "",
-   "contact_phone": "",
-   "contact_email": "",
+   "access": "By registration",
+   "audience": "By Registration",
+   "category": "Exhibition / conference",
+   "organiser": "The Government of the Hong Kong Special Administrative Region of the People's Republic of China / Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.org",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "aff@hktdc.org",
    "lead_types": [
     "Prospect networking",
     "Senior networking"
@@ -162,35 +367,43 @@
    "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
    "actions": [
     "Register / plan attendance by 19 Jan 2027.",
-    "Target in the room: Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms.",
+    "Before the fair, shortlist exhibitors and visitors from: Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms. Book 3-5 meetings.",
     "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
     "Follow up within 3 working days after 27 Jan 2027 and log contacts here."
    ],
    "sources": [
     {
+     "name": "HKCEC event calendar",
+     "url": "http://www.asianfinancialforum.com"
+    },
+    {
      "name": "InvestHK events (HKSAR Gov)",
      "url": "https://www.investhk.gov.hk/en/events/asian-financial-forum-2027/"
     }
    ],
-   "verification": "Official listing",
-   "score": 5,
-   "level": "MEDIUM",
+   "verification": "Official listing · 2 sources",
+   "score": 7,
+   "level": "HIGH",
    "thresholds": [
     7,
     5
    ],
    "reasons": [
     "Buyers in a Securitas sector: Finance & Professional Services (+3)",
-    "Senior decision-makers in the room (+2)"
+    "Several target sectors present (+1)",
+    "Senior decision-makers in the room (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
    ],
    "features": [
-    "access:Not stated in listing",
-    "area:Hong Kong (district not stated)",
+    "access:By registration",
+    "area:Wan Chai",
     "kind:event",
     "lead:Prospect networking",
     "lead:Senior networking",
     "sector:Finance & Professional Services",
-    "venue:other"
+    "venue:major"
    ],
    "first_seen": "2026-10-13T23:38:54+08:00",
    "is_new": false
@@ -266,6 +479,620 @@
    "is_new": false
   },
   {
+   "id": "0ed31baa5a99",
+   "kind": "event",
+   "name": "The 125th Hong Kong Wedding Fair",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Retail & Consumer"
+   ],
+   "sector": "Retail & Consumer",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "Hongkong-Asia Exhibition (Holdings) Ltd",
+   "organiser_url": "http://www.hka.com.hk",
+   "contact_phone": "(852) 2591 9823",
+   "contact_email": "hkexhi@hka.com.hk",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Retail operations & loss-prevention heads, mall operators",
+   "pitch": "Loss-prevention officers, CCTV analytics, intruder alarms with SOC response, mobile patrol",
+   "actions": [
+    "Register / plan attendance by 5 Feb 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Retail operations & loss-prevention heads, mall operators. Book 3-5 meetings.",
+    "Pitch: Loss-prevention officers, CCTV analytics, intruder alarms with SOC response, mobile patrol.",
+    "Event-security lead: contact Hongkong-Asia Exhibition (Holdings) Ltd ((852) 2591 9823 / hkexhi@hka.com.hk, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 14 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "http://www.wedding-show.com.hk"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Retail & Consumer (+3)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.5 level on average across 71 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Retail & Consumer",
+    "venue:major"
+   ],
+   "name_zh": "The 125th Hong Kong Wedding Fair (第125屆香港結婚節暨情人節婚纱展)",
+   "first_seen": "2026-12-20T14:42:53+08:00",
+   "is_new": false
+  },
+  {
+   "id": "6dea8e62299b",
+   "kind": "event",
+   "name": "2027 Baby Show in Spring & Child Growth Education Expo",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods",
+    "Education & Government"
+   ],
+   "sector": "Education & Government",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "Eugene International Limited",
+   "organiser_url": "http://www.eugenegroup.com.hk",
+   "contact_phone": "(852) 2811 4522",
+   "contact_email": "info@eugenegroup.com.hk",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
+   "actions": [
+    "Register / plan attendance by 12 Feb 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Campus estates & security offices, school administrators, public-facility managers. Book 3-5 meetings.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
+    "Event-security lead: contact Eugene International Limited ((852) 2811 4522 / info@eugenegroup.com.hk, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 21 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.eugenegroup.com.hk/bbexpo/"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Education & Government (+2)",
+    "Several target sectors present (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Education & Government",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-24T06:53:13+08:00",
+   "is_new": false
+  },
+  {
+   "id": "dcb858ce4427",
+   "kind": "event",
+   "name": "18th Asian GHI Conference",
+   "start": "2027-02-23",
+   "end": "2027-02-25",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "MA Exhibitions - Ground Handling International",
+   "organiser_url": "https://www.groundhandling.com",
+   "contact_phone": "",
+   "contact_email": "conferences@groundhandling.com",
+   "lead_types": [
+    "Senior networking"
+   ],
+   "who": "Senior executives (C-suite, COOs, GMs) across industries",
+   "pitch": "Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 16 Feb 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Senior executives (C-suite, COOs, GMs) across industries. Book 3-5 meetings.",
+    "Pitch: Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals.",
+    "Follow up within 3 working days after 25 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://asia.groundhandling.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Senior decision-makers in the room (+2)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.4 level on average across 49 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Senior networking",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-10T06:37:43+08:00",
+   "is_new": false
+  },
+  {
+   "id": "355af4c927f4",
+   "kind": "event",
+   "name": "Vegetarian Food Asia 2027",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Hospitality, Food & Tourism"
+   ],
+   "sector": "Hospitality, Food & Tourism",
+   "access": "Trade & public",
+   "audience": "Trade and Public",
+   "category": "Exhibition / conference",
+   "organiser": "Baobab Tree Event Management Co., Ltd.",
+   "organiser_url": "https://www.baobab-tree-event.com/",
+   "contact_phone": "(852) 3520 3617",
+   "contact_email": "veg@baobab-tree-event.com",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Hotel security & engineering directors, F&B group operations heads",
+   "pitch": "Guarding, CCTV, back-of-house access control, event security",
+   "actions": [
+    "Register / plan attendance by 19 Feb 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Hotel security & engineering directors, F&B group operations heads. Book 3-5 meetings.",
+    "Pitch: Guarding, CCTV, back-of-house access control, event security.",
+    "Event-security lead: contact Baobab Tree Event Management Co., Ltd. ((852) 3520 3617 / veg@baobab-tree-event.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 28 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "http://www.vegfoodasiahk.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Hospitality, Food & Tourism (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade & public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Hospitality, Food & Tourism",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "9b1f5c906c16",
+   "kind": "event",
+   "name": "Vitality Living Asia 2027",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Trade & public",
+   "audience": "Trade and Public",
+   "category": "Exhibition / conference",
+   "organiser": "Baobab Tree Event Management Co., Ltd.",
+   "organiser_url": "https://www.baobab-tree-event.com/",
+   "contact_phone": "(852) 3520 3617",
+   "contact_email": "vla@baobab-tree-event.com",
+   "lead_types": [
+    "Event-security lead"
+   ],
+   "who": "Organiser's event / operations manager",
+   "pitch": "Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection",
+   "actions": [
+    "Register / plan attendance by 19 Feb 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Organiser's event / operations manager. Book 3-5 meetings.",
+    "Pitch: Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection.",
+    "Event-security lead: contact Baobab Tree Event Management Co., Ltd. ((852) 3520 3617 / vla@baobab-tree-event.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 28 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.vlivingasia.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 46 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade & public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "49a6714d3d4f",
+   "kind": "event",
+   "name": "GRADE10 FEST 2027",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "month": "2027-02",
+   "months": [
+    "2027-02"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "GRADE 10 EVENTS LIMITED",
+   "organiser_url": "https://grade10.com",
+   "contact_phone": "",
+   "contact_email": "info@grade10.com",
+   "lead_types": [
+    "Event-security lead"
+   ],
+   "who": "Organiser's event / operations manager",
+   "pitch": "Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection",
+   "actions": [
+    "Register / plan attendance by 20 Feb 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Organiser's event / operations manager. Book 3-5 meetings.",
+    "Pitch: Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection.",
+    "Event-security lead: contact GRADE 10 EVENTS LIMITED (info@grade10.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 28 Feb 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://grade10.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.5 level on average across 50 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-29T06:59:33+08:00",
+   "is_new": false
+  },
+  {
+   "id": "fc81949f3058",
+   "kind": "event",
+   "name": "HKTDC Hong Kong International Jewellery Show",
+   "start": "2027-03-04",
+   "end": "2027-03-08",
+   "month": "2027-03",
+   "months": [
+    "2027-03"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Luxury & HNW Goods"
+   ],
+   "sector": "Luxury & HNW Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking",
+    "HNW clients & artwork protection",
+    "Exhibitor & organiser partnership"
+   ],
+   "who": "Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks",
+   "pitch": "Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 25 Feb 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks. Book 3-5 meetings.",
+    "Pitch: Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices.",
+    "Partnership: ask Hong Kong Trade Development Council about official security partner / sponsor packages, and offer exhibitors booth security, high-value item guarding and alarm/CCTV for the show period.",
+    "Follow up within 3 working days after 8 Mar 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkjewellery/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 8,
+   "level": "HIGH",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Luxury & HNW Goods (+5)",
+    "Exhibitors / organiser are potential partners (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 65 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Exhibitor & organiser partnership",
+    "lead:HNW clients & artwork protection",
+    "lead:Prospect networking",
+    "sector:Luxury & HNW Goods",
+    "venue:major"
+   ],
+   "name_zh": "HKTDC Hong Kong International Jewellery Show (香港貿發局香港國際珠寶展)",
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "420a08d7781c",
+   "kind": "event",
+   "name": "Hong Kong International Film & TV Market (FILMART)",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "month": "2027-03",
+   "months": [
+    "2027-03"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "filmart@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Senior executives (C-suite, COOs, GMs) across industries",
+   "pitch": "Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 8 Mar 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Senior executives (C-suite, COOs, GMs) across industries. Book 3-5 meetings.",
+    "Pitch: Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals.",
+    "Follow up within 3 working days after 18 Mar 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://hkfilmart.hktdc.com/conference/hkfilmart/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "4b3697baa646",
+   "kind": "event",
+   "name": "ART BASEL",
+   "start": "2027-03-25",
+   "end": "2027-03-27",
+   "month": "2027-03",
+   "months": [
+    "2027-03"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Luxury & HNW Goods"
+   ],
+   "sector": "Luxury & HNW Goods",
+   "access": "Trade & public",
+   "audience": "Trade and Public",
+   "category": "Exhibition / conference",
+   "organiser": "MCH Group Asia Limited",
+   "organiser_url": "https://www.artbasel.com/",
+   "contact_phone": "(852) 3575 8510",
+   "contact_email": "",
+   "lead_types": [
+    "Prospect networking",
+    "HNW clients & artwork protection",
+    "Exhibitor & organiser partnership",
+    "Event-security lead"
+   ],
+   "who": "Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks",
+   "pitch": "Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices",
+   "actions": [
+    "Register / plan attendance by 18 Mar 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks. Book 3-5 meetings.",
+    "Pitch: Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices.",
+    "Event-security lead: contact MCH Group Asia Limited ((852) 3575 8510, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Partnership: ask MCH Group Asia Limited about official security partner / sponsor packages, and offer exhibitors booth security, high-value item guarding and alarm/CCTV for the show period.",
+    "Follow up within 3 working days after 27 Mar 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.artbasel.com/hong-kong"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 8,
+   "level": "HIGH",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Luxury & HNW Goods (+5)",
+    "Exhibitors / organiser are potential partners (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade & public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Exhibitor & organiser partnership",
+    "lead:HNW clients & artwork protection",
+    "lead:Prospect networking",
+    "sector:Luxury & HNW Goods",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-25T10:40:49+08:00",
+   "is_new": false
+  },
+  {
    "id": "78fdfa2d21f3",
    "kind": "event",
    "name": "Art Basel Hong Kong",
@@ -338,6 +1165,737 @@
    "is_new": false
   },
   {
+   "id": "84cfd8624024",
+   "kind": "event",
+   "name": "HKTDC Hong Kong Electronics Fair (Spring Edition)",
+   "start": "2027-04-13",
+   "end": "2027-04-16",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "AI & Technology",
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "AI & Technology",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Workplace / office managers and COOs of tech firms, labs and scale-ups",
+   "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 6 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Workplace / office managers and COOs of tech firms, labs and scale-ups. Book 3-5 meetings.",
+    "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
+    "Follow up within 3 working days after 16 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkelectronicsfairse/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: AI & Technology (+1)",
+    "Several target sectors present (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:AI & Technology",
+    "venue:major"
+   ],
+   "name_zh": "HKTDC Hong Kong Electronics Fair (Spring Edition) (香港貿發局香港春季電子產品展)",
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "03064cb89213",
+   "kind": "event",
+   "name": "InnoEX (Hong Kong International Innovation and Technology Expo)",
+   "start": "2027-04-13",
+   "end": "2027-04-16",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "AI & Technology"
+   ],
+   "sector": "AI & Technology",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Workplace / office managers and COOs of tech firms, labs and scale-ups",
+   "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 6 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Workplace / office managers and COOs of tech firms, labs and scale-ups. Book 3-5 meetings.",
+    "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
+    "Follow up within 3 working days after 16 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/innoex/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: AI & Technology (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:AI & Technology",
+    "venue:major"
+   ],
+   "name_zh": "InnoEX (香港國際創科展)",
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "9e9cf8c3fc69",
+   "kind": "event",
+   "name": "\"OnChain Finance\" Hong Kong Web3 Festival 2027 \"OnChain Finance\" 2027香港Web3嘉年華",
+   "start": "2027-04-19",
+   "end": "2027-04-21",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Finance & Professional Services"
+   ],
+   "sector": "Finance & Professional Services",
+   "access": "By registration",
+   "audience": "By Registration",
+   "category": "Exhibition / conference",
+   "organiser": "Wanxiang Blockchain & HashKey Group",
+   "organiser_url": "?filter_keyword=&field_event_start_date_value=%2B0%20day&field_event_end_date_value=%2B1%20year&page=2",
+   "contact_phone": "",
+   "contact_email": "w3@blockchainlabs.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
+   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
+   "actions": [
+    "Register / plan attendance by 12 Apr 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms. Book 3-5 meetings.",
+    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
+    "Follow up within 3 working days after 21 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.web3festival.org/hongkong2027"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Finance & Professional Services (+3)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.4 level on average across 60 re-ratings (-1)"
+   ],
+   "features": [
+    "access:By registration",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Finance & Professional Services",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-29T12:17:19+08:00",
+   "is_new": false
+  },
+  {
+   "id": "9c42c9598352",
+   "kind": "event",
+   "name": "Fashion InStyle",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Retail & Consumer"
+   ],
+   "sector": "Retail & Consumer",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Retail operations & loss-prevention heads, mall operators",
+   "pitch": "Loss-prevention officers, CCTV analytics, intruder alarms with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 20 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Retail operations & loss-prevention heads, mall operators. Book 3-5 meetings.",
+    "Pitch: Loss-prevention officers, CCTV analytics, intruder alarms with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 30 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/fashioninstyle/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 5,
+   "level": "MEDIUM",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Retail & Consumer (+3)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.5 level on average across 68 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Retail & Consumer",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "dfa6562e8f44",
+   "kind": "event",
+   "name": "DeLuxe PrintPack Hong Kong",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "Manufacturing & Consumer Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses",
+   "pitch": "Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 20 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses. Book 3-5 meetings.",
+    "Pitch: Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 30 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/deluxeprintpackhk/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Manufacturing & Consumer Goods",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "7869d26ae139",
+   "kind": "event",
+   "name": "HKTDC Hong Kong Gifts & Premium Fair",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "Manufacturing & Consumer Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses",
+   "pitch": "Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 20 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses. Book 3-5 meetings.",
+    "Pitch: Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 30 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkgiftspremiumfair/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Manufacturing & Consumer Goods",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "786408d86163",
+   "kind": "event",
+   "name": "Hong Kong International Printing & Packaging Fair",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Manufacturing & Consumer Goods"
+   ],
+   "sector": "Manufacturing & Consumer Goods",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses",
+   "pitch": "Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 20 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Hong Kong-based brand owners, distributors and trading houses with showrooms or warehouses. Book 3-5 meetings.",
+    "Pitch: Showroom & warehouse CCTV, intruder alarm with SOC response, mobile patrol.",
+    "Follow up within 3 working days after 30 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/hkprintpackfair/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Manufacturing & Consumer Goods (+1)",
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Manufacturing & Consumer Goods",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "2a6dfb5f5097",
+   "kind": "event",
+   "name": "Home InStyle",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "month": "2027-04",
+   "months": [
+    "2027-04"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Trade only",
+   "audience": "Trade",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Trade Development Council",
+   "organiser_url": "http://www.hktdc.com",
+   "contact_phone": "(852) 1830 668",
+   "contact_email": "exhibitions@hktdc.org",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Senior executives (C-suite, COOs, GMs) across industries",
+   "pitch": "Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals",
+   "actions": [
+    "Register as a trade visitor on the organiser's site by 20 Apr 2027; bring business cards and a MySecuritas demo.",
+    "Before the fair, shortlist exhibitors and visitors from: Senior executives (C-suite, COOs, GMs) across industries. Book 3-5 meetings.",
+    "Pitch: Securitas integrated security (people + technology + MySecuritas); Risk Intelligence for multinationals.",
+    "Follow up within 3 working days after 30 Apr 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hktdc.com/event/homeinstyle/en"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Trade-only: B2B buyers, not consumers (+1)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "HKTDC flagship fair (+1)",
+    "Team feedback on similar items: -0.4 level on average across 62 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-01T19:00:32+08:00",
+   "is_new": false
+  },
+  {
+   "id": "fea79ec883a2",
+   "kind": "event",
+   "name": "World Health Summit Regional Meeting 2027, Hong Kong, China",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "month": "2027-05",
+   "months": [
+    "2027-05"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Healthcare & Life Sciences"
+   ],
+   "sector": "Healthcare & Life Sciences",
+   "access": "By registration",
+   "audience": "By Registration",
+   "category": "Exhibition / conference",
+   "organiser": "Li Ka Shing Faculty of Medicine, HKU (HKU Med)",
+   "organiser_url": "https://www.med.hku.hk",
+   "contact_phone": "",
+   "contact_email": "whsrm2027@hku.hk",
+   "lead_types": [
+    "Prospect networking",
+    "Senior networking"
+   ],
+   "who": "Hospital, clinic and laboratory facility & security heads",
+   "pitch": "Restricted-area access control, CCTV, guarding, duress / panic alarms",
+   "actions": [
+    "Register / plan attendance by 30 Apr 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Hospital, clinic and laboratory facility & security heads. Book 3-5 meetings.",
+    "Pitch: Restricted-area access control, CCTV, guarding, duress / panic alarms.",
+    "Follow up within 3 working days after 9 May 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.whshongkong2027.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Healthcare & Life Sciences (+2)",
+    "Senior decision-makers in the room (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.4 level on average across 59 re-ratings (-1)"
+   ],
+   "features": [
+    "access:By registration",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "lead:Senior networking",
+    "sector:Healthcare & Life Sciences",
+    "venue:major"
+   ],
+   "first_seen": "2026-11-14T10:32:34+08:00",
+   "is_new": false
+  },
+  {
+   "id": "983b210abb2d",
+   "kind": "event",
+   "name": "Hong Kong Illustration and Creative Show 12",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "month": "2027-05",
+   "months": [
+    "2027-05"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "Hiuyeung International Limited",
+   "organiser_url": "http://www.hiuyeung.com",
+   "contact_phone": "(852) 6775 5629",
+   "contact_email": "contact@hiuyeung.com",
+   "lead_types": [
+    "Event-security lead"
+   ],
+   "who": "Organiser's event / operations manager",
+   "pitch": "Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection",
+   "actions": [
+    "Register / plan attendance by 30 Apr 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Organiser's event / operations manager. Book 3-5 meetings.",
+    "Pitch: Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection.",
+    "Event-security lead: contact Hiuyeung International Limited ((852) 6775 5629 / contact@hiuyeung.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 9 May 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://illustrationcreativeshow.com/"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.5 level on average across 50 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "sector:Other",
+    "venue:major"
+   ],
+   "name_zh": "Hong Kong Illustration and Creative Show 12 (香港插畫及文創展12)",
+   "first_seen": "2026-12-20T14:42:53+08:00",
+   "is_new": false
+  },
+  {
+   "id": "0d6c774b8c11",
+   "kind": "event",
+   "name": "Global Education Expo 2027",
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "month": "2027-05",
+   "months": [
+    "2027-05"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Education & Government"
+   ],
+   "sector": "Education & Government",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "Amber Education Holding Limited",
+   "organiser_url": "http://www.amberedu.com.hk",
+   "contact_phone": "(852) 2377 7888",
+   "contact_email": "premier@amberedu.com.hk",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
+   "actions": [
+    "Register / plan attendance by 8 May 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Campus estates & security offices, school administrators, public-facility managers. Book 3-5 meetings.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
+    "Event-security lead: contact Amber Education Holding Limited ((852) 2377 7888 / premier@amberedu.com.hk, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 16 May 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "http://www.gee-hk.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Education & Government (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Education & Government",
+    "venue:major"
+   ],
+   "name_zh": "Global Education Expo 2027 (環球教育博覽 2027)",
+   "first_seen": "2026-11-20T11:36:16+08:00",
+   "is_new": false
+  },
+  {
    "id": "e069f02ff167",
    "kind": "event",
    "name": "Affordable Art Fair Hong Kong",
@@ -354,17 +1912,18 @@
     "Luxury & HNW Goods"
    ],
    "sector": "Luxury & HNW Goods",
-   "access": "Not stated in listing",
-   "audience": "Art fair (galleries, collectors)",
-   "category": "Art fair (galleries, collectors)",
-   "organiser": "Affordable Art Fair",
-   "organiser_url": "",
-   "contact_phone": "",
-   "contact_email": "",
+   "access": "Trade & public",
+   "audience": "Trade and Public",
+   "category": "Exhibition / conference",
+   "organiser": "Affordable Art Fair (HK) Limited",
+   "organiser_url": "www.affordableartfair.com",
+   "contact_phone": "(852) 3579 4777",
+   "contact_email": "hongkong@affordableartfair.com",
    "lead_types": [
     "Prospect networking",
     "HNW clients & artwork protection",
-    "Exhibitor & organiser partnership"
+    "Exhibitor & organiser partnership",
+    "Event-security lead"
    ],
    "who": "Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks",
    "pitch": "Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices",
@@ -372,18 +1931,19 @@
     "Register / plan attendance by 13 May 2027.",
     "Before the fair, shortlist exhibitors and visitors from: Collectors and high-net-worth visitors, galleries, auction houses, art logistics & storage firms, jewellery & watch houses, family offices, private banks. Book 3-5 meetings.",
     "Pitch: Artwork & collection protection (high-grade alarms, CCTV, access control for galleries, vaults and private residences), VIP / executive protection, secure exhibition guarding, Pinkerton due diligence for family offices.",
-    "Partnership: ask Affordable Art Fair about official security partner / sponsor packages, and offer exhibitors booth security, high-value item guarding and alarm/CCTV for the show period.",
+    "Event-security lead: contact Affordable Art Fair (HK) Limited ((852) 3579 4777 / hongkong@affordableartfair.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Partnership: ask Affordable Art Fair (HK) Limited about official security partner / sponsor packages, and offer exhibitors booth security, high-value item guarding and alarm/CCTV for the show period.",
     "Follow up within 3 working days after 23 May 2027 and log contacts here."
    ],
    "sources": [
     {
-     "name": "Official event website (date read from page)",
-     "url": "https://affordableartfair.com/fairs/hong-kong/"
+     "name": "HKCEC event calendar",
+     "url": "http://www.affordableartfair.com/fairs/hong-kong"
     }
    ],
    "verification": "Official listing",
-   "score": 6,
-   "level": "MEDIUM",
+   "score": 8,
+   "level": "HIGH",
    "thresholds": [
     7,
     5
@@ -392,12 +1952,14 @@
     "Buyers in a Securitas sector: Luxury & HNW Goods (+5)",
     "Exhibitors / organiser are potential partners (+1)",
     "Large trade exhibition: many exhibitors to prospect (+1)",
-    "Team feedback on similar items: -0.4 level on average across 65 re-ratings (-1)"
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 64 re-ratings (-1)"
    ],
    "features": [
-    "access:Not stated in listing",
+    "access:Trade & public",
     "area:Wan Chai",
     "kind:event",
+    "lead:Event-security lead",
     "lead:Exhibitor & organiser partnership",
     "lead:HNW clients & artwork protection",
     "lead:Prospect networking",
@@ -405,6 +1967,207 @@
     "venue:major"
    ],
    "first_seen": "2026-10-13T00:57:24+08:00",
+   "is_new": false
+  },
+  {
+   "id": "42ad42d495c1",
+   "kind": "event",
+   "name": "ITE Hong Kong 2027 – Comprises The 41st International Travel Expo & The 22nd M.I.C.E. Travel Expo",
+   "start": "2027-06-10",
+   "end": "2027-06-13",
+   "month": "2027-06",
+   "months": [
+    "2027-06"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Hospitality, Food & Tourism"
+   ],
+   "sector": "Hospitality, Food & Tourism",
+   "access": "Trade & public",
+   "audience": "Trade and Public",
+   "category": "Exhibition / conference",
+   "organiser": "TKS Exhibition Services Ltd",
+   "organiser_url": "http://www.itehk.com",
+   "contact_phone": "(852) 3155 0600",
+   "contact_email": "travel@tkshk.com",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Hotel security & engineering directors, F&B group operations heads",
+   "pitch": "Guarding, CCTV, back-of-house access control, event security",
+   "actions": [
+    "Register / plan attendance by 3 Jun 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Hotel security & engineering directors, F&B group operations heads. Book 3-5 meetings.",
+    "Pitch: Guarding, CCTV, back-of-house access control, event security.",
+    "Event-security lead: contact TKS Exhibition Services Ltd ((852) 3155 0600 / travel@tkshk.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 13 Jun 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "http://www.itehk.com"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Hospitality, Food & Tourism (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 61 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Trade & public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Hospitality, Food & Tourism",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-12T01:08:09+08:00",
+   "is_new": false
+  },
+  {
+   "id": "709400cbcd7c",
+   "kind": "event",
+   "name": "Hong Kong Science Fair 2026-2027 and Award Presentation Ceremony",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "month": "2027-06",
+   "months": [
+    "2027-06"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "AI & Technology"
+   ],
+   "sector": "AI & Technology",
+   "access": "Invitation only",
+   "audience": "By Invitation",
+   "category": "Exhibition / conference",
+   "organiser": "Hong Kong Innovation Foundation",
+   "organiser_url": "https://hkif.org.hk/en",
+   "contact_phone": "(852) 9026 3169",
+   "contact_email": "enquiry@hksciencefair.org.hk",
+   "lead_types": [
+    "Prospect networking"
+   ],
+   "who": "Workplace / office managers and COOs of tech firms, labs and scale-ups",
+   "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
+   "actions": [
+    "Request an invitation from the organiser by 19 Jun 2027; check if a client or partner can bring you.",
+    "Before the fair, shortlist exhibitors and visitors from: Workplace / office managers and COOs of tech firms, labs and scale-ups. Book 3-5 meetings.",
+    "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
+    "Follow up within 3 working days after 27 Jun 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hksciencefair.org.hk/"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 3,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: AI & Technology (+1)",
+    "Invitation-only: exclusive access to decision-makers (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Team feedback on similar items: -0.4 level on average across 57 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Invitation only",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Prospect networking",
+    "sector:AI & Technology",
+    "venue:major"
+   ],
+   "first_seen": "2026-11-26T12:14:10+08:00",
+   "is_new": false
+  },
+  {
+   "id": "38301d027807",
+   "kind": "event",
+   "name": "The 33rd Hong Kong International Education and Careers Expo",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "month": "2027-07",
+   "months": [
+    "2027-07"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Education & Government"
+   ],
+   "sector": "Education & Government",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "The Chinese Manufacturers' Association of Hong Kong",
+   "organiser_url": "",
+   "contact_phone": "(852) 3421 2012",
+   "contact_email": "info@hkiee.com.hk",
+   "lead_types": [
+    "Prospect networking",
+    "Event-security lead"
+   ],
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
+   "actions": [
+    "Register / plan attendance by 26 Jun 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Campus estates & security offices, school administrators, public-facility managers. Book 3-5 meetings.",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
+    "Event-security lead: contact The Chinese Manufacturers' Association of Hong Kong ((852) 3421 2012 / info@hkiee.com.hk, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 4 Jul 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hkiee.com.hk/"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Buyers in a Securitas sector: Education & Government (+2)",
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.4 level on average across 67 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "lead:Prospect networking",
+    "sector:Education & Government",
+    "venue:major"
+   ],
+   "first_seen": "2026-10-14T06:51:54+08:00",
    "is_new": false
   },
   {
@@ -544,6 +2307,71 @@
    ],
    "first_seen": "2026-10-13T00:57:24+08:00",
    "is_new": false
+  },
+  {
+   "id": "831e45fe16bb",
+   "kind": "event",
+   "name": "2027 Hong Kong High-End Audio-Visual Show",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "month": "2027-08",
+   "months": [
+    "2027-08"
+   ],
+   "time": "",
+   "venue": "Hong Kong Convention and Exhibition Centre (HKCEC), Wan Chai",
+   "area": "Wan Chai",
+   "sectors": [
+    "Other"
+   ],
+   "sector": "Other",
+   "access": "Public",
+   "audience": "Public",
+   "category": "Exhibition / conference",
+   "organiser": "Far Eastern Music & Audio Enterprises Ltd.",
+   "organiser_url": "https://www.audiotechnique.com",
+   "contact_phone": "(852) 2881 1252",
+   "contact_email": "mag@audiotechnique.com",
+   "lead_types": [
+    "Event-security lead"
+   ],
+   "who": "Organiser's event / operations manager",
+   "pitch": "Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection",
+   "actions": [
+    "Register / plan attendance by 30 Jul 2027.",
+    "Before the fair, shortlist exhibitors and visitors from: Organiser's event / operations manager. Book 3-5 meetings.",
+    "Pitch: Event security: crowd management, bag checks, badge & access control, temporary CCTV, VIP protection.",
+    "Event-security lead: contact Far Eastern Music & Audio Enterprises Ltd. ((852) 2881 1252 / mag@audiotechnique.com, as listed by HKCEC) about guarding, crowd management and badge control for this or the next edition.",
+    "Follow up within 3 working days after 8 Aug 2027 and log contacts here."
+   ],
+   "sources": [
+    {
+     "name": "HKCEC event calendar",
+     "url": "https://www.hkcec.com/en/event-calendar"
+    }
+   ],
+   "verification": "Official listing",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    7,
+    5
+   ],
+   "reasons": [
+    "Large trade exhibition: many exhibitors to prospect (+1)",
+    "Public event at a major venue: event-security lead for the organiser (+2)",
+    "Team feedback on similar items: -0.5 level on average across 50 re-ratings (-1)"
+   ],
+   "features": [
+    "access:Public",
+    "area:Wan Chai",
+    "kind:event",
+    "lead:Event-security lead",
+    "sector:Other",
+    "venue:major"
+   ],
+   "first_seen": "2026-12-10T06:37:43+08:00",
+   "is_new": false
   }
  ],
  "property": [
@@ -625,7 +2453,7 @@
     "sector:Facility Management & Real Estate"
    ],
    "first_seen": "2026-12-30T10:51:21+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d334106bb117",
@@ -903,8 +2731,8 @@
    "id": "dc9d8457ec37",
    "kind": "property",
    "headline": "Stanton Hillier Parker opens Hong Kong office",
-   "date": "2026-12-10",
-   "first_reported": "2026-12-10",
+   "date": "2026-12-11",
+   "first_reported": "2026-12-11",
    "month": "2026-12",
    "company": "Stanton Hillier Parker",
    "types": [
@@ -948,7 +2776,7 @@
      "name": "Green Street News",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1RUMXI5b3QtMk1qRllSNi1kQk1ad0UyMnVXRnJjSktGQ3JReld3b0U5aXlpcElIbl9QUEY5Z0lsV0pIWU9PemtKbmxSM1haRi00aWxjNml5T2tYTExPVEVaR2pGZldBRkRMZGlCNm4tY1ZUZlM4bjl2QXhKaF9IWEg2enEzVHRqRWc?oc=5",
      "title": "Stanton Hillier Parker opens Hong Kong office",
-     "date": "2026-12-10"
+     "date": "2026-12-11"
     }
    ],
    "verification": "Single outlet: open source to confirm",
@@ -1216,6 +3044,78 @@
    "is_new": false
   },
   {
+   "id": "d9f75220e285",
+   "kind": "property",
+   "headline": "AIIB to open HK office under pact signed with Chinese government",
+   "date": "2026-11-22",
+   "first_reported": "2026-11-22",
+   "month": "2026-11",
+   "company": "AIIB",
+   "types": [
+    "New office"
+   ],
+   "type": "New office",
+   "building": "",
+   "landlords": [],
+   "area": "Hong Kong (district not stated)",
+   "grade": "Not stated",
+   "sectors": [
+    "Education & Government"
+   ],
+   "sector": "Education & Government",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Campus estates & security offices, school administrators, public-facility managers",
+   "pitch": "Campus guarding, visitor management, CCTV; track upcoming tenders",
+   "actions": [
+    "Find AIIB's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
+    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
+    "Pitch: Campus guarding, visitor management, CCTV; track upcoming tenders.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=AIIB%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=AIIB%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Standard (HK)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlN0Y3o5SGJCVG9lVDM5cDNaYk9MLWhLQU1aUUp2QUtLakQzY3BkT2VTakU3SF9JSm9yZTQtUFh0MTl3SmZ3aDZybERzcl92T3hXRkVLUjZGYk05aWVVUXU4WlNMempOV1JONXFEZktxcXdBRnhvWFBYdW1iSG5qc295aVNST3ozWHB3Y2tnMmlfMEFaNmM0NjNjRW5WX3pFbURDYlQ4UnJRUjRmYmlGdDJhb2dsUEVHVWc?oc=5",
+     "title": "AIIB to open HK office under pact signed with Chinese government",
+     "date": "2026-11-22"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 1,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "New office opening (+1)"
+   ],
+   "features": [
+    "area:Hong Kong (district not stated)",
+    "grade:Not stated",
+    "kind:property",
+    "move:New office",
+    "sector:Education & Government"
+   ],
+   "first_seen": "2026-11-23T10:55:29+08:00",
+   "is_new": false
+  },
+  {
    "id": "c2c1423f0734",
    "kind": "property",
    "headline": "Asian infrastructure bank to set up office in HK",
@@ -1438,81 +3338,6 @@
    "is_new": false
   },
   {
-   "id": "52daba17b163",
-   "kind": "property",
-   "headline": "Ping An to Move into West Kowloon IGC Next Year | Colliers: Kowloon Station Will Complement Central | Commercial Building Market Conditions",
-   "date": "2026-11-17",
-   "first_reported": "2026-11-17",
-   "month": "2026-11",
-   "company": "Ping An Insurance next year",
-   "types": [
-    "Relocation"
-   ],
-   "type": "Relocation",
-   "building": "IGC",
-   "landlords": [],
-   "area": "Tsim Sha Tsui / West Kowloon",
-   "grade": "Grade A building (named)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "zh",
-   "who": "Landlords' asset & property managers, building management offices, FM companies",
-   "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
-   "actions": [
-    "Find Ping An Insurance next year's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at IGC for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=%E5%B9%B3%E4%BF%9D%E6%98%8E%E5%B9%B4%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=%E5%B9%B3%E4%BF%9D%E6%98%8E%E5%B9%B4%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "am730",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xckMtemg5Qy1QWGJfNjJoX0tJd2FPcW9ZRUVuZVJvZU9RTmI0UGlVM0FxTDAyUzNyQkZTLVd1QUVzMW93MXl3cmJyV285WFV5NXc?oc=5",
-     "title": "Ping An to Move into West Kowloon IGC Next Year | Colliers: Kowloon Station Will Complement Central | Commercial Building Market Conditions",
-     "date": "2026-11-17"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 4,
-   "level": "LOW",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "Move-in: new premises need security systems (+2)",
-    "Grade A building: IGC (+2)"
-   ],
-   "features": [
-    "area:Tsim Sha Tsui / West Kowloon",
-    "grade:Grade A building (named)",
-    "kind:property",
-    "move:Relocation",
-    "sector:Facility Management & Real Estate"
-   ],
-   "company_zh": "平保明年",
-   "headline_zh": "平保明年進駐西九IGC 高力：九龍站將與中環互補｜商廈市況",
-   "first_seen": "2026-11-18T11:45:32+08:00",
-   "is_new": false
-  },
-  {
    "id": "dddf20c58b93",
    "kind": "property",
    "headline": "US asset manager Federated Hermes opens office in Hong Kong",
@@ -1598,6 +3423,81 @@
     "sector:Luxury & HNW Goods"
    ],
    "first_seen": "2026-11-06T07:08:37+08:00",
+   "is_new": false
+  },
+  {
+   "id": "52daba17b163",
+   "kind": "property",
+   "headline": "Ping An to Move into West Kowloon IGC Next Year | Colliers: Kowloon Station Will Complement Central | Commercial Building Market Conditions",
+   "date": "2026-11-17",
+   "first_reported": "2026-11-17",
+   "month": "2026-11",
+   "company": "Ping An Insurance next year",
+   "types": [
+    "Relocation"
+   ],
+   "type": "Relocation",
+   "building": "IGC",
+   "landlords": [],
+   "area": "Tsim Sha Tsui / West Kowloon",
+   "grade": "Grade A building (named)",
+   "sectors": [
+    "Facility Management & Real Estate"
+   ],
+   "sector": "Facility Management & Real Estate",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "zh",
+   "who": "Landlords' asset & property managers, building management offices, FM companies",
+   "pitch": "Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios",
+   "actions": [
+    "Find Ping An Insurance next year's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at IGC for the fit-out timeline and contractor.",
+    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
+    "Pitch: Building guarding & concierge, mobile patrol, CCTV / alarm upgrades linked to SOC remote viewing, MySecuritas reporting for multi-site portfolios.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=%E5%B9%B3%E4%BF%9D%E6%98%8E%E5%B9%B4%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=%E5%B9%B3%E4%BF%9D%E6%98%8E%E5%B9%B4%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "am730",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xckMtemg5Qy1QWGJfNjJoX0tJd2FPcW9ZRUVuZVJvZU9RTmI0UGlVM0FxTDAyUzNyQkZTLVd1QUVzMW93MXl3cmJyV285WFV5NXc?oc=5",
+     "title": "Ping An to Move into West Kowloon IGC Next Year | Colliers: Kowloon Station Will Complement Central | Commercial Building Market Conditions",
+     "date": "2026-11-17"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 4,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "Move-in: new premises need security systems (+2)",
+    "Grade A building: IGC (+2)"
+   ],
+   "features": [
+    "area:Tsim Sha Tsui / West Kowloon",
+    "grade:Grade A building (named)",
+    "kind:property",
+    "move:Relocation",
+    "sector:Facility Management & Real Estate"
+   ],
+   "company_zh": "平保明年",
+   "headline_zh": "平保明年進駐西九IGC 高力：九龍站將與中環互補｜商廈市況",
+   "first_seen": "2026-11-18T11:45:32+08:00",
    "is_new": false
   },
   {
@@ -2226,6 +4126,79 @@
    "is_new": false
   },
   {
+   "id": "313452818aef",
+   "kind": "property",
+   "headline": "AIsphere Officially Opens Hong Kong Office at Cyberport, Building an AI Hub for the City",
+   "date": "2026-10-13",
+   "first_reported": "2026-10-13",
+   "month": "2026-10",
+   "company": "AIsphere Officially",
+   "types": [
+    "New office"
+   ],
+   "type": "New office",
+   "building": "",
+   "landlords": [],
+   "area": "Southern (Wong Chuk Hang / Aberdeen / Cyberport)",
+   "grade": "Not stated",
+   "sectors": [
+    "AI & Technology"
+   ],
+   "sector": "AI & Technology",
+   "size": null,
+   "size_txt": "",
+   "floors": null,
+   "floors_txt": "",
+   "lang": "en",
+   "who": "Workplace / office managers and COOs of tech firms, labs and scale-ups",
+   "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
+   "actions": [
+    "Find AIsphere Officially's workplace / facilities / office-admin lead in Hong Kong (links below).",
+    "Call the building management office at Southern (Wong Chuk Hang / Aberdeen / Cyberport) for the fit-out timeline and contractor.",
+    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
+    "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
+    "Update Status here after each contact so the team can see progress."
+   ],
+   "links": [
+    {
+     "label": "LinkedIn: facilities / workplace lead",
+     "url": "https://www.linkedin.com/search/results/people/?keywords=AIsphere%20Officially%20Hong%20Kong%20facilities"
+    },
+    {
+     "label": "Search: Hong Kong office address",
+     "url": "https://www.google.com/search?q=AIsphere%20Officially%20Hong%20Kong%20office%20address"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHNXZEV6LTktTUVxVEhHMmU3eFM0MjhTQ3Y0WllCT0tTM1hoVlI1cmJyaWtCa1RYU1NVdTVGRnllVkdYcV9UT1BCaXB4a0sxOXNLMVZkanNTRTFFVUFZb0pPNURXX0h6M1FPX0lmeTdSYWJfNzl3a0o5cWMtS3BGVklOd1MwanljUjlMd28zM04zaGtiRV9WalRxbzBzN28x?oc=5",
+     "title": "AIsphere Officially Opens Hong Kong Office at Cyberport, Building an AI Hub for the City",
+     "date": "2026-10-13"
+    }
+   ],
+   "verification": "Single outlet: open source to confirm",
+   "score": 2,
+   "level": "LOW",
+   "thresholds": [
+    8,
+    5
+   ],
+   "reasons": [
+    "New office opening (+1)",
+    "Tech / healthcare tenant: access control & IP protection (+1)"
+   ],
+   "features": [
+    "area:Southern (Wong Chuk Hang / Aberdeen / Cyberport)",
+    "grade:Not stated",
+    "kind:property",
+    "move:New office",
+    "sector:AI & Technology"
+   ],
+   "first_seen": "2026-10-13T23:38:54+08:00",
+   "is_new": false
+  },
+  {
    "id": "c2a64af7503a",
    "kind": "property",
    "headline": "Hong Kong's version of Sam's Club? Warehouse-style supermarket Omart opens at MegaBox on November 22, occupying 20,000 square feet",
@@ -2297,79 +4270,6 @@
     "sector:Facility Management & Real Estate"
    ],
    "headline_zh": "港版山姆？倉儲式超市Omart進駐MegaBox 11.22開幕佔地2萬平方呎",
-   "first_seen": "2026-10-13T23:38:54+08:00",
-   "is_new": false
-  },
-  {
-   "id": "313452818aef",
-   "kind": "property",
-   "headline": "AIsphere Officially Opens Hong Kong Office at Cyberport, Building an AI Hub for the City",
-   "date": "2026-10-13",
-   "first_reported": "2026-10-13",
-   "month": "2026-10",
-   "company": "AIsphere Officially",
-   "types": [
-    "New office"
-   ],
-   "type": "New office",
-   "building": "",
-   "landlords": [],
-   "area": "Southern (Wong Chuk Hang / Aberdeen / Cyberport)",
-   "grade": "Not stated",
-   "sectors": [
-    "AI & Technology"
-   ],
-   "sector": "AI & Technology",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "en",
-   "who": "Workplace / office managers and COOs of tech firms, labs and scale-ups",
-   "pitch": "Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk",
-   "actions": [
-    "Find AIsphere Officially's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at Southern (Wong Chuk Hang / Aberdeen / Cyberport) for the fit-out timeline and contractor.",
-    "New office: offer the SME bundle (access control + intruder alarm + SOC remote viewing).",
-    "Pitch: Access control & CCTV for new offices and labs, remote viewing, Risk Intelligence for IP and travel risk.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=AIsphere%20Officially%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=AIsphere%20Officially%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHNXZEV6LTktTUVxVEhHMmU3eFM0MjhTQ3Y0WllCT0tTM1hoVlI1cmJyaWtCa1RYU1NVdTVGRnllVkdYcV9UT1BCaXB4a0sxOXNLMVZkanNTRTFFVUFZb0pPNURXX0h6M1FPX0lmeTdSYWJfNzl3a0o5cWMtS3BGVklOd1MwanljUjlMd28zM04zaGtiRV9WalRxbzBzN28x?oc=5",
-     "title": "AIsphere Officially Opens Hong Kong Office at Cyberport, Building an AI Hub for the City",
-     "date": "2026-10-13"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 2,
-   "level": "LOW",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New office opening (+1)",
-    "Tech / healthcare tenant: access control & IP protection (+1)"
-   ],
-   "features": [
-    "area:Southern (Wong Chuk Hang / Aberdeen / Cyberport)",
-    "grade:Not stated",
-    "kind:property",
-    "move:New office",
-    "sector:AI & Technology"
-   ],
    "first_seen": "2026-10-13T23:38:54+08:00",
    "is_new": false
   },
@@ -2598,80 +4498,6 @@
     "sector:Finance & Professional Services"
    ],
    "first_seen": "2026-10-31T06:58:41+08:00",
-   "is_new": false
-  },
-  {
-   "id": "f8650eef0456",
-   "kind": "property",
-   "headline": "【HSBC】HSBC's UK traders will move to a new headquarters early next year, with lower floor-to-floor heights and ceiling heights compared to other banks.",
-   "date": "2026-10-01",
-   "first_reported": "2026-10-01",
-   "month": "2026-10",
-   "company": "HSBC",
-   "types": [
-    "New HQ"
-   ],
-   "type": "New HQ",
-   "building": "",
-   "landlords": [],
-   "area": "Hong Kong (district not stated)",
-   "grade": "Not stated",
-   "sectors": [
-    "Finance & Professional Services"
-   ],
-   "sector": "Finance & Professional Services",
-   "size": null,
-   "size_txt": "",
-   "floors": null,
-   "floors_txt": "",
-   "lang": "zh",
-   "who": "Heads of corporate real estate / workplace, office managers, COOs and security / risk heads at banks, insurers, funds and law firms",
-   "pitch": "Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence",
-   "actions": [
-    "Find HSBC's workplace / facilities / office-admin lead in Hong Kong (links below).",
-    "Call the building management office at their new Hong Kong office for the fit-out timeline and contractor.",
-    "Move-in: security design is usually fixed during fit-out planning, so reach them before the fit-out tender.",
-    "Pitch: Reception & access-control guarding, CCTV and access control for new floors, visitor management, executive protection, Pinkerton due diligence.",
-    "Update Status here after each contact so the team can see progress."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=HSBC%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=HSBC%20Hong%20Kong%20office%20address"
-    }
-   ],
-   "sources": [
-    {
-     "name": "香港經濟日報HKET",
-     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPLVlRU1RNUUdQZmYydXVBWFpfamk1c3k1dkd3NXJFT0ZRNy1QVzh4ektLUURfZ1p0MF9iVE9LeFJWVHgwVkM1eGx2SDRXbWU5LXBoZXoyb3lQdGZBSnJ0d2hxdHNvN3JLb191NTE1dVBkTXhWaTQwUWFMV1Y2LTYyQ1FvaVVvZzhkQ2FraTJabFp6ZTdtTXBTbVZnUHFBNlU0MHlIYzJYLUtfMWpxUXV6NTMzNkp5WXZqdUtZUUU0VDJUSUpKMUpRdGlDNnlHNWhpSTQ2bVozRVZXSWtNeld0VUxwc05BaW5MLUs4d24zVm1WZzEwbVBYampkbGx0M3VjUlpaVEJlbEROd0UyNkk3QUhLZDNwZkdVcjRmdVJxQmlDZmZzX3ZJdmo5cm9pV1JtODVPcjRfd2Z0c25qd0hTaTdmME5qTEpHU19ENXI2cmRjcUhORkxfNllMeXBueExnc0NiR0Zyek1xWVNLd2JPT0NTVDBCVTJzWlpkOVFtMVJfUl9FUkFSQ3ByM1FGSmo5M1JvZzVjeFFNZ2dTX2lQaTFrV1JRcGdXQS11Z2hiS2lHdw?oc=5",
-     "title": "【HSBC】HSBC's UK traders will move to a new headquarters early next year, with lower floor-to-floor heights and ceiling heights compared to other banks.",
-     "date": "2026-10-01"
-    }
-   ],
-   "verification": "Single outlet: open source to confirm",
-   "score": 5,
-   "level": "MEDIUM",
-   "thresholds": [
-    8,
-    5
-   ],
-   "reasons": [
-    "New headquarters fit-out (+3)",
-    "High-security tenant (finance / legal / luxury / data) (+2)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "grade:Not stated",
-    "kind:property",
-    "move:New HQ",
-    "sector:Finance & Professional Services"
-   ],
-   "headline_zh": "【HSBC】滙豐英國交易員明年初遷新總部 樓層間距、樓底較同行為低",
-   "first_seen": "2026-10-19T06:46:46+08:00",
    "is_new": false
   }
  ],
@@ -8083,7 +9909,7 @@
     "usage:Industrial"
    ],
    "first_seen": "2026-12-30T10:51:21+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d307349b031b",
@@ -10360,178 +12186,6 @@
    "is_new": false
   },
   {
-   "id": "198075042158",
-   "kind": "transaction",
-   "date": "2026-11-11",
-   "month": "2026-11",
-   "group": "Kowloon / N.T.",
-   "deal": "Lease",
-   "usage": "Office / commercial",
-   "district": "",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "Not stated",
-   "psf": "",
-   "record_source": "HKEX filing",
-   "party": "Glo Media Limited",
-   "party_source": "tenant, per HKEX filing",
-   "premises": "Unit Nos. 01 and 16 on Level 12 of Two Harbour Square, No. 180 Wai Yip Street, Kowloon, Hong Kong",
-   "line": "Glo Media Limited - Unit Nos. 01 and 16 on Level 12 of Two Harbour Square, No. 180 Wai Yip Street, Kowloon, Hong Kong",
-   "area": "Hong Kong (district not stated)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Tenant named in the filing: Glo Media Limited (subsidiary of / listed company Guoen Holdings). Find their admin / facilities lead (links below).",
-    "Read the filing for the completion or lease start date, then time your approach before move-in / handover.",
-    "Contact the building management office for the fit-out timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Glo%20Media%20Limited%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Glo%20Media%20Limited%20Hong%20Kong%20office%20address"
-    },
-    {
-     "label": "Open the HKEX filing",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1111/2026111101141.pdf"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HKEX filing (Guoen Holdings)",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1111/2026111101141.pdf",
-     "title": "DISCLOSEABLE TRANSACTION\nIN RELATION TO THE TENANCY AGREEMENT",
-     "date": "2026-11-11"
-    }
-   ],
-   "verification": "Official filing (HKEXnews)",
-   "score": 7,
-   "level": "HIGH",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "New / renewed lease (+2)",
-    "Buyer / tenant named in an official HKEX filing (+3)",
-    "Office / commercial premises (+1)",
-    "Team feedback on similar items: +0.3 level on average across 8 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Hong Kong (district not stated)",
-    "deal:Lease",
-    "kind:transaction",
-    "party:named",
-    "record:HKEX filing",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office / commercial"
-   ],
-   "first_seen": "2026-11-11T23:09:32+08:00",
-   "is_new": false
-  },
-  {
-   "id": "0647fdf50097",
-   "kind": "transaction",
-   "date": "2026-11-11",
-   "month": "2026-11",
-   "group": "Kowloon / N.T.",
-   "deal": "Sale",
-   "usage": "Office / commercial",
-   "district": "Sha Tin / Tai Po (incl. Science Park)",
-   "building": "",
-   "building_zh": "",
-   "floor": "",
-   "unit": "",
-   "area_sqft": null,
-   "area_txt": "",
-   "price": null,
-   "price_txt": "Not stated",
-   "psf": "",
-   "record_source": "HKEX filing",
-   "party": "Bauhaus Precision Limited",
-   "party_source": "buyer, per HKEX filing",
-   "premises": "Flat B on the 9th Floor and Roof B of Block 20, Classical Gardens Phase III, Dynasty View, No. 11 Ma Wo Road, Tai Po, New Territories, Hong Kong",
-   "line": "Bauhaus Precision Limited - Flat B on the 9th Floor and Roof B of Block 20, Classical Gardens Phase III, Dynasty View, No. 11 Ma Wo Road, Tai Po, New Territories, Hong Kong",
-   "area": "Sha Tin / Tai Po (incl. Science Park)",
-   "sectors": [
-    "Facility Management & Real Estate"
-   ],
-   "sector": "Facility Management & Real Estate",
-   "who": "",
-   "pitch": "Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing",
-   "actions": [
-    "Buyer named in the filing: Bauhaus Precision Limited (subsidiary of / listed company Bauhaus Int'L). Find their admin / facilities lead (links below).",
-    "Read the filing for the completion or lease start date, then time your approach before move-in / handover.",
-    "Contact the building management office for the fit-out timeline and contractor.",
-    "Pitch: Office: CCTV, access control and intruder alarm for the premises, reception guarding, SOC remote viewing.",
-    "Update Status here after each contact."
-   ],
-   "links": [
-    {
-     "label": "LinkedIn: facilities / workplace lead",
-     "url": "https://www.linkedin.com/search/results/people/?keywords=Bauhaus%20Precision%20Limited%20Hong%20Kong%20facilities"
-    },
-    {
-     "label": "Search: Hong Kong office address",
-     "url": "https://www.google.com/search?q=Bauhaus%20Precision%20Limited%20Hong%20Kong%20office%20address"
-    },
-    {
-     "label": "Open the HKEX filing",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1111/2026111100284.pdf"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HKEX filing (Bauhaus Int'L)",
-     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1111/2026111100284.pdf",
-     "title": "DISCLOSEABLE TRANSACTION ACQUISITION OF PROPERTY",
-     "date": "2026-11-11"
-    }
-   ],
-   "verification": "Official filing (HKEXnews)",
-   "score": 6,
-   "level": "MEDIUM",
-   "thresholds": [
-    7,
-    5
-   ],
-   "reasons": [
-    "Purchase Not stated (+1)",
-    "Buyer / tenant named in an official HKEX filing (+3)",
-    "Office / commercial premises (+1)",
-    "Team feedback on similar items: +0.3 level on average across 4 re-ratings (+1)"
-   ],
-   "features": [
-    "area:Sha Tin / Tai Po (incl. Science Park)",
-    "deal:Sale",
-    "kind:transaction",
-    "party:named",
-    "record:HKEX filing",
-    "region:Kowloon / N.T.",
-    "sector:Facility Management & Real Estate",
-    "size:m",
-    "usage:Office / commercial"
-   ],
-   "first_seen": "2026-11-11T23:09:32+08:00",
-   "is_new": false
-  },
-  {
    "id": "b747ea5bfcea",
    "kind": "transaction",
    "date": "2026-11-10",
@@ -12672,7 +14326,7 @@
     "usage:Office"
    ],
    "first_seen": "2026-12-30T10:51:21+08:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3291f1b265ba",
@@ -19098,7 +20752,7 @@
     ],
     "headline_zh": "【北都智網聯城之基建先行 算電協同】對接國家「六張網」 中電總裁羅嘉進：港前瞻部署「算電協同」 北都新型電網已成形 準備好承載AI綠色算力",
     "first_seen": "2026-12-30T10:51:21+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "7f981ff8e296",
@@ -19303,13 +20957,13 @@
     "is_new": false
    },
    {
-    "id": "117e45f31b60",
+    "id": "19c01ca19073",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
     "category": "Major development / new building",
     "headline": "The government granted 12 sites during the year. Consortia frequently acquired land, with land sales revenue exceeding HK$33.6 billion, a four-year high | 2023 Property Market Review",
     "date": "2026-12-23",
-    "first_reported": "2026-12-21",
+    "first_reported": "2026-12-22",
     "month": "2026-12",
     "company": "",
     "building": "",
@@ -19335,7 +20989,7 @@
       "name": "星島頭條",
       "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNallfd1VMV3NEM0lKZDhqRjZZSGFrRGlyaFFjSE5qZllyeUxBYm5nT3VhWTA0djVuZmhyWVhDd0Z5SVVYZFFiSVpZNjlnWHBaeU5rbmo4eGdVZXF1RVVEVklfVFhkZ2lqRU5zbThKbFVYcU42cUtVWFhtSzRxbWZGMG4yWlZLRXlSdGhtei00cnk3SWdZUTVmbThKVUJzLXo1YkxVX3BlczVwX0xxMW53ZzFhaHBlMDBFU1p0S1VldjVjMjE4ZUNkbWU0TnFncVh5RU5LSVFQYmRFTzhkTFFKaC1KQUJKMHU0NmI4SGpvdkxkNTlxb09mOGxlaU1ZcE45d1BfQW5pcV8yTWN0SHIxZktUV1VvTFFXYzA3cnhMSXlZVzF1WFdKc1VuTmtHWmZ1UUtzSHNlT09SQ09QckRMVUdxVVd3YmFZamVZbVNSS29NMTBFelN0ZzRHSXVmaDYtOXNCc1JMc2dqbFZaOGtNOU9TUGtqcHlCLVlSWnRRRFhWRVhDdHpQX0I2RXNqcUFoLTRteVNrSWt5VmtyRDVOWEo1VjlDWU5JUTRyV0pVQS0xY1dpbjk2cWgxbDBmOTlkSzYzZFhVeXM0SVlrb1BJ?oc=5",
       "title": "The government granted 12 sites during the year. Consortia frequently acquired land, with land sales revenue exceeding HK$33.6 billion, a four-year high | 2023 Property Market Review",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "user_source": ""
      },
      {
@@ -19367,8 +21021,8 @@
      "sector:Infrastructure & Construction"
     ],
     "headline_zh": "政府年內批出12地 財團頻出手增土儲 賣地收益逾336億創4年新高｜2026樓市回顧",
-    "first_seen": "2026-12-22T11:24:04+08:00",
-    "is_new": false
+    "first_seen": "2026-12-30T20:03:43+08:00",
+    "is_new": true
    },
    {
     "id": "618521b464c7",
@@ -19473,9 +21127,23 @@
       "user_source": ""
      },
      {
+      "name": "香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZlVMY2xQWjE4WW5kNDZLMXVtdlJ3eTRoZWdPemZwRDBValFOQ1ZLbUlHeEhTbnJnXzZjd1plcFI2enFGY2c3R19objd2MXAwOHJISUFObG4xQ0Y4cUtCTWFUWWZOZGlneGprU1lPdzFyUW1nVzJOaEJsMGpiYUxIczhlLVJ3cmVqZVZ5cGFuN2FEemZv?oc=5",
+      "title": "Construction Begins on New World Development's China Resources Yuen Long South Phase 2 | 1,100 Units, Primarily Two-Bedroom Apartments, to Be Launched as Early as 2028",
+      "date": "2026-12-17",
+      "user_source": ""
+     },
+     {
       "name": "信報網站",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcWFLajB5ZVhDTzJ1dEpjWTQ4bzM3Vmg5UXpCektXM0ZyTEtQT09TbGtIYmVBdHREbmZjSEV2ajBPTnczci1ncWtNb0ZRbDNjR1NqVDZkc3llbjIyRW1TN1RFZnBtLUFMcDVlcF9rVWRPYVQxVlh5UTE5Y1FmVG1IZmhrejlzT1VBbUpkT0NTQ1JMUWh2bUwyV0xMQlZkT0htdmZLeG1OWFZvZjFSem9kZnE4ZkY4blJCcjJ4SUJVZGFxQ2FpZDZ4S2p0c0swN21FVUp6eDNNOVp4eFF4TUZiZVp2ZXBFYWpVVzRiaFdwU2dCRlFOLTVfTlN4WDR5aEZGNHBEX0t1a05VamRteWlURmV2X2Z0TVV2UERTV1ppbkw0SHU3NGYzaGJMaUlZa1RIbDZLUWFLSHRQVUtnNDFSY1VR?oc=5",
       "title": "Construction begins on 1,100 units at New World Development and China Resources Land's Yuen Long South Phase 2, with sales to launch in 2028.",
+      "date": "2026-12-17",
+      "user_source": ""
+     },
+     {
+      "name": "地產站",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQZ29JbjN3Vl9GZzJmYlRqRW9ab2g5Z1BUX2lhR1JpazQyNk1qRU1zbXlLSm9nLVBHNEI3NmtfNVBMSmtPdk9JZjhmRlY0TWxFWlI4RlJRVGlhN25vamg4bTVtNmNqdmx5X1RsdC1xZ1hiSjd2a0RiajJEWXFRQURQM2xabXpqQ1I0OXR5YmNQblVpX0hGcWZjLUtLYlR2ZjFPTXJIMmVTV3NWbXB1ajZXMGIxN3Mwd1d2MDEtZlYxTDhZY1RYTERKYWM4SFc4b0pXdVdXWGJUZ2R6UjJBLUlheTlyREw3SU8taDV2cnhqWnFXbmxQa0phZG9kSC16NUl6TG5EQTRsMG5TTzlDT2VQcGhOd19fbl9JZlQ2OTJJVGhuOHpKNmlHYzVneEJCeEJxWXpSUzFhMS10TUx5X3NEbUJGaTNoV1VZRmhQeHJKdFRuWGxEeGM0dHBVbXphSzQ?oc=5",
+      "title": "Construction Officially Begins on New World Development and China Resources Land's Yuen Long South Phase 2 Project, Which Will Build 1,100 Units. New World's Jennifer Wong: Actively Unlocking the Value of Northern Metropolis Land.",
       "date": "2026-12-17",
       "user_source": ""
      },
@@ -19487,7 +21155,7 @@
       "user_source": ""
      }
     ],
-    "verification": "Corroborated by 3 outlets",
+    "verification": "Corroborated by 5 outlets",
     "score": 5,
     "level": "MEDIUM",
     "thresholds": [
@@ -19496,7 +21164,7 @@
     ],
     "reasons": [
      "AI infrastructure & property: Major development / new building (+3)",
-     "Reported by 3 outlets (+1)",
+     "Reported by 5 outlets (+1)",
      "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
     ],
     "features": [
@@ -19508,6 +21176,72 @@
     ],
     "headline_zh": "新世界發展華潤置地元朗南二期動工建1,100伙最快2028年推售- 地產",
     "first_seen": "2026-12-28T10:15:10+08:00",
+    "is_new": false
+   },
+   {
+    "id": "98ad904bfaf8",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Major infrastructure",
+    "headline": "MTRC has completed all foundation works for Lau Fau Shan Station, with completion targeted for 2030.",
+    "date": "2026-12-18",
+    "first_reported": "2026-12-18",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Northern Metropolis / NT North-West",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the government / MTR / Airport Authority project owner, main contractors and consultants.",
+     "Watch the tender schedule for security and ELV packages; register interest with the main contractors.",
+     "Offer construction-phase guarding, patrol and temporary CCTV; position for the operational security contract.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5SjljbHA2elBXVThKMzJBUXhQTHE3TlRpMklsYm9GR2xLQkM2M2lNMXdQUUt5blVQNS1DZXp6NXdMaGt4ZXp6d1prNVFHZW9Ualg0a3hiOFQ0ZlJEMk5Ob2d2TFZKbjFLeHBXMDUxWQ?oc=5",
+      "title": "MTRC has completed all foundation works for Lau Fau Shan Station, with completion targeted for 2030.",
+      "date": "2026-12-18",
+      "user_source": ""
+     },
+     {
+      "name": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPVVg0WmcwMDhUemlVRkd0dFZPSU5jNHJzaVRmS1pGRWdaQTRoZmlUaVc4QWZaRVVsUk5ZNlR4YnBZOG1jZUthS09CSHpCM3BwanZHWFQ5d01nN1EyZHZtc1dnMzBYVUp6QzVRY3h6NkMzX0pZbXJ5UFMyQ3NVb0pBSGw3NTBOaXh5RTd4eVVtdXdFWDNYRFh6VzhsYUdmQnp6OV9RVFBHSHBWYjY1dkluM213NTk2YjBiSmJDc1dFa2dpZG5ONG9oNnh1RThPWmRjQUNWX3d0SVI0QnpaUE1RSlJOWmVYUmdaNHFvenItUDk5WEVQc09yTmNpTTctYkpraHA1WFQtbG9nWmtSMVdkQnN2RzV5bm0xVWpnNElQTDNOUGxhYko2WkNiR1daa3N1NHRDS3luNGpyWTI1Y0F5RVQ1bzJFVzRsU0dvYzVSWV9sVHVzZkxhUGNjdlVWVWszbkxRWG16LU1fMlZZQUkw?oc=5",
+      "title": "Foundation works for the MTRC's Hung Shui Kiu Station have been completed. The station will be \"translated\" into the railway, with completion targeted for 2030.",
+      "date": "2026-12-18",
+      "user_source": ""
+     }
+    ],
+    "verification": "Corroborated by 2 outlets",
+    "score": 5,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Major infrastructure (+3)",
+     "Reported by 2 outlets (+1)",
+     "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Northern Metropolis / NT North-West",
+     "category:Major infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "港鐵已完成洪水橋站所有地基工程 目標2030年竣工",
+    "first_seen": "2026-12-18T18:41:06+08:00",
     "is_new": false
    },
    {
@@ -19635,65 +21369,6 @@
     "is_new": false
    },
    {
-    "id": "561dda5cf115",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "Dissecting AI Agents 2 Infrastructure/Application Trends Drive Infrastructure Demand Increase AI Data Centers' High Energy Consumption Expansion Key to Stable Power Supply - Economy",
-    "date": "2026-12-16",
-    "first_reported": "2026-12-16",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "Data Centre"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kMlVYUnFtUjJ2VlBNV29Md0VLdk5id1d1OHdnd1Z4NEJyd2Y0WFVpY1hYbFd4ZlFkaFZ4X2NzXzNIVHFVckZpTExrUzJkbUJzeVBjem9IRG5tWklmOW5UTkhEUE5LSEFDUm1tT241eHUzLUs5?oc=5",
-      "title": "Dissecting AI Agents 2 Infrastructure/Application Trends Drive Infrastructure Demand Increase AI Data Centers' High Energy Consumption Expansion Key to Stable Power Supply - Economy",
-      "date": "2026-12-16",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "拆解AI代理② 基礎建設/應用趨普及基礎建設需求增AI數據中心高耗能擴充關鍵在供電穩- 經濟",
-    "first_seen": "2026-12-26T10:28:08+08:00",
-    "is_new": false
-   },
-   {
     "id": "180bb7fd09dc",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -19757,6 +21432,65 @@
      "sector:Infrastructure & Construction"
     ],
     "first_seen": "2026-12-19T14:40:23+08:00",
+    "is_new": false
+   },
+   {
+    "id": "561dda5cf115",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "Dissecting AI Agents 2 Infrastructure/Application Trends Drive Infrastructure Demand Increase AI Data Centers' High Energy Consumption Expansion Key to Stable Power Supply - Economy",
+    "date": "2026-12-16",
+    "first_reported": "2026-12-16",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Data Centre"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kMlVYUnFtUjJ2VlBNV29Md0VLdk5id1d1OHdnd1Z4NEJyd2Y0WFVpY1hYbFd4ZlFkaFZ4X2NzXzNIVHFVckZpTExrUzJkbUJzeVBjem9IRG5tWklmOW5UTkhEUE5LSEFDUm1tT241eHUzLUs5?oc=5",
+      "title": "Dissecting AI Agents 2 Infrastructure/Application Trends Drive Infrastructure Demand Increase AI Data Centers' High Energy Consumption Expansion Key to Stable Power Supply - Economy",
+      "date": "2026-12-16",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "拆解AI代理② 基礎建設/應用趨普及基礎建設需求增AI數據中心高耗能擴充關鍵在供電穩- 經濟",
+    "first_seen": "2026-12-26T10:28:08+08:00",
     "is_new": false
    },
    {
@@ -20247,87 +21981,6 @@
     "is_new": false
    },
    {
-    "id": "02215f20f269",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation",
-    "date": "2026-12-08",
-    "first_reported": "2026-12-07",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "AI & Technology"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "www.hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5veDBnb1V0NkpOc3hGc1JTSzhxTkFrTjVJeE9keGg5RHZ1QlpKUEFxZ3FnQ2p0SmxXajJuVjNHcWdIMWVYemJrcmN6VS1Gb1p2WHVKZ1VCclk5bW9xZmhXcnBHWVdyZUQyenhITFhsRQ?oc=5",
-      "title": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation",
-      "date": "2026-12-07",
-      "user_source": ""
-     },
-     {
-      "name": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kRnJTSlNtd2lKNHZ1c0cwczI1ajZiai1ZQmM1RmJCTlJjSDQ2cTRrTm13akp0Tjh6cjZ3UlZWdFI1dVZuRFBMLUthVlpyNG53ZzF0em9BNWRRVkU?oc=5",
-      "title": "China Telecom – Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation | International News | Business Information",
-      "date": "2026-12-07",
-      "user_source": ""
-     },
-     {
-      "name": "TechRitual",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdi1oT1BwY3FpdlRaY0gzbDA4RS1wdjZZQTdWWUhKNW51QUdiLTJ0b2VpR2tjYVNTOW0xOVA2eHZzSmE0ZTdueG5lN19IajBXU0ZzeWFVTDc?oc=5",
-      "title": "China Telecom Hong Kong's AI Intelligence Computing Center Unveiled, to Be Operational Within the Month",
-      "date": "2026-12-07",
-      "user_source": ""
-     },
-     {
-      "name": "unwire.pro",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXdKRUg5cXZTeWRDOThKRDhZSTFxRHR2NjZCZG5fdS04WjFkS2xwVHh5UFloZnlwMVhnMGY3Vl9WTExvUTE3cmVLd3lldFppeEUwNUtfYzdlVFlwV05GWnV1VGRiN29vYk5NN2JkWjVSaFlKM2ZvcWhabjV4NHc2UlQtaEM3QQ?oc=5",
-      "title": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled, Planning Over 100 Megawatts to Support Model Training",
-      "date": "2026-12-08",
-      "user_source": ""
-     }
-    ],
-    "verification": "Corroborated by 4 outlets",
-    "score": 7,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Reported by 4 outlets (+1)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "中國電信 · 香港AI智算中心揭幕 三大樞紐構築數智新基座",
-    "first_seen": "2026-12-08T15:46:37+08:00",
-    "is_new": false
-   },
-   {
     "id": "cb97310d2e20",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -20420,6 +22073,87 @@
     "is_new": false
    },
    {
+    "id": "02215f20f269",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation",
+    "date": "2026-12-08",
+    "first_reported": "2026-12-07",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction",
+     "AI & Technology"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5veDBnb1V0NkpOc3hGc1JTSzhxTkFrTjVJeE9keGg5RHZ1QlpKUEFxZ3FnQ2p0SmxXajJuVjNHcWdIMWVYemJrcmN6VS1Gb1p2WHVKZ1VCclk5bW9xZmhXcnBHWVdyZUQyenhITFhsRQ?oc=5",
+      "title": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation",
+      "date": "2026-12-07",
+      "user_source": ""
+     },
+     {
+      "name": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kRnJTSlNtd2lKNHZ1c0cwczI1ajZiai1ZQmM1RmJCTlJjSDQ2cTRrTm13akp0Tjh6cjZ3UlZWdFI1dVZuRFBMLUthVlpyNG53ZzF0em9BNWRRVkU?oc=5",
+      "title": "China Telecom – Hong Kong AI Intelligence Computing Center Unveiled: Three Major Hubs Build a New Digital Intelligence Foundation | International News | Business Information",
+      "date": "2026-12-07",
+      "user_source": ""
+     },
+     {
+      "name": "TechRitual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdi1oT1BwY3FpdlRaY0gzbDA4RS1wdjZZQTdWWUhKNW51QUdiLTJ0b2VpR2tjYVNTOW0xOVA2eHZzSmE0ZTdueG5lN19IajBXU0ZzeWFVTDc?oc=5",
+      "title": "China Telecom Hong Kong's AI Intelligence Computing Center Unveiled, to Be Operational Within the Month",
+      "date": "2026-12-07",
+      "user_source": ""
+     },
+     {
+      "name": "unwire.pro",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXdKRUg5cXZTeWRDOThKRDhZSTFxRHR2NjZCZG5fdS04WjFkS2xwVHh5UFloZnlwMVhnMGY3Vl9WTExvUTE3cmVLd3lldFppeEUwNUtfYzdlVFlwV05GWnV1VGRiN29vYk5NN2JkWjVSaFlKM2ZvcWhabjV4NHc2UlQtaEM3QQ?oc=5",
+      "title": "China Telecom · Hong Kong AI Intelligence Computing Center Unveiled, Planning Over 100 Megawatts to Support Model Training",
+      "date": "2026-12-08",
+      "user_source": ""
+     }
+    ],
+    "verification": "Corroborated by 4 outlets",
+    "score": 7,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Reported by 4 outlets (+1)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "中國電信 · 香港AI智算中心揭幕 三大樞紐構築數智新基座",
+    "first_seen": "2026-12-08T15:46:37+08:00",
+    "is_new": false
+   },
+   {
     "id": "c99e5d1d3abe",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -20476,6 +22210,64 @@
     ],
     "headline_zh": "中國電信智算中心揭幕 規劃總容量逾100MW 孫東：提升港算力海纜數智整體布局 全方位賦能國際創科中心建設",
     "first_seen": "2026-12-17T03:59:07+08:00",
+    "is_new": false
+   },
+   {
+    "id": "31cb9a39f8f1",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "Providing a Computing Power Foundation for AI Large Model Training, etc. - Hong Kong",
+    "date": "2026-12-08",
+    "first_reported": "2026-12-08",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PY1c5eV9mcFFndUtybklzaXJEUUtCakt3cUJqWjR1U2VtTWw5aXYzX3J3anlBMUg0ZVU5cG1oTHA5bUhkeDJqcjFLa1FEcVpZQ0ZnUjdRT3NNMFhKQ2JObkY1LTMtV3ZIVWgtU21kQ3JVd2RhT0hJ?oc=5",
+      "title": "Providing a Computing Power Foundation for AI Large Model Training, etc. - Hong Kong",
+      "date": "2026-12-08",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "為AI大模型訓練等提供算力底座- 香港",
+    "first_seen": "2026-12-17T19:07:32+08:00",
     "is_new": false
    },
    {
@@ -20815,64 +22607,6 @@
     "is_new": false
    },
    {
-    "id": "e17b129d6bf0",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "China Telecom Hong Kong AI Intelligence Computing Center Unveiled: Sun Dong Commits to Developing AI as a Key Industry in Hong Kong - Finance",
-    "date": "2026-12-07",
-    "first_reported": "2026-12-07",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdE5jZ2lxWDA0cmdBS0JJYXlnOUJkTGQwVVJ5NndKZDVZTzFDRXBGZFJrdUtLQnRTWjRscG1PQ0hvelpubDJ5cnlqSTdLb0xVbHdUUzlXU21WTXR6UGZ1X040dlJzWXZmUXNhaG9IMS10eWxzaFdv?oc=5",
-      "title": "China Telecom Hong Kong AI Intelligence Computing Center Unveiled: Sun Dong Commits to Developing AI as a Key Industry in Hong Kong - Finance",
-      "date": "2026-12-07",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "中國電信香港AI智算中心揭幕孫東：致力發展AI成香港關鍵產業- 財經",
-    "first_seen": "2026-12-07T23:52:41+08:00",
-    "is_new": false
-   },
-   {
     "id": "d623fbc1355d",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -20965,17 +22699,10 @@
       "title": "Hong Kong AI Computing Center Unveiled: China Telecom Invests Over 10 Billion to Expand Its Digital Intelligence Landscape",
       "date": "2026-12-07",
       "user_source": ""
-     },
-     {
-      "name": "hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WOHAyWnVzdWhvRUljZkM1Mm13VzVuM05Ub1d5UVZURlk1UGhkTmJOVk5ySW4yR1Jrbm1vQ3VvNWdmejNuRnhPc2I1ekt0VDB1MmtxWkJIbWFzQXhVZ0dWSGdlOUgyQ3gwV2QwTGpPSQ?oc=5",
-      "title": "Hong Kong AI Computing Center Unveiled: China Telecom Invests Over 10 Billion to Expand Its Digital Intelligence Landscape (Caption)",
-      "date": "2026-12-07",
-      "user_source": ""
      }
     ],
-    "verification": "Corroborated by 2 outlets",
-    "score": 7,
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
     "level": "HIGH",
     "thresholds": [
      6,
@@ -20983,7 +22710,6 @@
     ],
     "reasons": [
      "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Reported by 2 outlets (+1)",
      "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
     ],
     "features": [
@@ -21111,6 +22837,64 @@
     ],
     "headline_zh": "中國電信「香港AI智算中心」投入運作 梁振英指具高密度盤力",
     "first_seen": "2026-12-13T17:42:51+08:00",
+    "is_new": false
+   },
+   {
+    "id": "e17b129d6bf0",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "China Telecom Hong Kong AI Intelligence Computing Center Unveiled: Sun Dong Commits to Developing AI as a Key Industry in Hong Kong - Finance",
+    "date": "2026-12-07",
+    "first_reported": "2026-12-07",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdE5jZ2lxWDA0cmdBS0JJYXlnOUJkTGQwVVJ5NndKZDVZTzFDRXBGZFJrdUtLQnRTWjRscG1PQ0hvelpubDJ5cnlqSTdLb0xVbHdUUzlXU21WTXR6UGZ1X040dlJzWXZmUXNhaG9IMS10eWxzaFdv?oc=5",
+      "title": "China Telecom Hong Kong AI Intelligence Computing Center Unveiled: Sun Dong Commits to Developing AI as a Key Industry in Hong Kong - Finance",
+      "date": "2026-12-07",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "中國電信香港AI智算中心揭幕孫東：致力發展AI成香港關鍵產業- 財經",
+    "first_seen": "2026-12-07T23:52:41+08:00",
     "is_new": false
    },
    {
@@ -21761,65 +23545,6 @@
     ],
     "headline_zh": "商湯夥科技園組生態聯盟在港建國產智算中心Token工廠明年投用藉港優勢推動算力出海- 財經",
     "first_seen": "2026-12-17T03:59:07+08:00",
-    "is_new": false
-   },
-   {
-    "id": "85c59bd21c21",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "On the Path of Innovation and Technology/The National Intelligent Computing Center Ecosystem Alliance Establishes the \"AI Token Factory\" in Hong Kong, with a Major Upgrade in Computing Power to Be Launched Next Year - Hong Kong News",
-    "date": "2026-12-01",
-    "first_reported": "2026-12-01",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "AI & Technology"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00YmRlYTM4ZjJQbWJTQjg3Rk9jXzBaT1o2Q19tQTZUZUdnQTFxVkNuTk5lUkQ2UDNzT19Fb0pHekhZQUIzWVBpc3hVNTVrWnhub3Q1MnRYWEFJS0E1aVRpVEJ0Q2xlZUlnczl3VzNVcC1MdlNm?oc=5",
-      "title": "On the Path of Innovation and Technology/The National Intelligent Computing Center Ecosystem Alliance Establishes the \"AI Token Factory\" in Hong Kong, with a Major Upgrade in Computing Power to Be Launched Next Year - Hong Kong News",
-      "date": "2026-12-01",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "創科路上/國產智算中心生態聯盟在港成立「AI詞元工廠」明年啟用算力大升級- 港聞",
-    "first_seen": "2026-12-19T09:27:20+08:00",
     "is_new": false
    },
    {
@@ -23043,6 +24768,76 @@
     "is_new": false
    },
    {
+    "id": "f6c2d90a6aa0",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "【HSBC】滙豐「賣甩」甲骨文數據中心項目貸款貸款額3億美元、終以約85折沽出項目曾向業主發「不可抗力」通知",
+    "date": "2026-11-17",
+    "first_reported": "2026-11-17",
+    "month": "2026-11",
+    "company": "HSBC",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "3億",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Data Centre",
+     "Finance & Professional Services"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [
+     {
+      "label": "LinkedIn: facilities / workplace lead",
+      "url": "https://www.linkedin.com/search/results/people/?keywords=HSBC%20Hong%20Kong%20facilities"
+     },
+     {
+      "label": "Search: Hong Kong office address",
+      "url": "https://www.google.com/search?q=HSBC%20Hong%20Kong%20office%20address"
+     }
+    ],
+    "sources": [
+     {
+      "name": "香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxQa0ExeVU4cDVjbWc3LUN6WXMyWmdESjd3WU1PSFBWbDROU2dneV9JTzFtdVg2MnAyc0JuS1NoT1BwUzV2Y1NoZWdCcUJvekkzMlRwMnVPMmJQN0xpS3NTV0d3WVN5Nlgyd1ZaQTl4ZDdDME9RU3RYQV9uYVF4U1dEZGRENzF0TFp1b0JxR2M2dlhoeUFnUWxONnJnSmp4NDNVdlpuaVBLS3pRU01jX3hOYjJOcmg1R0xGWXdPaFRQYlVkTDE1RS02OEJjWWNQakFxV1p1QmEzRVJGWmZLaXVTc3ZISVQ5TkxIOXRORHAzSC1Tclh5U1dZUXItaXp2TWo2NFlNTUhhVWdaRjhlZlZQNUROelhXeGNpZF9hdVp2STR5ZjRzd1NJOHJUbG1SalNSUDdkYy1WOWtsYm5kaFpaLWhKaFFpR1lwc0xkVUlLMjVZTHdVTTYzRng0dVdnUGt0bEJoUkRydFU4N2RSUjdGMnRGS2lmcnJJNDhReklQeWwtQWpITng0OUIyRWlLVk5tNG1MR3pxT3ptYW9GQlRSeklwdzlQRjByLXZDanVPZ1pKZTVoemlhVVEwMGVrdDRxdnhWb2Fnb21BeGluT21DMEt3SnVLMWQtUzg1NENZZlBLNFZPSl9fVVdsdjBVdmJKbjU4dTFwVFF0M3Bxa3RNclVwVmVWRUlhY3lqQ2t3ZlQyWU1CZUpTOU80amU1d1BBbDBFZjRpZ1h1OXF3NllKdk8yTmxVVWdabWxVNHdheG1DRXdqeks4cFhrNlNTSk90NC1aZXdmM1IzeE8wdUdsUWxkdGZxbzR6OFdCaFk1eGs5cVU3c3ljS2k2dVZ6UUE5STdhaEs1a2JsRVF3dS04LXVZOFZnY3hQUWstMHdyTFgwd21ETHc?oc=5",
+      "title": "【HSBC】滙豐「賣甩」甲骨文數據中心項目貸款貸款額3億美元、終以約85折沽出項目曾向業主發「不可抗力」通知",
+      "date": "2026-11-17",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 9,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Named organisation: HSBC (+2)",
+     "Value 3億 (+1)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:yes",
+     "sector:Infrastructure & Construction"
+    ],
+    "first_seen": "2026-12-30T20:03:43+08:00",
+    "is_new": true
+   },
+   {
     "id": "a33402e25d34",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -23212,9 +25007,16 @@
       "title": "The government has received 16 expressions of interest for the designated site for the Modern Logistics Cluster in the Hung Shui Kiu/Ha Tsuen New Development Area.",
       "date": "2026-11-13",
       "user_source": ""
+     },
+     {
+      "name": "www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wU3hQa1VTVVpxOWVKUWR2RXZmaFZ1eEZ6RnhIY3ZKRDY2dmllUUZ3YV9qSHBJdFZrbjlZWGc5Q3N5YzFEWWZXQnpwS2FIWlZCMVFOOFQ4ejdOMEoyTWhqWF93bTVPWFJxdlRad2RMMA?oc=5",
+      "title": "16 Letters of Intent Received for the Selected Site in the Hung Shui Kiu/Ha Tsuen Modern Logistics Cluster in Hong Kong",
+      "date": "2026-11-13",
+      "user_source": ""
      }
     ],
-    "verification": "Corroborated by 2 outlets",
+    "verification": "Corroborated by 3 outlets",
     "score": 5,
     "level": "MEDIUM",
     "thresholds": [
@@ -23223,7 +25025,7 @@
     ],
     "reasons": [
      "AI infrastructure & property: Major infrastructure (+3)",
-     "Reported by 2 outlets (+1)",
+     "Reported by 3 outlets (+1)",
      "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
     ],
     "features": [
@@ -23359,66 +25161,6 @@
     "is_new": false
    },
    {
-    "id": "f9d52f7f1246",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "【Hong Kong Study Abroad Series】Lingnan University Advocates for Government Funding to Establish a Fund for the Development of a University Town. Lam Kwan-sing: Plans to Bid for Hung Shui Kiu and Negotiate with the Industry to Build a Data Center.",
-    "date": "2026-11-10",
-    "first_reported": "2026-11-10",
-    "month": "2026-11",
-    "company": "",
-    "building": "",
-    "area": "Northern Metropolis / NT North-West",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Infrastructure & Construction",
-     "Data Centre",
-     "Finance & Professional Services"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "明報新聞網",
-      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNU08yaHNzVEptSlBKU1NyOThGRklxRlhQSURHLXdFTzVCZnROT0hGQWtQUFJTb2h4VjZ4a3Nlam53SjdpSG9PVXAwRXZtQXZ1QXh4YkYxa3pUbVNld3VudXNPUlhUUTdzMzFhZ2JnRnVsS3NXLWNsT01pS01MN2NuWmNLeWw5aUNWVEZoNXd1ZlpUUmRNR0NjeEVGQmd6cTNKWVJuWTVRYjJ6a0dLRll6d3BtR0J3b3lEeXY1RENBcXpxOVhqa1lkeUdfVTI1WFFvMnIyV0g4NUF4TmFqTGlrTmNoa3phNGpqdVJ6OHlyTG15UTNNRlFhbGZLNmdhbTFPZ1RnaXhqUVE1MEhiT3VmN2gzQ0dDNmh2TlRuRWluUDZlY0ZjM2laVjcya0RrSVhVcFFOd0M5RlN4X3FWWE1ORzhnUzZLQldWSnhQZmE1THp1Wm5scWthTmJDS1JHR0ZScXZudzlaYUNlTDU3TTJodEppWjhCVHBTM2tOZUdJVGl5U3dJYTQyTGw0Qk5jOXVoTkNKVWxMV2w5LXMyREZuZlhXaUFmWmotV2ItVWQ2MktXdE5vSy0tTXFUbnl2dnM3c285cGxVZTV1MmRuSFA2SjZuc3NVemgxX2lpbU1iaVJsS1lpS0xuNGRGRFY3d0RJN0tkUDkxamZkSFBfLXBUYXZmV2FxY3d0TGJwbDJFRnI3WkgxSzFDandGSGd1SHdTc2dPZEw5VENiTktrYUUzV05lUGV5anBsM1AwSkZOa3F2ZFBLelh0U1d5QVhQcXp2MWNLWHdkQXNzMVVKclo0dHRuZ0d4N0xLNEFVdHd2M0ZiYU11eV9sTEdjNzdRX2ll?oc=5",
-      "title": "【Hong Kong Study Abroad Series】Lingnan University Advocates for Government Funding to Establish a Fund for the Development of a University Town. Lam Kwan-sing: Plans to Bid for Hung Shui Kiu and Negotiate with the Industry to Build a Data Center.",
-      "date": "2026-11-10",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Northern Metropolis / NT North-West",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:no",
-     "sector:Infrastructure & Construction"
-    ],
-    "headline_zh": "【留學香港系列】都大倡政府助融資 設基金發展大學城 林群聲：擬入標洪水橋 洽業界建數據中心",
-    "first_seen": "2026-12-03T12:05:08+08:00",
-    "is_new": false
-   },
-   {
     "id": "7730a301dd9f",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -23482,6 +25224,66 @@
      "sector:Infrastructure & Construction"
     ],
     "first_seen": "2026-12-16T17:54:37+08:00",
+    "is_new": false
+   },
+   {
+    "id": "f9d52f7f1246",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "【Hong Kong Study Abroad Series】Lingnan University Advocates for Government Funding to Establish a Fund for the Development of a University Town. Lam Kwan-sing: Plans to Bid for Hung Shui Kiu and Negotiate with the Industry to Build a Data Center.",
+    "date": "2026-11-10",
+    "first_reported": "2026-11-10",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Northern Metropolis / NT North-West",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Data Centre",
+     "Finance & Professional Services"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMigAVBVV95cUxNU08yaHNzVEptSlBKU1NyOThGRklxRlhQSURHLXdFTzVCZnROT0hGQWtQUFJTb2h4VjZ4a3Nlam53SjdpSG9PVXAwRXZtQXZ1QXh4YkYxa3pUbVNld3VudXNPUlhUUTdzMzFhZ2JnRnVsS3NXLWNsT01pS01MN2NuWmNLeWw5aUNWVEZoNXd1ZlpUUmRNR0NjeEVGQmd6cTNKWVJuWTVRYjJ6a0dLRll6d3BtR0J3b3lEeXY1RENBcXpxOVhqa1lkeUdfVTI1WFFvMnIyV0g4NUF4TmFqTGlrTmNoa3phNGpqdVJ6OHlyTG15UTNNRlFhbGZLNmdhbTFPZ1RnaXhqUVE1MEhiT3VmN2gzQ0dDNmh2TlRuRWluUDZlY0ZjM2laVjcya0RrSVhVcFFOd0M5RlN4X3FWWE1ORzhnUzZLQldWSnhQZmE1THp1Wm5scWthTmJDS1JHR0ZScXZudzlaYUNlTDU3TTJodEppWjhCVHBTM2tOZUdJVGl5U3dJYTQyTGw0Qk5jOXVoTkNKVWxMV2w5LXMyREZuZlhXaUFmWmotV2ItVWQ2MktXdE5vSy0tTXFUbnl2dnM3c285cGxVZTV1MmRuSFA2SjZuc3NVemgxX2lpbU1iaVJsS1lpS0xuNGRGRFY3d0RJN0tkUDkxamZkSFBfLXBUYXZmV2FxY3d0TGJwbDJFRnI3WkgxSzFDandGSGd1SHdTc2dPZEw5VENiTktrYUUzV05lUGV5anBsM1AwSkZOa3F2ZFBLelh0U1d5QVhQcXp2MWNLWHdkQXNzMVVKclo0dHRuZ0d4N0xLNEFVdHd2M0ZiYU11eV9sTEdjNzdRX2ll?oc=5",
+      "title": "【Hong Kong Study Abroad Series】Lingnan University Advocates for Government Funding to Establish a Fund for the Development of a University Town. Lam Kwan-sing: Plans to Bid for Hung Shui Kiu and Negotiate with the Industry to Build a Data Center.",
+      "date": "2026-11-10",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 6,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Team feedback on similar items: +0.4 level on average across 2 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Northern Metropolis / NT North-West",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:no",
+     "sector:Infrastructure & Construction"
+    ],
+    "headline_zh": "【留學香港系列】都大倡政府助融資 設基金發展大學城 林群聲：擬入標洪水橋 洽業界建數據中心",
+    "first_seen": "2026-12-03T12:05:08+08:00",
     "is_new": false
    },
    {
@@ -23602,6 +25404,75 @@
     "is_new": false
    },
    {
+    "id": "35830f7f8f9c",
+    "kind": "infra",
+    "theme_label": "AI infrastructure & property",
+    "category": "Data centre / AI infrastructure",
+    "headline": "DayOne Secures $237 Million Loan for Hong Kong Data Center",
+    "date": "2026-11-05",
+    "first_reported": "2026-11-05",
+    "month": "2026-11",
+    "company": "DayOne",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "$237 Million",
+    "sectors": [
+     "Infrastructure & Construction",
+     "Data Centre"
+    ],
+    "sector": "Infrastructure & Construction",
+    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
+    "pitch": "",
+    "actions": [
+     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
+     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
+     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
+     "Update Status after each contact."
+    ],
+    "links": [
+     {
+      "label": "LinkedIn: facilities / workplace lead",
+      "url": "https://www.linkedin.com/search/results/people/?keywords=DayOne%20Hong%20Kong%20facilities"
+     },
+     {
+      "label": "Search: Hong Kong office address",
+      "url": "https://www.google.com/search?q=DayOne%20Hong%20Kong%20office%20address"
+     }
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnBsZWRYcGhGOXlRX1lTbDQtVFdRYnRPd3UyQnhhWHR3dV8xTWxBQVR2ampyLUx2VkFZa2pCcGRiQWZIUXkyc2MxWDhZZUhhbWlRcXF3SW9pRHRPLWlOTFNzMzYwUkRHM2haY09zRnhKVTB5THNKV2huR29uczlMbElEZjhaWWNFV0NfME1JOS1BRi1OeVdpdlJOWThvYlFvbXJEdXF2emF0N2dK?oc=5",
+      "title": "DayOne Secures $237 Million Loan for Hong Kong Data Center",
+      "date": "2026-11-05",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 9,
+    "level": "HIGH",
+    "thresholds": [
+     6,
+     4
+    ],
+    "reasons": [
+     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
+     "Named organisation: DayOne (+2)",
+     "Value $237 Million (+1)",
+     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Data centre / AI infrastructure",
+     "kind:infra",
+     "named:yes",
+     "sector:Infrastructure & Construction"
+    ],
+    "first_seen": "2026-12-30T20:03:43+08:00",
+    "is_new": true
+   },
+   {
     "id": "09020e273cf5",
     "kind": "infra",
     "theme_label": "AI infrastructure & property",
@@ -23657,75 +25528,6 @@
      "sector:Infrastructure & Construction"
     ],
     "headline_zh": "紅磡海濱綜合重建項目主打住宅 合共提供222萬呎樓面",
-    "first_seen": "2026-12-03T12:05:08+08:00",
-    "is_new": false
-   },
-   {
-    "id": "069c79c793c5",
-    "kind": "infra",
-    "theme_label": "AI infrastructure & property",
-    "category": "Data centre / AI infrastructure",
-    "headline": "DayOne Secures $237 Million Loan for Hong Kong Data Center",
-    "date": "2026-11-04",
-    "first_reported": "2026-11-04",
-    "month": "2026-11",
-    "company": "DayOne",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "$237 Million",
-    "sectors": [
-     "Infrastructure & Construction",
-     "Data Centre"
-    ],
-    "sector": "Infrastructure & Construction",
-    "who": "Developer project director, main contractor, M&E / ELV consultant, data-centre operator security & facilities heads",
-    "pitch": "",
-    "actions": [
-     "Identify the operator / developer, main contractor and M&E consultant from the article or the developer's announcement.",
-     "Ask for the security design and procurement timeline (perimeter, access control and mantraps, CCTV and analytics, control room).",
-     "Offer integrated data-centre security: specialist guarding, screening, SOC remote viewing and MySecuritas audit reporting.",
-     "Update Status after each contact."
-    ],
-    "links": [
-     {
-      "label": "LinkedIn: facilities / workplace lead",
-      "url": "https://www.linkedin.com/search/results/people/?keywords=DayOne%20Hong%20Kong%20facilities"
-     },
-     {
-      "label": "Search: Hong Kong office address",
-      "url": "https://www.google.com/search?q=DayOne%20Hong%20Kong%20office%20address"
-     }
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnBsZWRYcGhGOXlRX1lTbDQtVFdRYnRPd3UyQnhhWHR3dV8xTWxBQVR2ampyLUx2VkFZa2pCcGRiQWZIUXkyc2MxWDhZZUhhbWlRcXF3SW9pRHRPLWlOTFNzMzYwUkRHM2haY09zRnhKVTB5THNKV2huR29uczlMbElEZjhaWWNFV0NfME1JOS1BRi1OeVdpdlJOWThvYlFvbXJEdXF2emF0N2dK?oc=5",
-      "title": "DayOne Secures $237 Million Loan for Hong Kong Data Center",
-      "date": "2026-11-04",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 9,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "AI infrastructure & property: Data centre / AI infrastructure (+5)",
-     "Named organisation: DayOne (+2)",
-     "Value $237 Million (+1)",
-     "Team feedback on similar items: +0.3 level on average across 6 re-ratings (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Data centre / AI infrastructure",
-     "kind:infra",
-     "named:yes",
-     "sector:Infrastructure & Construction"
-    ],
     "first_seen": "2026-12-03T12:05:08+08:00",
     "is_new": false
    },
@@ -23903,7 +25705,7 @@
     ],
     "headline_zh": "港金所擬荃灣建黃金倉庫 容量500噸 料明年首季落成",
     "first_seen": "2026-12-30T10:51:21+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "648c485f5ab8",
@@ -25159,66 +26961,6 @@
     "is_new": false
    },
    {
-    "id": "6b912ded371b",
-    "kind": "luxury",
-    "theme_label": "Luxury new stores",
-    "category": "Luxury store opening / relocation / refurbishment",
-    "headline": "Tenants in Causeway Bay's Russell Street are downgrading. A convenience store is moving in again after 12 years! The former Prada flagship store had a rent of up to HK$450 per square foot.",
-    "date": "2026-11-18",
-    "first_reported": "2026-11-18",
-    "month": "2026-11",
-    "company": "",
-    "building": "",
-    "area": "Causeway Bay",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Luxury & HNW Goods",
-     "Retail & Consumer"
-    ],
-    "sector": "Luxury & HNW Goods",
-    "who": "Brand retail / store operations director, regional loss-prevention head, the mall's security & operations manager",
-    "pitch": "",
-    "actions": [
-     "Identify the brand's retail operations / loss-prevention lead and the landlord's mall security manager.",
-     "Get the fit-out and opening timeline: security design is fixed early in a store fit-out.",
-     "Pitch luxury retail protection: CCTV with analytics, access control, high-grade intruder alarms with SOC response, trained guarding and VIP / launch-event security.",
-     "Update Status after each contact."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQT2p4YjduQy1xMktsMndtdVJfT3Z6ZUtUSHhCSlBpN3hXc09lR1FKUlN6bDZ5YjVhNnFXVXA0cW1GUTF0SHZZbDBvZDNucnBxMFoxZFNCbFdIdGZDNzkteHgyRGhPM0VKOTBzY0hBNjVoODItVHhSVFRzdXhSYnIwZTNoVmk5enJ2Q1JEbktpRnJ4M2lnRzZDR1Y0cHgyM3pmWHlxamFuMlVJZV8zWDJfX2VJcFQzRXN0OXFrejlCUlFrNUE5Vnp5Z0J0SXNNMkxQME16SVllTGpiSXQ2Z2hJeS1WUjBGV0JQX1VwQ1BPMTRucUF6TFVpSlRSLWFNLWs4X1hxemxlME45ZlB1Ymp2TE93MWtVTmlXV2ZnMkFjQnEybFkycTZwaGNUOUlvS3Z3eThmQ2JHN1V2TFdrVXRIXy1tcHJzVXRRSzB6TnNRck4weHU1bV92ZnhzeHVHUjIwTlN6U2lPX0Rld2hvX1NYZlJoVlEzN3k2UjhOak5DaXMwN3NuWnVfaW5OWXNJLXpHT05IelRVVmo4cU5TbWo4SFBTT3o3TVYybDBRY0YwYjFOQ082Z2YzN090TFVQY1otZTFvdjhQWkl4dw?oc=5",
-      "title": "Tenants in Causeway Bay's Russell Street are downgrading. A convenience store is moving in again after 12 years! The former Prada flagship store had a rent of up to HK$450 per square foot.",
-      "date": "2026-11-18",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 6,
-    "level": "HIGH",
-    "thresholds": [
-     6,
-     4
-    ],
-    "reasons": [
-     "Luxury new stores: Luxury store opening / relocation / refurbishment (+4)",
-     "Recognised luxury brand (+1)",
-     "Prime retail district: Causeway Bay (+1)"
-    ],
-    "features": [
-     "area:Causeway Bay",
-     "category:Luxury store opening / relocation / refurbishment",
-     "kind:luxury",
-     "named:no",
-     "sector:Luxury & HNW Goods"
-    ],
-    "headline_zh": "銅鑼灣羅素街租戶降級 便利店12年後再度進駐！昔日Prada旗艦店呎租高達450元",
-    "first_seen": "2026-12-07T23:52:41+08:00",
-    "is_new": false
-   },
-   {
     "id": "90748cc03028",
     "kind": "luxury",
     "theme_label": "Luxury new stores",
@@ -25359,8 +27101,8 @@
       "user_source": ""
      },
      {
-      "name": "New Monday",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOR21DTkd1ZTFGQnBZQ0F1TEpFZG80MXB2Ml9OTDRtcEpjdlA0WGVGR01RWGJsMGdBaTJQWXZ6aGhkYzRaRE1HY0s1QkMtSFBiRUhib1hJdTRnbm1Ha2ZTNDlNYUstQ0NDSXpoa0VUVC1VbWZJemFqZFhUMlR1ZTFPOHl0ZXlXSjgyZ3dKN2VKZktXUm05WlhRUlZidGpzYWRQcUhNOEdFbVhmSngwSlAyWE1fYW8tSmNZSFlfaFhhZXJaOFNTWmNMZTR5TGFqS2ZJVUNqUWRSeFQtQmk5bjd3c2cwemVFQ1NBLUk2MGNnckNWOU5QeFFJc2JPNFFIeHdtWjNPbW4zZ1RXRjVw?oc=5",
+      "name": "Sundaykiss",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQekpPZmRFck9oZ1lOLUxleGxnUGlCcG1ZZ293R3ZZSWx5VmFRLW9FYWlMN3dXa2tqdUhaZXBNckVGU1ctNFVTdVZHYVRmQ1ZqQ19tbXpDT2drSUF4TDFTS3dvbEJuQkc1MDN1RnZBb19oTm9QUnFOV0paUm5kaF9uN09BY3UwTXBwS2c3OXlFeGs3ZXE2bkVXdy1MUkxDYlRoNDNrTldGTFhGQi1YeEFGb3lZanBzekNQblJTNjFkQzdwZk9NQkVtNEpXSGgtUTZ6X095cFV3ajZudXk4VkUtLURoUllSZUNMaXpzVkNfUkZtX3FjVlZRZGphX0dmcWYxVG5LeGdjOTFvSXBlMUJsRFk1ZER0bk9Pdnc?oc=5",
       "title": "Nicholas Tse made a stylish appearance at the opening ceremony of the Rolex flagship store on Canton Road, praising Joey Yung's condition and expressing anticipation for her Kai Tak concert.",
       "date": "2026-11-07",
       "user_source": ""
@@ -25408,7 +27150,7 @@
       "user_source": ""
      }
     ],
-    "verification": "Corroborated by 10 outlets",
+    "verification": "Corroborated by 11 outlets",
     "score": 7,
     "level": "HIGH",
     "thresholds": [
@@ -25419,7 +27161,7 @@
      "Luxury new stores: Luxury store opening / relocation / refurbishment (+4)",
      "Named organisation: Rolex (+2)",
      "Recognised luxury brand (+1)",
-     "Reported by 10 outlets (+1)",
+     "Reported by 11 outlets (+1)",
      "Team feedback on similar items: -0.5 level on average across 3 re-ratings (-1)"
     ],
     "features": [
@@ -25489,7 +27231,7 @@
     ],
     "headline_zh": "前私隱專員倡企業設資料保障主任 指外泄頻因權責不清法例落後 促建機構違例名冊",
     "first_seen": "2026-12-30T10:51:21+08:00",
-    "is_new": true
+    "is_new": false
    },
    {
     "id": "45b8d0522d6f",
@@ -25549,11 +27291,11 @@
     "is_new": false
    },
    {
-    "id": "b299cd4a8f82",
+    "id": "b6fb2dd59e95",
     "kind": "security",
     "theme_label": "Security industry news",
     "category": "Security incident",
-    "headline": "Man arrested after knifepoint gold-chain robbery at Sham Shui Po jewellery store",
+    "headline": "Man arrested after knifepoint robbery at Hong Kong jewellery shop",
     "date": "2026-12-21",
     "first_reported": "2026-12-21",
     "month": "2026-12",
@@ -25579,13 +27321,6 @@
     "links": [],
     "sources": [
      {
-      "name": "China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGNZVkQxNzVBLS1UbUJhbjBzck9kY0hueHpaQXZYcmR5TElabXVRZnFtaGVFTjE2QUlMSjIzNXhFVXpJTFMwVm9WbEVMVWJSaDA1ek94ZkR3QldENDdUN3hoUTVrblhGRzBxYlNDUTNCSjV0bTI1VnI4RFc2Yjl6MjVEREo4SmgxUEJ5aVNfdk1NVDgtRVM5WTYwUTVCUEto?oc=5",
-      "title": "Man arrested after knifepoint gold-chain robbery at Sham Shui Po jewellery store",
-      "date": "2026-12-21",
-      "user_source": ""
-     },
-     {
       "name": "South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVjY3UzN3OWVJM0RySm1XaFk4VDV3SUI2aEtYdnVCbFFyQjhBSGk5OGFsb2hVMUVITVAzUEUyWld5clI2UVpqcGNoeFMtYU5LaTAwZlo4SHVBbm1nQ3k1dlBSZVFwa3dSX29KQzduVkdmZWU0b3BmSlhVZzMxY1ZuRmxvUWlXN1lZSHV1eUVBcEE0alItdG9jVkczZ0VsNGY2TlRsN0pSbHJiaU51N3Zvb1JSV3d5d2d4RFRTeGJpSXV4UEk0cERr0gHHAUFVX3lxTE51MnpsUTIyd3FwU2pwTjJUNXh6TEpkanFzZ1RJQmx6VGxqVnJwZ3RNTzV1N2kydUVZd1RzRnVUUHNhVUhrT2Q0ZUVjNDFMdkNmR0tCamtyV2N2Y25wN1YzQTJkWXNsY01hTllieE9hV0VFTWUzbjEyVmRRdHB0X0hiaWROdUtrT0tGYVlMd0s1R256NkVrcG9vaXhyWGlVQklYQ0Zldl9OQ2ZHeWE2U3d6MWR1YW8weTdPR3FmQjZHM2VoNldDWEE?oc=5",
       "title": "Man arrested after knifepoint robbery at Hong Kong jewellery shop",
@@ -25593,14 +27328,14 @@
       "user_source": ""
      },
      {
-      "name": "The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWtZMEtZOGVWM2p5NktITjB1S3BWNjAxQy1Lay1jRmZpZ3MxQlNBZEJWcFRJTEwycUE3bnRGMFRWRUhsdDVqUGhuRG56Vmo5ZU5ZeldFVGEzdVQ5UTQ1TktvSzdHa1VlN0xleTExNHZTNUIzckU2aGtjeVlXU3RSWm5tRFlfT3gtSVRoYzJUMFNmWDgybktTVURUWmQ0YzBxb01KYU83YXR2TEtIb1VJbFdhN2xGX2ExNWU1RE1YeVBhMlh5VEJxNQ?oc=5",
-      "title": "Man arrested after knifepoint gold-chain robbery at Sham Shui Po jewelry store",
+      "name": "China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGNZVkQxNzVBLS1UbUJhbjBzck9kY0hueHpaQXZYcmR5TElabXVRZnFtaGVFTjE2QUlMSjIzNXhFVXpJTFMwVm9WbEVMVWJSaDA1ek94ZkR3QldENDdUN3hoUTVrblhGRzBxYlNDUTNCSjV0bTI1VnI4RFc2Yjl6MjVEREo4SmgxUEJ5aVNfdk1NVDgtRVM5WTYwUTVCUEto?oc=5",
+      "title": "Man arrested after knifepoint gold-chain robbery at Sham Shui Po jewellery store",
       "date": "2026-12-21",
       "user_source": ""
      }
     ],
-    "verification": "Corroborated by 3 outlets",
+    "verification": "Corroborated by 2 outlets",
     "score": 4,
     "level": "MEDIUM",
     "thresholds": [
@@ -25610,7 +27345,7 @@
     "reasons": [
      "Security industry news: Security incident (+2)",
      "High-value target (jewellery, bank, warehouse, data centre…) (+2)",
-     "Reported by 3 outlets (+1)",
+     "Reported by 2 outlets (+1)",
      "Team feedback on similar items: -0.6 level on average across 2 re-ratings (-1)"
     ],
     "features": [
@@ -25620,7 +27355,7 @@
      "named:no",
      "sector:Security & Safety"
     ],
-    "first_seen": "2026-12-22T19:52:45+08:00",
+    "first_seen": "2026-12-22T01:01:57+08:00",
     "is_new": false
    },
    {
@@ -25928,6 +27663,63 @@
     "is_new": false
    },
    {
+    "id": "4c3afed9555a",
+    "kind": "security",
+    "theme_label": "Security industry news",
+    "category": "Legislation / licensing / privacy",
+    "headline": "Proposed Amendments to the Personal Data (Privacy) Ordinance: Maximum Penalty for Violations Raised to HK$8 Million - Hong Kong",
+    "date": "2026-12-17",
+    "first_reported": "2026-12-17",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Security & Safety"
+    ],
+    "sector": "Security & Safety",
+    "who": "Account managers, security consultants and the clients most exposed to the topic",
+    "pitch": "",
+    "actions": [
+     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
+     "Brief account managers and operations on the impact on Securitas services and client requirements.",
+     "Send affected clients a short advisory and offer a compliance review.",
+     "Update Status once shared."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ncVNka2pFZTlxc01hSC1vUHgyQTRYY1F1OEZLc3ZRTGJSOEdaX012WklFNDRFX0hCRmFVOEROZGJUcmpxdElqN2ZYYmlFbGkwV3BNM1ZidzBLNndrWC1mUm5uUWtGLXVBRTduZFQycko?oc=5",
+      "title": "Proposed Amendments to the Personal Data (Privacy) Ordinance: Maximum Penalty for Violations Raised to HK$8 Million - Hong Kong",
+      "date": "2026-12-17",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 3,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     3
+    ],
+    "reasons": [
+     "Security industry news: Legislation / licensing / privacy (+3)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Legislation / licensing / privacy",
+     "kind:security",
+     "named:no",
+     "sector:Security & Safety"
+    ],
+    "headline_zh": "《私隱條例》擬修訂違規最高罰800萬元- 香港",
+    "first_seen": "2026-12-30T20:03:43+08:00",
+    "is_new": true
+   },
+   {
     "id": "164322831d35",
     "kind": "security",
     "theme_label": "Security industry news",
@@ -26007,63 +27799,6 @@
     "is_new": false
    },
    {
-    "id": "df924fb33e93",
-    "kind": "security",
-    "theme_label": "Security industry news",
-    "category": "Legislation / licensing / privacy",
-    "headline": "Proposed Amendments to the Personal Data (Privacy) Ordinance: Maximum Penalty of HK$8 Million for Violations, Data Breaches Must Be Reported Within 48 Hours - Hong Kong News",
-    "date": "2026-12-16",
-    "first_reported": "2026-12-16",
-    "month": "2026-12",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Security & Safety"
-    ],
-    "sector": "Security & Safety",
-    "who": "Account managers, security consultants and the clients most exposed to the topic",
-    "pitch": "",
-    "actions": [
-     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
-     "Brief account managers and operations on the impact on Securitas services and client requirements.",
-     "Send affected clients a short advisory and offer a compliance review.",
-     "Update Status once shared."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8weG40LVprYVhXMkY1Z0hQUHZvUk83Q01EcDlia1pUZHFnWmVla3loXzh4V0ZJOW11SklGQ0JKUDViYktlNTVvN3ZQR3RTdU4wUGtja0psejBnR1F4TWN0aHY5TTE2TVRKNm1TUmFQRUhPNjd1?oc=5",
-      "title": "Proposed Amendments to the Personal Data (Privacy) Ordinance: Maximum Penalty of HK$8 Million for Violations, Data Breaches Must Be Reported Within 48 Hours - Hong Kong News",
-      "date": "2026-12-16",
-      "user_source": ""
-     }
-    ],
-    "verification": "Single outlet: open source to confirm",
-    "score": 3,
-    "level": "MEDIUM",
-    "thresholds": [
-     6,
-     3
-    ],
-    "reasons": [
-     "Security industry news: Legislation / licensing / privacy (+3)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:Legislation / licensing / privacy",
-     "kind:security",
-     "named:no",
-     "sector:Security & Safety"
-    ],
-    "headline_zh": "《私隱條例》擬修訂違規最高罰800萬元機構資料外洩須48小時內通報- 港聞",
-    "first_seen": "2026-12-25T19:41:08+08:00",
-    "is_new": false
-   },
-   {
     "id": "f59e55023902",
     "kind": "security",
     "theme_label": "Security industry news",
@@ -26118,6 +27853,64 @@
      "sector:Security & Safety"
     ],
     "first_seen": "2026-12-16T17:54:37+08:00",
+    "is_new": false
+   },
+   {
+    "id": "ace47188af3f",
+    "kind": "security",
+    "theme_label": "Security industry news",
+    "category": "Legislation / licensing / privacy",
+    "headline": "The Privacy Commissioner's Office Launches New Edition of the \"Social Media Guidelines\" to Highlight Privacy Risks. The Innovation and Technology Bureau Collaborates with Experts to Address Cyberattacks - Hong Kong News",
+    "date": "2026-12-09",
+    "first_reported": "2026-12-09",
+    "month": "2026-12",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Security & Safety",
+     "AI & Technology"
+    ],
+    "sector": "Security & Safety",
+    "who": "Account managers, security consultants and the clients most exposed to the topic",
+    "pitch": "",
+    "actions": [
+     "Summarise what changes (guarding manpower, licensing, CCTV, facial recognition, footage storage) and when.",
+     "Brief account managers and operations on the impact on Securitas services and client requirements.",
+     "Send affected clients a short advisory and offer a compliance review.",
+     "Update Status once shared."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JczFjSmxJcExtcDdUMnVFa05kOFNoRi1Rb0NlY3EwSFpMZkNiQlY2ZjM2cjZZX2hJVTE2cVVmdG5RVkJYVk5fVFRGc28ya3dxVVYxV0s2MFpoQUl4TVBqTnFTMFgxRExjRkpuRy1qVG4zd2ty?oc=5",
+      "title": "The Privacy Commissioner's Office Launches New Edition of the \"Social Media Guidelines\" to Highlight Privacy Risks. The Innovation and Technology Bureau Collaborates with Experts to Address Cyberattacks - Hong Kong News",
+      "date": "2026-12-09",
+      "user_source": ""
+     }
+    ],
+    "verification": "Single outlet: open source to confirm",
+    "score": 3,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     3
+    ],
+    "reasons": [
+     "Security industry news: Legislation / licensing / privacy (+3)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:Legislation / licensing / privacy",
+     "kind:security",
+     "named:no",
+     "sector:Security & Safety"
+    ],
+    "headline_zh": "私隱署推新版《社媒指引》 提醒私隱風險創科局夥專家研應對網攻- 港聞",
+    "first_seen": "2026-12-18T18:41:06+08:00",
     "is_new": false
    },
    {
@@ -26822,6 +28615,71 @@
     "is_new": false
    },
    {
+    "id": "9bc6e1575832",
+    "kind": "security",
+    "theme_label": "Security industry news",
+    "category": "CCTV / AI / facial recognition",
+    "headline": "The facial recognition feature of Hong Kong's police surveillance system will go live later this month.",
+    "date": "2026-11-06",
+    "first_reported": "2026-11-06",
+    "month": "2026-11",
+    "company": "",
+    "building": "",
+    "area": "Hong Kong (district not stated)",
+    "size_txt": "",
+    "value_txt": "",
+    "sectors": [
+     "Security & Safety"
+    ],
+    "sector": "Security & Safety",
+    "who": "Account managers, security consultants and the clients most exposed to the topic",
+    "pitch": "",
+    "actions": [
+     "Read the article and note the technology, the user organisation and any privacy conditions.",
+     "Use it as a talking point with ES clients: analytics, privacy-by-design, integration and operational use.",
+     "Flag to the ES product team if a vendor or partnership opportunity appears.",
+     "Update Status once shared."
+    ],
+    "links": [],
+    "sources": [
+     {
+      "name": "www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14cWlIUm5XcF9vSG9YcWppMFB1WkREYVFvaXh5WDV3Um94N3VGdkgwNVFuX1U5R3FmdUdxT1pVQ2NqcFBCakhLRm5tNWxzZlIxNTJiR1NDRGhOMXBHSUdudEhrZWF0T2o2YVRaQW9pYw?oc=5",
+      "title": "The facial recognition feature of Hong Kong's police surveillance system will go live later this month.",
+      "date": "2026-11-06",
+      "user_source": ""
+     },
+     {
+      "name": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81RURWNUZWX2pVMGphSTNweU9sU0JJUTRBVEFWQVhmQ18tby1oWlRjXzV2ckxESUxySkpMU01fZ2pQdlU3VzdDTVpjcjRVaWhHeTdmRUdKYzlGQdIBX0FVX3lxTE5kdlF1STZOTmpuRW5VbFJraG1KbXM3S0VCQkwzcUgzdUpFMzl3YkQ5clBMblhBNFdpU2M0QkJzTkdVbTUzb2VhTm52NXJ4ZDhNQ2pPYktUV2ZUUVo0UFlz?oc=5",
+      "title": "Hong Kong's enhanced urban surveillance system incorporates facial recognition technology.",
+      "date": "2026-11-06",
+      "user_source": ""
+     }
+    ],
+    "verification": "Corroborated by 2 outlets",
+    "score": 3,
+    "level": "MEDIUM",
+    "thresholds": [
+     6,
+     3
+    ],
+    "reasons": [
+     "Security industry news: CCTV / AI / facial recognition (+2)",
+     "Reported by 2 outlets (+1)"
+    ],
+    "features": [
+     "area:Hong Kong (district not stated)",
+     "category:CCTV / AI / facial recognition",
+     "kind:security",
+     "named:no",
+     "sector:Security & Safety"
+    ],
+    "headline_zh": "香港警方監控系統人臉識別功能本月下旬上線",
+    "first_seen": "2026-12-12T19:54:11+08:00",
+    "is_new": false
+   },
+   {
     "id": "e1903039e375",
     "kind": "security",
     "theme_label": "Security industry news",
@@ -26885,71 +28743,6 @@
     ],
     "headline_zh": "「銳眼計劃」閉路電視本月加入人工智能人臉識別 警稱可加快調查",
     "first_seen": "2026-12-03T12:05:08+08:00",
-    "is_new": false
-   },
-   {
-    "id": "9bc6e1575832",
-    "kind": "security",
-    "theme_label": "Security industry news",
-    "category": "CCTV / AI / facial recognition",
-    "headline": "The facial recognition feature of Hong Kong's police surveillance system will go live later this month.",
-    "date": "2026-11-06",
-    "first_reported": "2026-11-06",
-    "month": "2026-11",
-    "company": "",
-    "building": "",
-    "area": "Hong Kong (district not stated)",
-    "size_txt": "",
-    "value_txt": "",
-    "sectors": [
-     "Security & Safety"
-    ],
-    "sector": "Security & Safety",
-    "who": "Account managers, security consultants and the clients most exposed to the topic",
-    "pitch": "",
-    "actions": [
-     "Read the article and note the technology, the user organisation and any privacy conditions.",
-     "Use it as a talking point with ES clients: analytics, privacy-by-design, integration and operational use.",
-     "Flag to the ES product team if a vendor or partnership opportunity appears.",
-     "Update Status once shared."
-    ],
-    "links": [],
-    "sources": [
-     {
-      "name": "www.hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14cWlIUm5XcF9vSG9YcWppMFB1WkREYVFvaXh5WDV3Um94N3VGdkgwNVFuX1U5R3FmdUdxT1pVQ2NqcFBCakhLRm5tNWxzZlIxNTJiR1NDRGhOMXBHSUdudEhrZWF0T2o2YVRaQW9pYw?oc=5",
-      "title": "The facial recognition feature of Hong Kong's police surveillance system will go live later this month.",
-      "date": "2026-11-06",
-      "user_source": ""
-     },
-     {
-      "name": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81RURWNUZWX2pVMGphSTNweU9sU0JJUTRBVEFWQVhmQ18tby1oWlRjXzV2ckxESUxySkpMU01fZ2pQdlU3VzdDTVpjcjRVaWhHeTdmRUdKYzlGQdIBX0FVX3lxTE5kdlF1STZOTmpuRW5VbFJraG1KbXM3S0VCQkwzcUgzdUpFMzl3YkQ5clBMblhBNFdpU2M0QkJzTkdVbTUzb2VhTm52NXJ4ZDhNQ2pPYktUV2ZUUVo0UFlz?oc=5",
-      "title": "Hong Kong's enhanced urban surveillance system incorporates facial recognition technology.",
-      "date": "2026-11-06",
-      "user_source": ""
-     }
-    ],
-    "verification": "Corroborated by 2 outlets",
-    "score": 3,
-    "level": "MEDIUM",
-    "thresholds": [
-     6,
-     3
-    ],
-    "reasons": [
-     "Security industry news: CCTV / AI / facial recognition (+2)",
-     "Reported by 2 outlets (+1)"
-    ],
-    "features": [
-     "area:Hong Kong (district not stated)",
-     "category:CCTV / AI / facial recognition",
-     "kind:security",
-     "named:no",
-     "sector:Security & Safety"
-    ],
-    "headline_zh": "香港警方監控系統人臉識別功能本月下旬上線",
-    "first_seen": "2026-12-12T19:54:11+08:00",
     "is_new": false
    },
    {
@@ -27104,7 +28897,7 @@
    "group": "Events",
    "name": "AmCham HK events",
    "ok": true,
-   "count": 8
+   "count": 0
   },
   {
    "group": "Events",
@@ -27116,14 +28909,13 @@
    "group": "Events",
    "name": "BritCham HK events",
    "ok": true,
-   "count": 54
+   "count": 0
   },
   {
    "group": "Events",
    "name": "HKCEC event calendar",
-   "ok": false,
-   "count": 0,
-   "error": "<HTTPError 403: 'Forbidden'>"
+   "ok": true,
+   "count": 32
   },
   {
    "group": "Events",
@@ -27141,7 +28933,7 @@
    "group": "Events",
    "name": "Official event websites (data centre, art, HNW)",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "group": "Property",
@@ -27177,13 +28969,13 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" leases floors tower",
    "ok": true,
-   "count": 40
+   "count": 42
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office \"moves to\" Central OR \"Island East\" OR \"Kowloon East\" OR \"West Kowloon\" OR Admiralty OR \"Quarry Bay\"",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "group": "Property",
@@ -27195,19 +28987,19 @@
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office lease \"sq ft\"",
    "ok": true,
-   "count": 47
+   "count": 46
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" office relocation",
    "ok": true,
-   "count": 74
+   "count": 73
   },
   {
    "group": "Property",
    "name": "News search (EN): \"Hong Kong\" relocates headquarters tower",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "group": "Property",
@@ -27225,7 +29017,7 @@
    "group": "Property",
    "name": "News search (EN): \"opens Hong Kong office\"",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "group": "Property",
@@ -27237,7 +29029,7 @@
    "group": "Property",
    "name": "News search (EN): asianinvestor.net",
    "ok": true,
-   "count": 50
+   "count": 52
   },
   {
    "group": "Property",
@@ -27255,7 +29047,7 @@
    "group": "Property",
    "name": "News search (EN): campaignasia.com",
    "ok": true,
-   "count": 48
+   "count": 47
   },
   {
    "group": "Property",
@@ -27357,7 +29149,7 @@
    "group": "Property",
    "name": "News search (EN): therealdeal.com",
    "ok": true,
-   "count": 88
+   "count": 86
   },
   {
    "group": "Property",
@@ -27375,7 +29167,7 @@
    "group": "Property",
    "name": "News search (EN): w.media",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "group": "Property",
@@ -27399,13 +29191,13 @@
    "group": "Property",
    "name": "News search (中文): dotdotnews.com",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "group": "Property",
    "name": "News search (中文): etnet.com.hk",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "group": "Property",
@@ -27423,7 +29215,7 @@
    "group": "Property",
    "name": "News search (中文): hkej.com",
    "ok": true,
-   "count": 74
+   "count": 69
   },
   {
    "group": "Property",
@@ -27435,7 +29227,7 @@
    "group": "Property",
    "name": "News search (中文): i-cable.com",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "group": "Property",
@@ -27447,7 +29239,7 @@
    "group": "Property",
    "name": "News search (中文): now.com",
    "ok": true,
-   "count": 92
+   "count": 94
   },
   {
    "group": "Property",
@@ -27459,7 +29251,7 @@
    "group": "Property",
    "name": "News search (中文): orangenews.hk",
    "ok": true,
-   "count": 29
+   "count": 34
   },
   {
    "group": "Property",
@@ -27471,7 +29263,7 @@
    "group": "Property",
    "name": "News search (中文): takungpao.com",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "group": "Property",
@@ -27489,31 +29281,31 @@
    "group": "Property",
    "name": "News search (中文): 億購 商廈 OR 寫字樓 OR 工廈",
    "ok": true,
-   "count": 74
+   "count": 73
   },
   {
    "group": "Property",
    "name": "News search (中文): 商廈 樓層 成交 億",
    "ok": true,
-   "count": 72
+   "count": 74
   },
   {
    "group": "Property",
    "name": "News search (中文): 寫字樓 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 68
+   "count": 72
   },
   {
    "group": "Property",
    "name": "News search (中文): 工廈 億 購入 OR 沽 OR 接貨",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "group": "Property",
    "name": "News search (中文): 承租 寫字樓 樓面 總部",
    "ok": true,
-   "count": 24
+   "count": 26
   },
   {
    "group": "Property",
@@ -27525,19 +29317,19 @@
    "group": "Property",
    "name": "News search (中文): 租用 甲廈 平方呎",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "group": "Property",
    "name": "News search (中文): 萬購 全層 自用",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "group": "Property",
    "name": "News search (中文): 註冊處資料顯示 買家 有限公司",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "group": "Property",
@@ -27549,19 +29341,19 @@
    "group": "Property",
    "name": "News search (中文): 進駐 甲廈 樓面",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "group": "Property",
    "name": "News search (中文): 預租 甲廈 總部",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "group": "Property",
    "name": "News search (中文): 香港 寫字樓 搬遷",
    "ok": true,
-   "count": 27
+   "count": 29
   },
   {
    "group": "Property",
@@ -27585,7 +29377,7 @@
    "group": "Transactions",
    "name": "HKEXnews filings (named buyers / tenants)",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "group": "Topic news",
@@ -27603,7 +29395,7 @@
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" AI computing centre OR supercomputing",
    "ok": true,
-   "count": 67
+   "count": 66
   },
   {
    "group": "Topic news",
@@ -27621,19 +29413,19 @@
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" land sale site awarded OR tender",
    "ok": true,
-   "count": 63
+   "count": 62
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (EN): \"Hong Kong\" new building completion OR \"topping out\" tower",
    "ok": true,
-   "count": 31
+   "count": 29
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 人工智能 算力中心 香港",
    "ok": true,
-   "count": 58
+   "count": 50
   },
   {
    "group": "Topic news",
@@ -27657,49 +29449,49 @@
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 新田科技城",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 機管局 OR 港鐵 工程 項目",
    "ok": true,
-   "count": 55
+   "count": 63
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 賣地 商業 香港",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "group": "Topic news",
    "name": "AI infrastructure & property search (中文): 重建 商業項目 香港",
    "ok": true,
-   "count": 18
+   "count": 14
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" airport cargo OR \"e-commerce\" logistics centre",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" cold storage OR \"cold chain\" facility",
    "ok": true,
-   "count": 47
+   "count": 46
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" industrial building development OR redevelopment",
    "ok": true,
-   "count": 62
+   "count": 60
   },
   {
    "group": "Topic news",
    "name": "Logistics search (EN): \"Hong Kong\" warehouse OR \"logistics centre\" OR \"logistics hu",
    "ok": true,
-   "count": 64
+   "count": 65
   },
   {
    "group": "Topic news",
@@ -27711,43 +29503,43 @@
    "group": "Topic news",
    "name": "Logistics search (中文): 冷庫 OR 冷鏈 香港",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 工廈 重建 OR 發展 香港",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 物流中心 香港 新",
    "ok": true,
-   "count": 66
+   "count": 62
   },
   {
    "group": "Topic news",
    "name": "Logistics search (中文): 物流園 OR 物流樞紐 香港",
    "ok": true,
-   "count": 46
+   "count": 47
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" boutique opens \"Canton Road\" OR Central OR \"Caus",
    "ok": true,
-   "count": 58
+   "count": 57
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" jewellery OR watch store opens",
    "ok": true,
-   "count": 69
+   "count": 67
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (EN): \"Hong Kong\" luxury flagship store opens OR reopens",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "group": "Topic news",
@@ -27765,7 +29557,7 @@
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 名牌 旗艦店 開幕 香港",
    "ok": true,
-   "count": 61
+   "count": 62
   },
   {
    "group": "Topic news",
@@ -27777,19 +29569,19 @@
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 旗艦店 翻新 OR 重開 香港",
    "ok": true,
-   "count": 42
+   "count": 38
   },
   {
    "group": "Topic news",
    "name": "Luxury new stores search (中文): 珠寶 OR 鐘錶 新店 開幕 香港",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" \"critical infrastructure\" law OR ordinance",
    "ok": true,
-   "count": 44
+   "count": 46
   },
   {
    "group": "Topic news",
@@ -27801,7 +29593,7 @@
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" construction contract awarded main contractor",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "group": "Topic news",
@@ -27813,31 +29605,31 @@
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" robbery OR burglary OR theft jewellery OR shop O",
    "ok": true,
-   "count": 69
+   "count": 67
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (EN): \"Hong Kong\" security guard licence OR \"security industry\"",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 保安員 OR 保安業 香港 新規 OR 許可證",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 劫案 OR 爆竊 OR 盜竊 金舖 OR 珠寶 OR 貨倉",
    "ok": true,
-   "count": 71
+   "count": 69
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 工程合約 批出 香港",
    "ok": true,
-   "count": 63
+   "count": 61
   },
   {
    "group": "Topic news",
@@ -27849,13 +29641,13 @@
    "group": "Topic news",
    "name": "Security industry news search (中文): 閉路電視 OR 人臉識別 OR 天眼 香港",
    "ok": true,
-   "count": 70
+   "count": 68
   },
   {
    "group": "Topic news",
    "name": "Security industry news search (中文): 關鍵基礎設施 條例",
    "ok": true,
-   "count": 64
+   "count": 61
   }
  ],
  "sectors": [
